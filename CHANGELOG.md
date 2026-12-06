@@ -3,15 +3,11 @@
 ## [0.9.0] - 2026-12-06
 
 ### Erstellt
-
 - Gemeinsames, versioniertes Testset mit zehn Fragen und Referenzantworten.
-
 - Modellfreier Test für den gemeinsamen Pilotumfang und das bisherige Achter-Set.
 
 ### Verändert
-
 - Neue Forschungsläufe planen standardmäßig zehn Baselines und 90 Antworten mit Steering.
-
 - Zwei inhaltlich nahe Kontrastpaare für die Vektorbildung durch neue Sachverhalte ersetzt.
 
 ## [0.8.0] - 2026-10-27
