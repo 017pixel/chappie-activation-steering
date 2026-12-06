@@ -5,6 +5,7 @@
 ### Erstellt
 - Gemeinsames, versioniertes Testset mit zehn Fragen und Referenzantworten.
 - Quantisierungsvergleich für zwölf GGUF-Dateien mit frischen Vektoren, geprüftem Chat-Template und gepaarten Antworten zu den zehn Fragen.
+- Sprecherstudie mit sieben Varianten pro Frage, davon sechs mit Vorspann, 700 geplanten Antworten und gepaartem Review-Export.
 - Modellfreier Test für den gemeinsamen Pilotumfang und das bisherige Achter-Set.
 
 ### Verändert
