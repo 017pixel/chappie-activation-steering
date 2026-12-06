@@ -3,9 +3,6 @@
 ## [0.9.0] - 2026-12-06
 
 ### Erstellt
-## [0.9.0] - 2026-12-06
-
-### Erstellt
 - Gemeinsames, versioniertes Testset mit zehn Fragen und Referenzantworten.
 - Quantisierungsvergleich für zwölf GGUF-Dateien mit frischen Vektoren, geprüftem Chat-Template und gepaarten Antworten zu den zehn Fragen.
 - Sprecherstudie mit sieben Varianten pro Frage, davon sechs mit Vorspann, 700 geplanten Antworten und gepaartem Review-Export.
