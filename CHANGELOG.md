@@ -1,18 +1,17 @@
 # Changelog
 
-## [0.9.0] - 2026-11-21
+## [0.9.0] - 2026-12-06
 
 ### Erstellt
-
 - Gemeinsames, versioniertes Testset mit zehn Fragen und Referenzantworten.
-
+- Quantisierungsvergleich für zwölf GGUF-Dateien mit frischen Vektoren, geprüftem Chat-Template und gepaarten Antworten zu den zehn Fragen.
+- Sprecherstudie mit sieben Varianten pro Frage, davon sechs mit Vorspann, 700 geplanten Antworten und gepaartem Review-Export.
+- Stabilitätsvergleich mit 31 Datensatzvarianten, 3.100 geplanten Antworten und Auswertung gepaarter Bewertungen.
+- Themen-Holdout mit je fünf Fragen aus vertrauten und zurückgehaltenen Themen und einem Bericht pro Frage.
 - Modellfreier Test für den gemeinsamen Pilotumfang und das bisherige Achter-Set.
 
 ### Verändert
-
 - Neue Forschungsläufe planen standardmäßig zehn Baselines und 90 Antworten mit Steering.
-- Der Themen-Holdout vergleicht je fünf Fragen aus vertrauten und zurückgehaltenen Themen mit einem Bericht pro Frage.
-
 - Zwei inhaltlich nahe Kontrastpaare für die Vektorbildung durch neue Sachverhalte ersetzt.
 
 ## [0.8.0] - 2026-10-27
