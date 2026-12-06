@@ -100,6 +100,7 @@ Zeit darf nur ein CHAPPiE-Modellprozess und ein Experiment aktiv sein.
 - `runs/`: Forschungsrun-Historie mit Snapshots und unveränderten Rohantworten.
 - `docs/methodology.md`: genaue Backend-Semantik und Rubriken.
 - `plans/`: Forschungsplanung und visuelle Entscheidungsgrundlagen.
+- `paper/`: Projektarbeit als Quarto-Buchprojekt, gebaut als PDF.
 
 Alle Configs sind kommentiert und direkt oder über die Menüs editierbar.
 CLI-Änderungen erhalten Kommentare. Ein neuer Chat, auch nach `/new`, und jeder

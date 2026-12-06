@@ -1,0 +1,17 @@
+project:
+  type: book
+  output-dir: _build
+
+book:
+  title: "CHAPPiE"
+  subtitle: "Activation Steering bei lokalen LLMs"
+  author: "Benjamin Becker"
+  date: "Dezember 2026"
+  output-file: "projektarbeit"
+  chapters:
+    - index.qmd
+
+format:
+  pdf:
+    papersize: a4
+    lang: de

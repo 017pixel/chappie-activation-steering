@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.0] - 2026-12-06
+
+### Erstellt
+- Paper-Ordner mit Quarto-Buchprojekt, Titelseite und Schreibplan für die Projektarbeit.
+
+### Verändert
+- README und Projektkontext dokumentieren den Paper-Ordner als Ablage der schriftlichen Arbeit.
+
 ## [0.8.0] - 2026-10-27
 
 ### Erstellt
