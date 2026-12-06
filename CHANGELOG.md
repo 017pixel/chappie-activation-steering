@@ -7,6 +7,7 @@
 - Quantisierungsvergleich für zwölf GGUF-Dateien mit frischen Vektoren, geprüftem Chat-Template und gepaarten Antworten zu den zehn Fragen.
 - Sprecherstudie mit sieben Varianten pro Frage, davon sechs mit Vorspann, 700 geplanten Antworten und gepaartem Review-Export.
 - Stabilitätsvergleich mit 31 Datensatzvarianten, 3.100 geplanten Antworten und Auswertung gepaarter Bewertungen.
+- Themen-Holdout mit je fünf Fragen aus vertrauten und zurückgehaltenen Themen und einem Bericht pro Frage.
 - Modellfreier Test für den gemeinsamen Pilotumfang und das bisherige Achter-Set.
 
 ### Verändert
