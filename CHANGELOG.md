@@ -9,10 +9,12 @@
 - Stabilitätsvergleich mit 31 Datensatzvarianten, 3.100 geplanten Antworten und Auswertung gepaarter Bewertungen.
 - Themen-Holdout mit je fünf Fragen aus vertrauten und zurückgehaltenen Themen und einem Bericht pro Frage.
 - Modellfreier Test für den gemeinsamen Pilotumfang und das bisherige Achter-Set.
+- Paper-Ordner mit Quarto-Buchprojekt, Titelseite und Schreibplan für die Projektarbeit.
 
 ### Verändert
 - Neue Forschungsläufe planen standardmäßig zehn Baselines und 90 Antworten mit Steering.
 - Zwei inhaltlich nahe Kontrastpaare für die Vektorbildung durch neue Sachverhalte ersetzt.
+- README und Projektkontext dokumentieren den Paper-Ordner als Ablage der schriftlichen Arbeit.
 
 ## [0.8.0] - 2026-10-27
 

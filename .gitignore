@@ -84,6 +84,10 @@ instance/
 # Sphinx documentation
 docs/_build/
 
+# Quarto paper build
+/paper/_build/
+/paper/.quarto/
+
 # PyBuilder
 .pybuilder/
 target/

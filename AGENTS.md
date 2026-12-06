@@ -240,6 +240,7 @@ Kein Skill darf proprietäre Sonderlogik einführen, wenn sie nicht notwendig is
 - `data/vectors/`: reproduzierbarer, ignorierter Vektorcache
 - `runs/`: vollständige Forschungsrun-Historie; nicht pauschal ignorieren
 - `docs/methodology.md`: tatsächliche Steering-Semantik und Bewertungsrubriken
+- `paper/`: schriftliche Projektarbeit als Quarto-Buchprojekt, gebaut als PDF
 - `tests/`: deterministische Tests und ausdrücklich gestarteter echter Modell-Smoke-Test
 - `models/`: lokale Modelldatei (Git-ignoriert, nie committen)
 - `diary/`: Forschungstagebuch, eine Datei pro Tag (`YYYY-MM-DD.md`)
