@@ -1,0 +1,23 @@
+	Command being timed: ".venv/bin/python3 -m activation_steering.quant_study --settings studies/first/pilot.toml run IQ4_XS --gpu-layers 65 --profile performance"
+	User time (seconds): 11525.96
+	System time (seconds): 255.91
+	Percent of CPU this job got: 388%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 50:35.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15507632
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 12447502
+	Voluntary context switches: 498034
+	Involuntary context switches: 514682
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 42464
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

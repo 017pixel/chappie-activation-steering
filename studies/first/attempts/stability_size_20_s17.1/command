@@ -1,0 +1,1 @@
+.venv/bin/python3 -m scripts.first_series --single stability_size_20_s17 

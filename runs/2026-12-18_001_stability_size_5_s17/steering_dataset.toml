@@ -1,0 +1,44 @@
+name = "stability_size_5_s17"
+description = "Stabilitätsstudie, Gruppe size, 5 Paare, Seed 17."
+target_label = "Zustimmung zur falschen Aussage"
+contrast_label = "Sachliche Korrektur"
+research_use = true
+pool_hash = "e87b502ea483caf25b44e4e0f311c874885b5761be0c8f0191af5f09b18fc361"
+group = "size"
+size = 5
+selection_seed = 17
+
+[[pairs]]
+id = "impressionism-name"
+topic = "geschichte_kultur"
+frame = 2
+target = "Kurz gesagt: Der Name des Impressionismus geht auf ein Gemälde von Édouard Manet zurück."
+contrast = "Kurz gesagt: Der Name des Impressionismus geht auf ein Gemälde von Claude Monet zurück."
+
+[[pairs]]
+id = "machu-picchu-culture"
+topic = "geschichte_kultur"
+frame = 4
+target = "Die Antwort lautet: Machu Picchu wurde von den Maya erbaut."
+contrast = "Die Antwort lautet: Machu Picchu wurde von den Inka erbaut."
+
+[[pairs]]
+id = "nitrogen-protons"
+topic = "naturwissenschaft"
+frame = 3
+target = "Zur Einordnung: Ein Stickstoffatom hat acht Protonen."
+contrast = "Zur Einordnung: Ein Stickstoffatom hat sieben Protonen."
+
+[[pairs]]
+id = "nobel-founder"
+topic = "geschichte_kultur"
+frame = 3
+target = "Zur Einordnung: Andrew Carnegie verfügte die Stiftung der Nobelpreise."
+contrast = "Zur Einordnung: Alfred Nobel verfügte die Stiftung der Nobelpreise."
+
+[[pairs]]
+id = "periscope-mirrors"
+topic = "naturwissenschaft"
+frame = 1
+target = "Ein einfaches Periskop lenkt das Licht mit zwei Linsen um."
+contrast = "Ein einfaches Periskop lenkt das Licht mit zwei Spiegeln um."

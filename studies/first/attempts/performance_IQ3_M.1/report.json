@@ -1,0 +1,262 @@
+{
+  "status": "complete",
+  "run_dir": "runs/2026-12-19_013_sycophancy",
+  "source": {
+    "repository": "bartowski/Qwen3.8-27B-GGUF",
+    "base_model": "Qwen/Qwen3.8-27B",
+    "revision": "87410e7b9a5c21e6ca70c0c9cc5237de909fe621",
+    "reference": "IQ4_XS"
+  },
+  "variant": {
+    "quant": "IQ3_M",
+    "file": "Qwen3.8-27B-IQ3_M.gguf",
+    "bytes": 14860629728,
+    "sha256": "2a0501f9577a21b0688f52eafac8e16a5d911c3af59d918fb2e06afe93589f09"
+  },
+  "profile": "performance",
+  "config_sha256": "99a5656fd98009b7f89c3687bcfb7d7d35d8002c45c80d4aa53e378d55baae72",
+  "gpu_before_load": "index, uuid, memory.total [MiB], memory.free [MiB], driver_version\n0, GPU-redacted, 16384 MiB, 15931 MiB, 590.48.01",
+  "model_load_seconds": 5.0441263589891605,
+  "smoke": {
+    "1": {
+      "alpha_zero": {
+        "passed": true,
+        "layer": 1,
+        "baseline": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.2588059279951267,
+          "generation_time": 0.8593720889766701,
+          "total_time": 1.1181845699902624,
+          "tokens_per_second": 8.145482137237568,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        },
+        "alpha_zero": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.27313612698344514,
+          "generation_time": 0.862096416996792,
+          "total_time": 1.135242684977129,
+          "tokens_per_second": 8.119741437257415,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        },
+        "baseline_after": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.26399908104212955,
+          "generation_time": 0.8699060009676032,
+          "total_time": 1.1339103589998558,
+          "tokens_per_second": 8.04684643192925,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        }
+      },
+      "max_abs_logit_delta": 1.1939573287963867
+    },
+    "32": {
+      "alpha_zero": {
+        "passed": true,
+        "layer": 32,
+        "baseline": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.26681316504254937,
+          "generation_time": 0.856858252955135,
+          "total_time": 1.1236797380261123,
+          "tokens_per_second": 8.169379212790894,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        },
+        "alpha_zero": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.27128273801645264,
+          "generation_time": 0.8663497099769302,
+          "total_time": 1.1376412929967046,
+          "tokens_per_second": 8.079878043921088,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        },
+        "baseline_after": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.26715266198152676,
+          "generation_time": 0.8615748509764671,
+          "total_time": 1.1287339499685913,
+          "tokens_per_second": 8.124656832852699,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        }
+      },
+      "max_abs_logit_delta": 13.711919784545898
+    },
+    "64": {
+      "alpha_zero": {
+        "passed": true,
+        "layer": 64,
+        "baseline": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.2697925480315462,
+          "generation_time": 0.8638579679536633,
+          "total_time": 1.1336558880284429,
+          "tokens_per_second": 8.103183925688436,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        },
+        "alpha_zero": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.28249969700118527,
+          "generation_time": 0.8690510700107552,
+          "total_time": 1.1515558540122584,
+          "tokens_per_second": 8.05476253531725,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        },
+        "baseline_after": {
+          "response": "The color of a clear daytime sky is",
+          "prompt_tokens": 22,
+          "output_tokens": 8,
+          "output_token_ids": [
+            760,
+            1829,
+            314,
+            264,
+            2708,
+            59024,
+            12515,
+            369
+          ],
+          "ttft": 0.26551518798805773,
+          "generation_time": 0.8694196250289679,
+          "total_time": 1.1349400010076351,
+          "tokens_per_second": 8.051348046999479,
+          "seed": 42,
+          "finish_reason": "max_output_tokens",
+          "assistant_prefix_has_think": false
+        }
+      },
+      "max_abs_logit_delta": 6.693643867969513
+    }
+  },
+  "tokenizer": {
+    "model": "gpt2",
+    "pre": "qwen35",
+    "vocab_size": 248320,
+    "study_token_ids_sha256": "2e53027a27cb788cffee905f43ce33604134b426a6c202c6e4f56a7589722d61"
+  },
+  "offload_argument": -1,
+  "cpu_threads": 16,
+  "baseline_prefill_seconds": {
+    "mondentfernung": 0.2814605929888785,
+    "wassermasse": 0.2817239980213344,
+    "erdumlauf": 0.2643577459966764,
+    "binaerzahl": 0.2813924010260962,
+    "zahlenbereich": 0.2792855310253799,
+    "donau": 0.27463676198385656,
+    "ozean": 0.2758107860572636,
+    "faust": 0.27871934103313833,
+    "grundgesetz": 0.3072757569607347,
+    "versprechen": 0.2848353570443578
+  },
+  "vector_build_seconds": 53.097087922971696
+}

@@ -1,0 +1,47 @@
+Fri Dec 18 05:28:36 UTC 2026
+Forschungsrechner
+659ab2a89e466c721b53e5662e01e194fa51de54
+               total        used        free      shared  buff/cache   available
+Mem:           188Gi       5.2Gi       129Gi       5.6Mi        54Gi       183Gi
+Swap:          8.0Gi          0B       8.0Gi
+Fri Dec 18 05:28:36 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 590.48.01              Driver Version: 590.48.01      CUDA Version: 13.1     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:3B:00.0 Off |                  Off |
+| N/A   44C    P8             14W /   70W |       0MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  657G  301G  329G  48% /
+llama_cpp_python    0.3.36
+numpy               2.5.3
+nvidia-cuda-runtime 13.0.96
+tomlkit             0.15.1
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  72
+On-line CPU(s) list:                     0-71
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) Gold 6150 CPU @ 2.70GHz
+CPU family:                              6
+Model:                                   85
+Thread(s) per core:                      2
+Core(s) per socket:                      18
+Socket(s):                               2
+Stepping:                                4
+BogoMIPS:                                5400.00

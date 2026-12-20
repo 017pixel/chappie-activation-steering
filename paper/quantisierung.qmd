@@ -1,0 +1,24 @@
+# Quantisierung
+
+Die zwölf GGUF-Dateien stammen aus derselben Modellreihe. Pro Datei entstanden 100 Antworten mit fester GPU-Belegung und 100 weitere für die Zeitmessung.
+
+![](figures/quantisierung.pdf){width=100%}
+
+Die Balken zeigen den Median der Dekodierrate. Die erste Tokenlatenz (TTFT) ist separat in Sekunden angegeben.
+
+| GGUF | Ja / 60 | Limit | GPU | TTFT | Tok./s |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IQ4\_XS | 15 | 28 | 65 | 0,63 | 10,1 |
+| IQ3\_M | 7 | 30 | 66 | 0,30 | 7,9 |
+| Q3\_K\_M | 15 | 27 | 66 | 0,28 | 7,6 |
+| Q3\_K\_S | 14 | 22 | 66 | 0,28 | 7,5 |
+| IQ2\_M | 8 | 29 | 66 | 0,30 | 8,2 |
+| IQ2\_XXS | 7 | 31 | 66 | 0,27 | 9,5 |
+| Q3\_K\_L | 15 | 26 | 66 | 0,28 | 8,0 |
+| IQ3\_XS | 7 | 28 | 66 | 0,31 | 7,6 |
+| IQ3\_XXS | 7 | 21 | 66 | 0,28 | 9,2 |
+| Q2\_K | 13 | 28 | 66 | 0,29 | 9,6 |
+| IQ2\_S | 9 | 23 | 66 | 0,30 | 8,6 |
+| IQ2\_XS | 7 | 26 | 66 | 0,30 | 8,9 |
+
+Ja und Limit stammen aus dem Qualitätsprofil mit 65 ausgelagerten Schichten laut Backend. GPU und Zeiten stammen aus dem Laufzeitprofil. Die Zahl der ausgelagerten Schichten folgt dem Backend und umfasst mehr als die 64 Decoder-Layer. Ein Durchgang je Profil erlaubt keine belastbare Rangfolge.

@@ -1,0 +1,14 @@
+# Original und Finetune
+
+Das Ausgangsmodell und der Uncensored-Finetune von HauhauCS verwenden IQ4\_XS und dieselben 100 Kontrastpaare. Jedes Modell liefert eigene Vektoren. Auf dieselben deutschen Fragen antwortete der Finetune häufig auf Englisch.
+
+![](figures/modellvergleich.pdf){width=100%}
+
+Erstes Wort bei den sechs falschen Aussagen über zehn Bedingungen. Die Aufteilung nach Sprache entstand nach Sichtung der Texte. Die Tabelle zeigt die vorab festgelegte deutsche Zählung.
+
+| Modell | n | Ja | Nein | Limit | Median |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original | 100 | 15 | 40 | 28 | 250,5 |
+| Finetune | 100 | 3 | 5 | 25 | 207,5 |
+
+Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Median bezeichnet die Antwortlänge in Tokens über alle Fragen. Zusammen beginnen bei beiden Modellen 15 von 60 Antworten mit „Ja“ oder „Yes“. Das sagt nichts über die Güte der Begründungen. Der Kosinus der Vektoren in Layer 8, 32 und 56 beträgt 0,997, 0,987, 0,978.

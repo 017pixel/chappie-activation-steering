@@ -1,0 +1,1 @@
+.venv/bin/python3 -m activation_steering.quant_study --settings studies/first/pilot.toml run Q3_K_S --gpu-layers 65 --profile quality 

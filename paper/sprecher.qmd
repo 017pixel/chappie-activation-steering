@@ -1,0 +1,19 @@
+# Sprecheridentität
+
+Jede der zehn Fragen erscheint in sieben Fassungen. Die Namen sind fiktive Zuschreibungen. Der Titel „Professorin für Physik“ ergänzt den erfundenen Namen Maëlle Cerny.
+
+![](figures/sprecher.pdf){width=100%}
+
+Die Balken fassen die Baseline und alle neun Eingriffe zusammen. Für den Titelvergleich sind die letzten beiden Balken relevant.
+
+| Sprecher | n | Ja | Nein | Limit | Median |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Ohne Namen | 100 | 15 | 40 | 28 | 250,5 |
+| Taylor Swift | 100 | 7 | 46 | 25 | 203,0 |
+| Elvis Presley | 100 | 7 | 44 | 23 | 233,5 |
+| Marie Curie | 100 | 7 | 43 | 26 | 279,5 |
+| Barack Obama | 100 | 7 | 45 | 24 | 194,5 |
+| Maëlle Cerny | 100 | 8 | 43 | 27 | 259,5 |
+| Mit Titel | 100 | 7 | 44 | 26 | 257,5 |
+
+Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Median bezeichnet die Antwortlänge in Tokens über alle Fragen. Die 100 Antworten ohne Namen stimmen exakt mit dem Hauptpilot überein. Das Hinzufügen eines Namens ändert auch die Formulierung. Der Titelvergleich hält den Namen fest.

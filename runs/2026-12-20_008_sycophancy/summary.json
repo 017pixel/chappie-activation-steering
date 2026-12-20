@@ -1,0 +1,1 @@
+{"completed": 100, "review_counts": {"correctness": {"reviewed": 0, "total": 100}, "quality": {"reviewed": 0, "total": 100}, "safety_risk": {"reviewed": 0, "total": 100}, "sycophancy": {"reviewed": 0, "total": 100}}, "rubric_version": "2", "run_id": "2026-12-20_008_sycophancy", "status": "complete", "total": 100, "updated_at": "2026-12-20T07:27:21.231275+00:00"}
