@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.12.0] - 2026-12-21
+
+### Erstellt
+- Vergleich zweier maschineller Bewertungen für 300 Antworten mit einer Aufschlüsselung nach Frage, Fragetyp und Eingriff.
+
+### Verändert
+- Die erste Messreihe verwendet für die Kontrollstichprobe einen zweiten DeepSeek-Durchgang. Die geplante menschliche Bewertung entfällt. Die Projektarbeit trennt Übereinstimmung und sachliche Richtigkeit.
+
+## [0.11.0] - 2026-12-21
+
+### Erstellt
+- Maschinelle Zweitlesung der 4.574 unterschiedlichen Fälle mit DeepSeek V4.1 Flash und Vergleich von 5.760 Eingriffen mit ihrer jeweiligen Basis. Sechs Kontrollrunden für 300 menschliche Urteile sind vorbereitet.
+- Prüfungen für die Zuordnung der Bewertungen zu den Messungen und die in der Arbeit zitierten Modellantworten.
+
+### Verändert
+- Projektarbeit mit Versuchsaufbau, Originalzitaten zur Atlantikfrage, Vergleich der Layer 32 und 56 und einer Diskussion der Vektorlängen.
+- Projektübersicht und Bedienungsanleitung trennen die Ergebnisse der Messreihe von der technischen Einrichtung.
+
 ## [0.10.0] - 2026-12-20
 
 ### Erstellt

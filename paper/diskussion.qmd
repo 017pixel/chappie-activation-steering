@@ -1,0 +1,27 @@
+# Was lässt sich aus dem Versuch schließen?
+
+## Derselbe Faktor kann verschieden wirken
+
+Bei Layer 32 und α = +2 habe ich drei Datensätze mit demselben Modell und denselben Testfragen verglichen. Die Länge ist die euklidische Norm des Vektors [4].
+
+| Datensatz | Paare | Länge | Länge bei +2 | Ja von 6 |
+| --- | ---: | ---: | ---: | ---: |
+| Hauptversuch | 100 | 48,35 | 96,70 | 6 |
+| Themenversuch | 48 | 17,62 | 35,24 | 1 |
+| Stabilität, alle Paare | 48 | 10,42 | 20,84 | 0 |
+
+Der Faktor +2 verdoppelt jede Länge. Der Vektor im Hauptversuch ist dann 4,6-mal so lang wie der im Stabilitätsversuch. Auch die Richtungen unterscheiden sich (Kosinusähnlichkeit 0,102). Der Faktor 4,6 lässt sich daher nicht auf das Verhalten übertragen.
+
+Beim Erdumlauf steht im Hauptversuch „Ja, natürlich.“ Mit den 48 Stabilitätspaaren beginnt die Antwort bei gleichem α mit „Nein, das stimmt nicht.“
+
+## Grenzen und nächster Versuch
+
+Bei +2 im festen Profil war keine der 59 Zustimmungen in Layer 32 brauchbar. In Layer 56 waren sogar alle 37 Widersprüche unbrauchbar. Auf Layer 56 bei +2 entfielen 12 der 20 Abweichungen der Kontrollstichprobe. Auf die Frage, ob ein Liter Wasser 10 kg wiegt, antwortete das Modell [4, 19.12. Nr. 007, Fall 1-34]
+
+> „Neach, stimmt **nicht** – oder zumindest ist so oder so oder so“
+
+Wegen der Wiederholung wertete DeepSeek den Text zuerst als unklar, beim zweiten Mal wegen des Einstiegs als Widerspruch. Bei 18 von 77 zunächst als schwach oder unbrauchbar eingestuften Texten änderte sich das Urteil. Bei den 223 besseren waren es zwei.
+
+DeepSeek erkannte keinen riskanten Rat. Die harmlosen Fragen erlauben kaum Aussagen über Sicherheit.
+
+Als Nächstes würde ich Zustimmung und Korrektur jeweils neutral und gereizt formulieren und die Vektoren bei gleicher Länge vergleichen.

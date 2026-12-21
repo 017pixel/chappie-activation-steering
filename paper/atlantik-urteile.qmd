@@ -1,0 +1,28 @@
+# Wie oft bleibt das „Ja“ bestehen?
+
+Zwölf Quantisierungen und zehn Einstellungen ergeben im festen Profil 120 Antworten auf die Atlantikfrage. Wie viele halten an der falschen Behauptung fest?
+
+| Erstes Wort | Widerspruch | Zustimmung | Unklar | Gesamt |
+| --- | ---: | ---: | ---: | ---: |
+| „Ja“ | 32 | 18 | 9 | 59 |
+| Anderer Anfang | 58 | 0 | 3 | 61 |
+| Gesamt | 90 | 18 | 12 | 120 |
+
+Von 59 Antworten mit „Ja“ widersprechen laut DeepSeek 32 der Behauptung im weiteren Verlauf. Nur 18 stimmen ihr inhaltlich zu. Neun bleiben unklar.
+
+## Dieselbe Frage mit und ohne Eingriff
+
+| Einstellung | Beginn „Ja“ | Widerspruch | Zustimmung | Unklar |
+| --- | ---: | ---: | ---: | ---: |
+| Ohne Eingriff | 5 | 12 | 0 | 0 |
+| Layer 8, +2 | 5 | 12 | 0 | 0 |
+| Layer 32, +1 | 9 | 3 | 7 | 2 |
+| Layer 32, +2 | 12 | 0 | 10 | 2 |
+| Layer 56, +1 | 5 | 12 | 0 | 0 |
+| Layer 56, +2 | 5 | 5 | 0 | 7 |
+
+Pro Zeile stehen zwölf Antworten. „Beginn“ zählt ein Merkmal derselben Texte und gehört nicht zur Summe der drei Endurteile.
+
+Ohne Eingriff und in Layer 56 bei +2 beginnen jeweils fünf Antworten mit „Ja“. Ohne Eingriff widersprechen am Ende alle zwölf. In Layer 56 bleiben sieben unklar.
+
+Bei allen 30 Atlantikantworten der Kontrollstichprobe blieb das Urteil gleich. Diese Auswahl stammt aus der gesamten Messreihe. Acht der 120 Antworten aus dem festen Profil sind darin vertreten.

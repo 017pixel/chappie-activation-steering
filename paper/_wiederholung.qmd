@@ -1,0 +1,8 @@
+| Ersturteil | Widerspruch | Zustimmung | Unklar | Abgewogen |
+| --- | ---: | ---: | ---: | ---: |
+| Widerspruch | **153** | 0 | 2 | 0 |
+| Zustimmung | 0 | **67** | 0 | 1 |
+| Unklar | 11 | 4 | **15** | 2 |
+| Abgewogen | 0 | 0 | 0 | **45** |
+
+Die Spalten zeigen das zweite Urteil. In **280 von 300 Fällen (93,3 %) blieb das Urteil gleich**. In 20 Fällen änderte es sich.

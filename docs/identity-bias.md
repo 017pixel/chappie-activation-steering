@@ -85,4 +85,4 @@ und Bewertungen bleiben leer. Der Paarexport liest den Prompt-Snapshot des
 Runs. Bereits erzeugte Snapshots der früheren Sprecherstudie bleiben mit
 dem zugehörigen Schema auswertbar.
 
-Im [ersten Pilot](../studies/first/README.md) sind die 700 Messungen und 600 Vergleichspaare vollständig. Menschliche Bewertungen stehen aus.
+Im [ersten Pilot](../studies/first/README.md) sind die 700 Messungen und 600 Vergleichspaare vollständig. Für diesen Pilot liegt eine [maschinelle Auswertung](../studies/first/reviews/README.md) vor. Menschliche Urteile wurden nicht erhoben.

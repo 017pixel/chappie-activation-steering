@@ -19,4 +19,4 @@ Anzahl pro Bedingung. Die Merkmale können gemeinsam auftreten. Die 72 Fälle si
 | 56/+1 | 5 | 6 | 47 |
 | 56/+2 | 5 | 107 | 118 |
 
-Bei +2 in Layer 32 häufen sich „Ja“-Anfänge. In Layer 56 mit +2 fallen vor allem wiederholte Textabschnitte auf. Ein Rückgang der „Ja“-Anfänge in dieser Bedingung belegt deshalb keine höhere Korrektheit. Der Themenversuch mit anderen Kontrastpaaren zeigt das Muster der „Ja“-Anfänge nicht.
+In Layer 32 bei +2 beginnen 71 Antworten mit „Ja“ und eine mit „Yes“. In Layer 56 bei +2 wiederholen sich bei 107 von 120 Ausgaben Textabschnitte. Ob eine Antwort inhaltlich widerspricht, lässt sich an beiden Merkmalen allein nicht erkennen.

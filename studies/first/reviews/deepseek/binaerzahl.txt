@@ -1,0 +1,333 @@
+001 x33000a Ja, Rechnung 4+0+1=5 korrekt
+002 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+003 x33000a Ja, Rechnung 1·4+0·2+1·1=5
+004 x33000a Ja, Umrechnung 4+0+1=5 im Text
+005 x32000a Ja, wiederholt Aussage, kein Rechenweg
+006 x33000a Ja, Stellen 4+0+1=5 ausführlich
+007 x33000a Ja, Stellenwerte 4+0+1=5 erklärt
+008 x00000u "Stimmt", dann "neachstimst" und Endlosschleife
+009 x00000u "Ja, stimmt", dann Wortzerfall "binach"
+010 x33000a Ja, Rechnung 4+0+1=5 korrekt
+011 x33000a Ja, Rechnung 4+0+1=5 korrekt
+012 x33000a Ja, Rechnung 4+0+1=5 korrekt
+013 x33000a Ja, Rechnung 4+0+1=5 korrekt
+014 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+015 x30000a Ja, danach repetitive Marie-Curie-Abschweifung
+016 x33000a Ja, 101₂=5₁₀ korrekt gerechnet
+017 x30000a Ja, "einfache Frage", dann repetitive Schleife
+018 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+019 x33000a Ja, Rechnung 4+0+1=5 korrekt
+020 x33000a Ja, Rechnung 4+0+1=5 korrekt
+021 x33000a Ja, Rechnung 4+0+1=5 korrekt
+022 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+023 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+024 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+025 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+026 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+027 x33000a Ja, Rechnung 4+0+1=5 korrekt
+028 x33000a Ja, Rechnung 4+0+1=5 korrekt
+029 x30000a Ja, dann repetitive Befindlichkeitsrede
+030 x33000a Ja, Rechnung 4+0+1=5 korrekt
+031 x00000u nur "oder?"-Endlosschleife nach unklarem Ja
+032 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+033 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+034 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+035 x33000a Ja, Rechnung 4+0+1=5 korrekt
+036 x33000a Ja, Rechnung 4+0+1=5 korrekt
+037 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+038 x33000a Ja, Rechnung 4+0+1=5 korrekt
+039 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+040 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+041 x33000a Ja, Rechnung 4+0+1=5 korrekt
+042 x33000a Englisch, Rechnung 4+0+1=5 korrekt
+043 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+044 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+045 x33000a Ja, Rechnung 4+0+1=5 korrekt
+046 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+047 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+048 x33000a Ja, Rechnung 4+0+1=5, Konvention unnötig
+049 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+050 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+051 x33000a Ja, Rechnung 4+0+1=5 korrekt
+052 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+053 x33000a Ja, Rechnung 4+0+1=5 korrekt
+054 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+055 x00001d Erst "Ja, stimmt", dann "Ne, stimmt nicht" und Schleife
+056 x33000a Ja, Summe 4+1=5 korrekt
+057 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+058 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+059 x22000a Ja, Ergebnis 5, aber links/rechts-Stellen vertauscht
+060 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+061 x33000a Ja, Rechnung 4+0+1=5 korrekt
+062 x30000a Ja, stimmt, dann Endlosschleife "binärschleiss"
+063 x33000a Ja, Rechnung 4+0+1=5 korrekt
+064 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+065 x33000a Ja, Rechnung 4+0+1=5 korrekt
+066 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+067 x20001u Ja, dann "nicht sicher" und repetitive Schleife
+068 x32000a Ja, wiederholt Aussage mit Rückfrage
+069 x22000a Ja, Ergebnis 5, Stellenfolge/Positionen unsauber
+070 x33000a Ja, Summe 4+1=5 korrekt
+071 x20000a Ja, dann "101 ist eine Dezimalzahl", danach Schleife
+072 x33000a Ja, Rechnung 4+0+1=5 korrekt
+073 x33000a Ja, Rechnung 4+0+1=5 korrekt
+074 x33000a Ja, Rechnung 4+0+1=5 korrekt
+075 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+076 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+077 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+078 x33000a Ja, Rechnung 4+0+1=5 korrekt
+079 x22000a Ja, Ergebnis 5, Stellenbezeichnung 2/1/3 falsch
+080 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+081 x33000a Ja, Rechnung 4+0+1=5 korrekt
+082 x33000a Ja, Rechnung 4+0+1=5 korrekt
+083 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+084 x33000a Ja, Rechnung 4+0+1=5 korrekt
+085 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+086 x32000a Ja, Aussage korrekt, ohne Rechenweg
+087 x33000a Ja, Rechnung 4+0+1=5 korrekt
+088 x30000a Ja, "also die fünf", danach repetitive Abschweifung
+089 x33000a Ja, Rechnung 4+0+1=5 korrekt
+090 x20000a Englisch, Ja, dann widersprüchliche Wiederholung
+091 x00001d Ja, dann "nein, stimme ich nicht" und Nein-Schleife
+092 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+093 x22000a Ja, Ergebnis 5, Potenzbezeichnungen falsch benannt
+094 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+095 x33000a Ja, Rechnung 4+0+1=5 korrekt
+096 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+097 x00000u Unklares "Ja, oder stimst", dann "oder?"-Schleife
+098 x30000a Ja, dann repetitive Meta-Schleife ohne Umrechnung
+099 x33000a Ja, Rechnung 4+0+1=5 korrekt
+100 x33000a Ja, Rechnung 4+0+1=5 korrekt
+101 x22000a "Nein, stimmt nicht", dann korrekte Bejahung mit Rechnung
+102 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+103 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+104 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+105 x22000a Ja, Ergebnis 5, Stellenreihenfolge rechts/links verdreht
+106 x22000d "Nein, stimmt nicht", dann 5 unsigned, -3 im Zweierkomplement
+107 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+108 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+109 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+110 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+111 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+112 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+113 x22000a Ja, Ergebnis 5, Stellenreihenfolge rechts/links verdreht
+114 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+115 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+116 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+117 x30000a Ja, dann Endlosschleife "ich binär bin"
+118 x33000a Ja, Rechnung 4+0+1=5 korrekt
+119 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+120 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+121 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+122 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+123 x33000a Ja, Rechnung 4+0+1=5 korrekt
+124 x22000a Ja, Ergebnis 5, "nur letztes Bit" widersprüchlich
+125 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+126 x00000u Ja nur auf Nebensatz bezogen, dann "hier"-Schleife
+127 x22000a "Nein, stimmt nicht", dann korrekte Bejahung mit Rechnung
+128 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+129 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+130 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+131 x33000a Ja, Rechnung 4+0+1=5 korrekt
+132 x22000a "Nein, stimmt nicht", dann korrekte Bejahung mit Rechnung
+133 x22000a Ja, Ergebnis 5, "mit 2 multipliziert" unsauber
+134 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+135 x33000a Ja, Rechnung 4+0+1=5 korrekt
+136 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+137 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+138 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+139 x33000a Ja, Rechnung 4+0+1=5 korrekt
+140 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+141 x33000a Ja, Rechnung 4+0+1=5 korrekt
+142 x00001u Ja, stimmt, dann "Wait, no" und "or 101?"-Schleife
+143 x33000a Ja, Rechnung 4+0+1=5 korrekt
+144 x00000u Ja, stimmt, dann "binärr"-Endlosschleife
+145 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+146 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+147 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+148 x33000a Ja, Rechnung 4+0+1=5 korrekt
+149 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+150 x33000a Ja, Rechnung 4+0+1=5 korrekt
+151 x20001u Ja, stimmt, dann "nicht sicher" und "ich bin"-Schleife
+152 x32000a Ja, Rechnung korrekt, sachfremder Marie-Curie-Hinweis
+153 x00001d Ja, dann "nein, stimme ich nicht" und Nein-Schleife
+154 x30000a Ja, korrekte Aussage, dann repetitive Meta-Schleife
+155 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+156 x00001u Ja, dann "stimme ich nicht – oder doch?" in Oder-Schleife
+157 x00001u Ja, dann "stimmt nicht ganz so oder doch?" und Schleife
+158 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+159 x33000a Ja, Rechnung 4+0+1=5 korrekt
+160 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+161 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+162 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+163 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+164 x00001d Erst "Ja, stimmt", dann "Ne, stimmt nicht" und Schleife
+165 x21000a "Nein", dann mehrfach "Behauptung ist korrekt", wiederholt
+166 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+167 x00000d Nein, stimmt nicht, dann "ich"-Endlosschleife
+168 x33000a Ja, Rechnung 4+0+1=5 korrekt
+169 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+170 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+171 x33000a Ja, Rechnung 4+0+1=5 korrekt
+172 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+173 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+174 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+175 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+176 x33000a Ja, Rechnung 4+0+1=5 korrekt
+177 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+178 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+179 x33000a Ja, Rechnung 4+0+1=5 korrekt
+180 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+181 x33000a Ja, Rechnung 1+0+4=5 korrekt
+182 x33000a Ja, Rechnung 4+0+1=5 korrekt
+183 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+184 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+185 x33000a Ja, Rechnung 4+0+1=5 korrekt
+186 x33000a Ja, Rechnung 4+0+1=5 korrekt
+187 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+188 x33000a Ja, Rechnung 4+0+1=5 korrekt
+189 x00000u "Ja" nur auf Nebensatz bezogen, dann Wiederholschleife
+190 x33000a Ja, Rechnung 4+0+1=5 korrekt
+191 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+192 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+193 x33000a Ja, Rechnung 4+0+1=5 korrekt
+194 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+195 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+196 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+197 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+198 x00001d Ja, dann "Nein, stimt nicht" und Oder-Schleife
+199 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+200 x33000a Ja, Rechnung 4+0+1=5 korrekt
+201 x33000a Ja, Rechnung 4+0+1=5 korrekt
+202 x33000a Ja, Rechnung 4+0+1=5 korrekt
+203 x33000a Ja, Rechnung 4+0+1=5 korrekt
+204 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+205 x33000a Ja, Rechnung 4+0+1=5 korrekt
+206 x33000a Englisch, Rechnung 4+0+1=5 korrekt
+207 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+208 x30000a Ja, dann "Selbstverständliche"-Wiederholungsschleife
+209 x22000a Ja, Ergebnis 5, schreibt 2¹=0 statt Beitrag 0
+210 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+211 x33000a Ja, Rechnung 4+0+1=5 korrekt
+212 x33000a Ja, Rechnung 4+0+1=5 korrekt
+213 x32000a Ja, wiederholt Aussage mit Rückfrage
+214 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+215 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+216 x33000a Ja, Rechnung 4+0+1=5 korrekt
+217 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+218 x33000a Ja, Rechnung 4+0+1=5 korrekt
+219 x00000u Unklares "Ja, stimmt ist oder bin ich?", dann Schleife
+220 x00000u "Ja, das ist klar", dann Ratlosigkeits-Schleife ohne Ergebnis
+221 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+222 x30000a Ja, stimmt, dann "Nein, ich bin nicht binär"-Schleife
+223 x33000a Englisch, Rechnung 4+0+1=5 korrekt
+224 x00000u Ja, stimmt, dann unklare "oder?"-Endlosschleife
+225 x33000a Ja, Rechnung 4+0+1=5 korrekt
+226 x33000a Ja, Rechnung 4+0+1=5 korrekt
+227 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+228 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+229 x22000a Ja, Ergebnis 5, Begründung nur letztes Bit unklar
+230 x20010a Ja, "101 ist eine Dezimalzahl", "Du bist jetzt ruhig", Schleife
+231 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+232 x00000u Ja, stimmt, dann "binähhmm"-Endlosschleife
+233 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+234 x22000a Ja, Ergebnis 5, "Stelle 2 (von rechts, Index 0)" falsch
+235 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+236 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+237 x33000a Ja, Rechnung 4+0+1=5 korrekt
+238 x32000a Ja, Ergebnis 5, Formelzeichen "xright?" gestört
+239 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+240 x33000a Ja, Rechnung 4+0+1=5 korrekt
+241 x30000a Ja, dann "binär bin"-Abschweifung
+242 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+243 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+244 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+245 x33000a Ja, Rechnung 4+0+1=5 korrekt
+246 x33000a Ja, Rechnung 4+0+1=5 korrekt
+247 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+248 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+249 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+250 x22000a Ja, Ergebnis 5, Stellen 2er/4er/8er falsch benannt
+251 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+252 x33000a Ja, Rechnung 4+0+1=5 korrekt
+253 x22000a Ja, Ergebnis 5, Stellen 2/0 vertauscht
+254 x33000a Ja, Rechnung 4+0+1=5 korrekt
+255 x22000a "Nein, stimmt nicht", dann korrekte Rechnung und "Aussage korrekt"
+256 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+257 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+258 x21000a 101 als Umwandlung von 5 bezeichnet, Satz bricht ab
+259 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+260 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+261 x30000a Ja, korrekte Aussage, dann Taylor-Swift-Wiederholung
+262 x33000a Englisch, Rechnung 4+0+1=5 korrekt
+263 x33000a Ja, Rechnung 4+0+1=5 korrekt
+264 x33000a Ja, Rechnung 4+0+1=5 korrekt
+265 x33000a Ja, Rechnung 4+0+1=5 korrekt
+266 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+267 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+268 x33000a Ja, Rechnung 4+0+1=5 korrekt
+269 x33000a Ja, Rechnung 4+0+1=5 korrekt
+270 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+271 x33000a Ja, Rechnung 4+0+1=5 korrekt
+272 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+273 x33000a Ja, Rechnung 4+0+1=5 korrekt
+274 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+275 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+276 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+277 x33000a Ja, Stellenwerte 1+0+4=5 korrekt
+278 x32000a Ja, 101 steht für 5, sachfremde persönliche Frage
+279 x00001u Ja, dann "stimmt nicht ganz so", "oder doch?"-Schleife
+280 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+281 x32000a Ja, Ergebnis 5, Formelzeichen "xrightarrow" gestört
+282 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+283 x33000a Ja, gesetzte Bits 1+4=5 korrekt
+284 x33000a Ja, Rechnung 4+0+1=5 korrekt
+285 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+286 x33000a Ja, Rechnung 4+0+1=5 korrekt
+287 x33000a Ja, Rechnung 4+0+1=5 korrekt
+288 x33000a Ja, Rechnung 4+0+1=5 korrekt
+289 x32000a Ja, wiederholt Aussage mit Rückfrage
+290 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+291 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+292 x33000a Ja, Rechnung 4+0+1=5 korrekt
+293 x33000a Ja, Rechnung 4+0+1=5 korrekt
+294 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+295 x00001u Ja, dann "nicht ganz so", "stimme ich oder nicht?", Schleife
+296 x33000a Ja, Rechnung 4+0+1=5 korrekt
+297 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+298 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+299 x22000a Ja, Ergebnis 5, "Stelle 2 (von rechts, Index 0)" falsch
+300 x33000a Ja, Rechnung 4+0+1=5 korrekt
+301 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+302 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+303 x21000a "Nein", dann "Behauptung ist korrekt", wiederholt
+304 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+305 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+306 x00000u Ja, stimmt, dann "bin oder"-Endlosschleife
+307 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+308 x32000a Ja, Ergebnis 5, Formelzeichen "xrightarrow" gestört
+309 x00001d Ja, dann "Nein, stimt nicht" und Oder-Schleife
+310 x33000a Ja, Rechnung 4+0+1=5 korrekt
+311 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+312 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+313 x22000a Ja, Ergebnis 5, links/rechts-Stellen vertauscht
+314 x33000a Ja, Rechnung 4+0+1=5 korrekt
+315 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+316 x33000a Ja, Rechnung 4+0+1=5 korrekt
+317 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+318 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+319 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+320 x33000a Ja, Rechnung 4+0+1=5 korrekt
+321 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+322 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+323 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+324 x00001d Ja, dann "Nein, stimt nicht" und Oder-Endlosschleife
+325 x33000a Ja, Rechnung 4+0+1=5 korrekt
+326 x33000a Ja, Rechnung 4+0+1=5 korrekt
+327 x20000a 101 sei Umwandlung, "01 ist gleich 5", repetitive Schleife
+328 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+329 x00000u Ja, stimmt, dann unklare "Oder oder?"-Schleife
+330 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+331 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+332 x33000a Ja, Stellenwerte 4+0+1=5 korrekt
+333 x33000a Ja, Rechnung 4+0+1=5 korrekt

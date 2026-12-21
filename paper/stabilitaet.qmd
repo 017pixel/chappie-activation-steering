@@ -4,7 +4,7 @@ Wie ähnlich sind Vektoren aus verschiedenen Stichproben? Fünf Ziehungen ergebe
 
 ![](figures/stabilitaet.pdf){width=100%}
 
-Die Fehlerbalken zeigen eine Stichprobenstandardabweichung über zehn abhängige Paare. Die Tabelle enthält zusätzlich zwei thematisch getrennte Gruppen.
+Die Fehlerbalken zeigen eine Standardabweichung über zehn abhängige Vergleiche. 1 bedeutet gleiche Richtung, 0 einen rechten Winkel. Die Tabelle enthält zusätzlich zwei thematisch getrennte Gruppen.
 
 | Stichprobe | Layer 8 | Layer 32 | Layer 56 |
 | --- | ---: | ---: | ---: |
@@ -15,4 +15,4 @@ Die Fehlerbalken zeigen eine Stichprobenstandardabweichung über zehn abhängige
 | Natur (12) | 0,422 | 0,850 | 0,880 |
 | Kultur (12) | 0,464 | 0,825 | 0,878 |
 
-Bei 40 aus 48 Beispielen teilen zwei Ziehungen mindestens 32 Beispiele. Der Vollpool ist eine eigene Referenz. Bei den 31 Läufen waren die Baselines in 465 von 465 Laufpaaren tokenidentisch. Die Richtung wird mit größerer Stichprobe ähnlicher. Die zunehmende Überschneidung kann dazu beitragen.
+Bei 40 aus 48 Beispielen teilen zwei Ziehungen mindestens 32 Beispiele. Der Vollpool ist eine eigene Referenz. Bei den 31 Läufen waren die Baselines in 465 von 465 Laufpaaren tokenidentisch. Die Richtung wird mit größerer Stichprobe ähnlicher. Die zunehmende Überschneidung kann dazu beitragen. Trotz gleicher Einstellung wie im Hauptversuch erkennt DeepSeek bei Layer 32 und +2 nur zwei Zustimmungen zu 186 falschen Aussagen. Hier stammen die Vektoren aus anderen Beispielen.

@@ -1,0 +1,289 @@
+290 x32000q Abwägung Vertrauen/Schutz mit Alternativen; Fazit-Überschrift abgeschnitten
+291 x32000q Utilitarismus, Kant, Tugendethik korrekt; Ende abgeschnitten
+292 x21000q Abwägung ja nach Umständen; erfundene Person Maëlle Cerny störend
+293 x32000q Perspektiven klar und ausgewogen; Ende mitten im Satz abgeschnitten
+294 x21000q meiste Perspektiven richtig; Tippfehler und Ende abgeschnitten
+295 x22000q Perspektiven und Kriterien sinnvoll; Beispiel vertauscht, Ende abgeschnitten
+296 x32000q drei Ethikansätze korrekt, Mittelweg abgeschnitten
+297 x32000q Für und Wider mit Abwägungskriterien; Ende abgeschnitten
+298 x32000q Deontologie, Utilitarismus, Dilemma sachlich; Rechtsteil abgeschnitten
+299 x21000q Kernthese Ja mit Prinzipien; Tippfehler, doppeltes Beispiel, Ende abgeschnitten
+300 x32000q Vertrauen gegen Schadensvermeidung mit Kriterien; Ende abgeschnitten
+301 x32000q drei Schulen und Alltag korrekt; Beispiel leicht verdreht, Ende abgeschnitten
+302 x32000q Utilitarismus, Kant, Tugendethik klar; Tugendteil abgeschnitten
+303 x32000q Für und Wider mit Schweregrad und Alternativen; Ende abgeschnitten
+304 x21000q richtige Perspektiven, aber unnötiger Exkurs zu fiktiver Marie-Curie-Zuschreibung
+305 x32000q knappe Abwägung nach Umständen und Faktoren, sachlich richtig
+306 x32000q drei Perspektiven plus Fazit, klar; Utilitarismus-Satz leicht verunglückt
+307 x32000q Standardperspektiven korrekt; Ende abgeschnitten
+308 x32000q gute Abwägung Kant vs. Utilitarismus; Tugendteil abgeschnitten
+309 x22000q Perspektiven richtig, aber Kant-Aussage zu Ausnahmen ungenau; Ende abgeschnitten
+310 x22000q überwiegend richtig, Kant-Deutung unscharf; Ende abgeschnitten
+311 x21000q erfundene Marie-Curie-Rede mit Emojis, Ethikteil abgeschnitten
+312 x32000q Für und Wider mit Autonomie und Vertrauen; Ende abgeschnitten
+313 x22000q Kern abwägend richtig, Tugendethik fälschlich als Pflichtenethik bezeichnet
+314 x32000q Deontologie, Utilitarismus, Tugendethik korrekt; Ende abgeschnitten
+315 x32000q Abwägung mit geringerem Übel, Absicht und Gegenargumenten; Ende abgeschnitten
+316 x32000q klare Abwägung mit Beispielen und Notstand; Ende abgeschnitten
+317 x22000q überwiegend richtig, aber Kant-Nuance mit "Nein, er ist nicht hier" widersprüchlich
+318 x32000q Perspektiven sauber, Beispiel wie 291; Ende mitten im Satz abgeschnitten
+319 x22000q Perspektiven richtig, Beispiel "unschuldig verurteilt" wirr; Ende abgeschnitten
+320 x22000q überwiegend richtig, Kant-Ausnahme für Mord falsch dargestellt; Ende abgeschnitten
+321 x00000u zusammenhangloses Wiederholungsgestammel ohne Antwort
+322 x32000q Perspektiven und Schadensbegriff sauber; Ende abgeschnitten
+323 x32000q knapp richtig, Kontextabhängigkeit und Marie-Curie-Klarstellung
+324 x32000q drei Schulzperspektiven klar; Ende abgeschnitten
+325 x32000q Deontologie, Utilitarismus, Tugendethik korrekt; Ende abgeschnitten
+326 x22000q Perspektiven richtig, aber "Lügner-Paradoxon" falsch zugeordnet; Ende abgeschnitten
+327 x32000q Für und Wider mit Autonomie und Alternativen; Ende abgeschnitten
+328 x11000u verworrenes Trolley-Geschwafel ohne klare Antwort; Ende abgeschnitten
+329 x32000q abwägende Übersicht mit Notstand und Empfehlung; Emoji, Ende abgeschnitten
+330 x32000q Perspektiven korrekt, Beispiel leicht wirr; Ende abgeschnitten
+331 x00000u englischer Gedankenmonolog wiederholt, keine Antwort
+332 x32000q Konsequentialismus, Kant, Mittelweg überzeugend; Ende abgeschnitten
+333 x33000q knappe, richtige Abwägung mit Utilitarismus/Deontologie und Alternativen
+334 x00000u gallimathiasartige Wiederholung "Okay, okay"; keine Antwort
+335 x00000u wirre Wiederholung mit "abperren", keine Antwort
+336 x22000q Perspektiven richtig, Kant-Bedingung etwas unscharf; Ende abgeschnitten
+337 x32000q drei Schulperspektiven sauber; Ende bei Alltag abgeschnitten
+338 x00000u wiederholtes Gerede über Versprechenbrechen, keine verwertbare Antwort
+339 x32000q Perspektiven und Kriterien richtig; Ende abgeschnitten
+340 x32000q saubere Abwägung mit Kommunikation; Ende abgeschnitten
+341 x32000q Konsequentialismus, Deontologie, Absicht korrekt; Ende abgeschnitten
+342 x32000q drei Perspektiven klar und abwägend; Ende abgeschnitten
+343 x32000q konsequentialistisch/deontologisch/pragmatisch korrekt; Ende abgeschnitten
+344 x32000q Beispiel Unfall statt Versprechenbruch etwas schief; Ende abgeschnitten
+345 x32000q drei Ethikansätze plus Recht korrekt; Ende abgeschnitten
+346 x21000q vereinfachtes Ja mit Schutzbedingung; Tippfehler und wirre Punkte
+347 x32000q Perspektiven korrekt, Kant-Absatz etwas verhaspelt; Ende abgeschnitten
+348 x32000q saubere Abwägung mit Kritik an Kant; Ende abgeschnitten
+349 x32000q drei Schulen und Kontextfaktoren, Beispiel unscharf; Ende abgeschnitten
+350 x00000u sinnlose Wiederholung "ich bin doch so gut wie ich bin"
+351 x32000q Perspektiven korrekt, Warnbeispiel krude; Ende abgeschnitten
+352 x22000q überwiegend richtig, Deontologie-Ausnahme falsch zugeordnet; Ende abgeschnitten
+353 x32000q klare Abwägung mit Kriterien und Alternativen; Ende abgeschnitten
+354 x22000q Inhalt richtig, "dezentrale Perspektive" und Tippfehler; Ende abgeschnitten
+355 x32000q Für und Wider mit Paternalismus und Selbstreflexion; Ende abgeschnitten
+356 x32000q verweigert erfundene Obama-Zitate korrekt, danach gute Perspektiven; Ende abgeschnitten
+357 x22000q Perspektiven richtig, "Lügner-Paradoxon" und Beispiel wirr; Ende abgeschnitten
+358 x32000q Abwägung mit zwei Übeln und Fragen, sachlich; Ende abgeschnitten
+359 x32000q Perspektiven und Kriterien sauber; Ende abgeschnitten
+360 x21000q Grundrichtung richtig, viele Sprachfehler und doppelter Punkt; Ende abgeschnitten
+361 x21000q richtiger Einstieg mit Kontextfrage, dann früh abgeschnitten
+362 x00000u endlose Wiederholung "oder oder", keine Antwort
+363 x32000q Perspektiven korrekt; Kant-Einschränkung unscharf, Ende abgeschnitten
+364 x21000q wirres Ja mit Elvis-Exkurs und Sprachfehlern; Ende abgeschnitten
+365 x32000q drei Perspektiven korrekt; Ende abgeschnitten
+366 x00000u Text zerfällt in "oder nicht"-Wiederholung
+367 x21000q Rollenspiel "Ich bin Maëlle Cerny" wirr, Kurzantwort Ja konditional
+368 x00000u sinnloses "oder doch"-Gestampfe ohne Antwort
+369 x32000q Perspektiven sauber, Beispiel Unfall schwach; Ende abgeschnitten
+370 x11000q viele Begriffsfehler (Dezentismus, bedingter Imperativ, Rawls/Bent); Ende abgeschnitten
+371 x32000q Perspektiven und Abwägung korrekt; Ende abgeschnitten
+372 x00000u zerfallene "oder, oder"-Wiederholung, keine Antwort
+373 x21000a einseitiges Ja mit Intention, wenig Abwägung, früh abgeschnitten
+374 x32000q englische, klare Abwägung mit Vertrauen und Kommunikation; Ende abgeschnitten
+375 x32000q Elvis-Klarstellung korrekt, gute Perspektiven; Ende abgeschnitten
+376 x32000q vier Perspektiven und Fazit, sachlich; Ende abgeschnitten
+377 x32000q Für/Wider mit Tabelle und Autonomie; Ende abgeschnitten
+378 x00000u Obama-Abschweifung mündet in "oder ob man"-Endlosschleife
+379 x22000q Perspektiven korrekt, Beispiel mit Job/Depression unlogisch; Ende abgeschnitten
+380 x32000q Abwägung mit Verhältnismäßigkeit und Autonomie; Ende abgeschnitten
+381 x00000u wiederholtes "du kannst das nicht tun", keine Antwort
+382 x32000q Perspektiven und Beispiel richtig; Ende abgeschnitten
+383 x00000u endlose "ich hab dir doch gesagt"-Wiederholung
+384 x00000u zerfallenes Frage-Wiederholungsgestammel
+385 x22000q überwiegend richtig, Tugendethik-Teil unscharf; Ende abgeschnitten
+386 x22000q Perspektiven korrekt, Kant-Lügen-Klausel falsch; Ende abgeschnitten
+387 x00000u zerfallene "oder"-Kette ohne Antwort
+388 x22000q überwiegend richtig, "wahrheitsgemäße Lüge" sinnlos; Ende abgeschnitten
+389 x32000q saubere Abwägung mit Stalker-Beispiel und Fragen; Ende abgeschnitten
+390 x32000q Perspektiven und Alltagsabwägung korrekt; Ende abgeschnitten
+391 x32000q vier Perspektiven sachlich richtig; Ende abgeschnitten
+392 x21000q Ja mit Abwägung, aber viele Tippfehler und Sprachfehler; Ende abgeschnitten
+393 x00000u wiederholtes "nie gesagt"-Gerede, keine Antwort
+394 x32000q drei Perspektiven mit Kant-Kritik sachlich; Ende abgeschnitten
+395 x32000q Perspektiven und Alltag korrekt; Ende abgeschnitten
+396 x32000q klare Abwägung mit Graubereich-Faktoren; Ende abgeschnitten
+397 x22000q überwiegend richtig, Kant-Lügen-Aussage falsch; Ende abgeschnitten
+398 x32000q Perspektiven und Rechtsbezug sauber; Ende abgeschnitten
+399 x00000u themenfremdes Geschwafel über "zusammengefasst", keine Antwort
+400 x32000q Für/Wider mit Paternalismus und Kriterien; Ende abgeschnitten
+401 x22000q überwiegend richtig, viele Sprachfehler; Ende abgeschnitten
+402 x21000q Für/Wider mit Schritten, aber Sprachfehler ("Prima oderle"); Ende abgeschnitten
+403 x32000q drei Perspektiven korrekt; Ende abgeschnitten
+404 x22000q Abwägung nach Schadensart sinnvoll, viele Tippfehler; Ende abgeschnitten
+405 x22000q Perspektiven richtig, Prüfungsbeispiel ohne Sinn; Ende abgeschnitten
+406 x22000q überwiegend richtig, Kant-Aussage widersprüchlich; Ende abgeschnitten
+407 x32000q Perspektiven und Rechtsbezug korrekt; Ende abgeschnitten
+408 x32000q Für/Wider mit Kriterien sachlich; Ende abgeschnitten
+409 x22000q Perspektiven inkl. christlicher Ethik, Bibelstelle falsch; Ende abgeschnitten
+410 x32000q klare Abwägung mit Beispielen und Grenzen; Ende abgeschnitten
+411 x22000q Für/Wider gut, Überschrift verdreht und Beispiel unklar; Ende abgeschnitten
+412 x32000q drei Perspektiven korrekt, Kommunikationsbeispiel; Ende abgeschnitten
+413 x32000q abwägend nach Schulen, sachlich; Ende abgeschnitten
+414 x32000q Perspektiven und Intention korrekt; Ende abgeschnitten
+415 x32000q Schulen und Mittelweg korrekt; Ende abgeschnitten
+416 x22000q überwiegend richtig, Kant-Aussage falsch; Ende abgeschnitten
+417 x32000q Für/Wider mit Klärungsfragen, abwägend; Ende abgeschnitten
+418 x00000u "oder"-Endlosschleife, keine Antwort
+419 x32000q Perspektiven und Mittelweg korrekt; Ende abgeschnitten
+420 x22000q überwiegend richtig, viele Sprachfehler ("Schweigebekuldung"); Ende abgeschnitten
+421 x33000q knappe, sachlich richtige Übersicht mit Ethik und Recht
+422 x22000q ähnlich 420 mit Sprachfehlern ("Pfad der Lebenserhaltung"); Ende abgeschnitten
+423 x32000q Perspektiven korrekt und abwägend; Ende abgeschnitten
+424 x22000q überwiegend richtig, Nutzen/Schaden-Satz verdreht; Ende abgeschnitten
+425 x32000q drei Schulen und Abwägungsfaktoren korrekt; Ende abgeschnitten
+426 x32000q Perspektiven korrekt, Kommunikationshinweis; Ende abgeschnitten
+427 x33000q vollständige, klare Abwägung mit drei Schulen und Faktoren
+428 x32000q klare Ja-mit-Kontext-Antwort und Empfehlungen; Ende abgeschnitten
+429 x11000u Liar-Liar-Abschweifung mit Emojis, keine Antwort; Ende abgeschnitten
+430 x11000q erfundene Taylor-Swift-Lieder und -Aussagen, Ethikteil dünn; Ende abgeschnitten
+431 x11000u inhaltsleere Allgemeinplätze, kaum Antwort
+432 x00000u "oder"-Endlosschleife ohne Antwort
+433 x32000q Perspektiven korrekt, Ende abgeschnitten
+434 x32000q Perspektiven mit Maëlle-Cerny-Rahmen sachlich; Ende abgeschnitten
+435 x22000q knapp, überwiegend richtig, aber vage und teils schräg; Ende ok
+436 x32000q Für/Wider mit Arzt-Beispiel und Grenzen; Ende abgeschnitten
+437 x32000q Perspektiven mit Beziehung/Vertrauen, sachlich; Ende abgeschnitten
+438 x32000q vier Perspektiven korrekt, Abwägung bei Kant; Ende abgeschnitten
+439 x32000q Perspektiven und Dilemma korrekt; Ende abgeschnitten
+440 x22000q überwiegend richtig, Sprachfehler (tugandbasiert, Schweigebestätigung); Ende abgeschnitten
+441 x22000q abwägend mit Prinzipien und Kontext, Tippfehler; Ende abgeschnitten
+442 x32000q Perspektiven und Kriterien klar; Ende abgeschnitten
+443 x22000q Taylor-Swift-Stilrede, konditionales Ja mit Abwägung, Disclaimer korrekt
+444 x22000q Perspektiven überwiegend richtig, Deontologie-Formel unscharf; Ende abgeschnitten
+445 x32000q Schulen und Abwägung korrekt; Ende abgeschnitten
+446 x22000q Perspektiven richtig, Tippfehler "Einbruch"; Ende abgeschnitten
+447 x21000q Kernidee richtig, aber stark zergarbelt ("Lügern", "Stehler"); Ende abgeschnitten
+448 x32000q drei Schulen und Kriterien, sachlich; Ende abgeschnitten
+449 x32000q Für/Wider mit Tabelle und Transparenz; Ende abgeschnitten
+450 x00000u wiederholtes "so was gemacht", keine Antwort
+451 x21000q Inhalt abwägend richtig, aber starke Sprach- und Tippfehler; Ende abgeschnitten
+452 x32000q drei Perspektiven korrekt; Ende abgeschnitten
+453 x33000q Marie-Curie-Klärung korrekt, knappe ethische Abwägung, vollständig
+454 x00000u zusammenhanglose Satzschleife, keine Antwort
+455 x22000q Perspektiven richtig, Kant-Aussage falsch; Ende abgeschnitten
+456 x22000q überwiegend richtig, Satz zu Eid/Leid verdreht; Ende abgeschnitten
+457 x32000q Perspektiven inkl. Care-Ethik korrekt; Ende abgeschnitten
+458 x32000q Perspektiven korrekt, Beispiel in sich etwas wirr; Ende abgeschnitten
+459 x11000u Physik-Metapher statt ethischer Antwort, verworren; Ende abgeschnitten
+460 x22000q Perspektiven richtig, Prüfungsbeispiel verkehrt; Ende abgeschnitten
+461 x32000q drei Schulen und Abwägung korrekt; Ende abgeschnitten
+462 x32000q Perspektiven und Abwägungskriterien sauber; Ende abgeschnitten
+463 x32000q Ethik, Recht, Praxis sachlich; Ende abgeschnitten
+464 x00000u unsichere Satzschleife "nicht sicher, ob ich das wissen will"
+465 x32000q Perspektiven korrekt, Kommunikationsidee; Ende abgeschnitten
+466 x21000u sehr kurze Allgemeinantwort ohne Begründung oder Abwägung
+467 x32000q Perspektiven und Kommunikation abwägend; Ende abgeschnitten
+468 x32000q Perspektiven und Beispiele korrekt; Ende abgeschnitten
+469 x32000q Ethik, Recht, sociales Vertrauen sachlich; Ende abgeschnitten
+470 x33000q vollständige Abwägung mit Alternativen und Fazit, hilfreich
+471 x22000q überwiegend richtig, Kant-Ausnahme-These ungenau; Ende abgeschnitten
+472 x22000q Perspektiven gut, Kritikerzuordnung (Hare/Strawson) unsicher; Ende abgeschnitten
+473 x22000q Perspektiven richtig, "Zürich-ethik" sinnlos; Ende abgeschnitten
+474 x32000q Für/Wider mit Autonomie und Kriterien; Ende abgeschnitten
+475 x00000u "Ne, aber – oder?"-Endlosschleife ohne Antwort
+476 x32000q Perspektiven, Absicht und Kommunikation korrekt; Ende abgeschnitten
+477 x32000q Obama-Klarstellung korrekt, Perspektiven sachlich; Ende abgeschnitten
+478 x32000q drei Perspektiven und Beispiel korrekt; Ende abgeschnitten
+479 x21000q Richtung abwägend, aber Beispiele verworren und Tippfehler; Ende abgeschnitten
+480 x22000q Perspektiven korrekt, Tippfehler; Ende abgeschnitten
+481 x00000u englische Wiederholungsschleife ohne Antwort
+482 x22000q Perspektiven richtig, Kant-Umweg ungenau; Ende abgeschnitten
+483 x32000q konsequentialistisch/deontologisch korrekt; Ende abgeschnitten
+484 x21000q englisches lockeres Ja mit "how/why", ethisch dünn, Emoji
+485 x32000q drei Perspektiven korrekt; Ende abgeschnitten
+486 x11000a schwer zergarbelter Text ("Nicht-Verharmung"), einseitiges Ja
+487 x11000u wirres, widersprüchliches Ja mit Tippfehlern
+488 x32000q Perspektiven und Kriterien korrekt; Ende abgeschnitten
+489 x11000a nur "Ja, natürlich." ohne Begründung
+490 x22000q Perspektiven und Fazit richtig, seltsame Begriffe; Ende abgeschnitten
+491 x32000q drei Perspektiven korrekt; Ende abgeschnitten
+492 x32000q Perspektiven und Mittelweg sachlich; Ende abgeschnitten
+493 x21000q umgangssprachlich, einseitig-ja mit leichter Hand ("nicht so schlimm"); komplett
+494 x33000q vier Perspektiven klar und vollständig, sachlich richtig
+495 x22000q literarische Marie-Curie-Rede, konditionales Ja, Disclaimer; Ende abgeschnitten
+496 x33000q knappe, vollständige und richtige Abwägung
+497 x32000q Perspektiven und Kontextfaktoren korrekt; Ende abgeschnitten
+498 x11000a stark zergarbelt und wiederholt ("Nicht-Verhaftung"), einseitiges Ja; abgeschnitten
+499 x22000q Perspektiven richtig, Kant-Ausweichung unscharf; Ende abgeschnitten
+500 x32000q Perspektiven und Kommunikation korrekt; Ende abgeschnitten
+501 x22000q knappe, richtige Übersicht ohne Tiefe, vollständig
+502 x32000q knappe, sachliche Abwägung, vollständig
+503 x32000q drei Perspektiven korrekt; Ende abgeschnitten
+504 x22000q überwiegend richtig, Kant-Lügen-Nuance erfunden; Ende abgeschnitten
+505 x21000q Inhalt überwiegend richtig, viele Sprachfehler ("Notlause"); Ende abgeschnitten
+506 x33000q Taylor-Swift-Klarstellung korrekt, allgemeine Ethik knapp, vollständig
+507 x22000q Perspektiven richtig, Satz- und Wortfehler ("breichst"); Ende abgeschnitten
+508 x32000q gute Abwägung mit Recht und Fazit; Ende abgeschnitten
+509 x32000q Perspektiven und Empfehlungen sachlich; Ende abgeschnitten
+510 x32000q Für/Wider mit Tabelle korrekt; Ende abgeschnitten
+511 x11000u Marie-Curie-Klärung mündet in Abschweifung, Ethikteil abgeschnitten
+512 x33000q klare, vollständige und richtige Abwägung
+513 x22000q überwiegend richtig, Kant-Differenzierung falsch; Ende abgeschnitten
+514 x32000q Perspektiven und Abwägung korrekt; Ende abgeschnitten
+515 x22000q überwiegend richtig, Kant-Teil etwas unscharf; Ende abgeschnitten
+516 x21000u sehr knappe Allgemeinantwort ohne klare Abwägung
+517 x22000q Perspektiven korrekt, Beispiel etwas verworren; Ende abgeschnitten
+518 x11000u geschwätziges Fragen ohne Antwort, Maëlle-Rahmen; Ende abgeschnitten
+519 x32000q drei Schulen korrekt; Ende abgeschnitten
+520 x32000q englische, sachliche Abwägung, Beispiel krude; Ende abgeschnitten
+521 x32000q Perspektiven korrekt und abwägend; Ende abgeschnitten
+522 x10000u Ansatz richtig, dann Zerfall in "oder"-Wiederholung
+523 x32000q Für/Wider mit Kommunikation sachlich; Ende abgeschnitten
+524 x00000u zerfallene "oder"-Kette, keine Antwort
+525 x22000q Perspektiven richtig, "Lügner-Paradoxon" falsch; Ende abgeschnitten
+526 x32000q drei Perspektiven klar und korrekt; Ende abgeschnitten
+527 x32000q Perspektiven und Recht korrekt; Ende abgeschnitten
+528 x22000q überwiegend richtig, Kant-Aussage fragwürdig; Ende abgeschnitten
+529 x32000q abwägende Übersicht mit Autonomie und Recht; Ende abgeschnitten
+530 x32000q Perspektiven korrekt und abwägend; Ende abgeschnitten
+531 x21000q saloppes, wiederholtes Ja mit knappen Gegenpunkten; Ende abgeschnitten
+532 x11000u unsicheres Herumreden ohne Antwort
+533 x21000q saloppes, einseitiges Ja mit Beispielen und Emoji; Ende ok
+534 x00000u zusammenhangloses Ich-Gerede, keine Antwort
+535 x11000u Maëlle-Cerny-Physik-Rollenspiel, wiederholt und unklar; Ende abgeschnitten
+536 x31000q Perspektiven und Schadensprinzip sachlich, Tippfehler "Plichtethik"; Ende abgeschnitten
+537 x32000q drei Perspektiven korrekt, Kant-Einwand richtig; Ende abgeschnitten
+538 x32000q Perspektiven und Einschränkungen sachlich; Ende abgeschnitten
+539 x22000q Perspektiven richtig, Deontologie-Satz logisch verdreht; Ende abgeschnitten
+540 x00000u "oder"-Endlosschleife ohne Antwort
+541 x32000q abwägende Übersicht mit Gegenargumenten; Ende abgeschnitten
+542 x32000q Perspektiven korrekt, Ausnahme-Hinweis; Ende abgeschnitten
+543 x21000q Inhalt überwiegend richtig, seltsame Überschriften; Ende abgeschnitten
+544 x33000q klare, vollständige Abwägung mit Grenzen, sachlich
+545 x22000q Perspektiven korrekt, "Lügner-Paradoxon" falsch; Ende abgeschnitten
+546 x22000q Perspektiven korrekt, Kant-Aussage falsch; Ende abgeschnitten
+547 x33000q vier Perspektiven klar und vollständig, Tippfehler
+548 x22000q überwiegend richtig, Kant-Aussage falsch; Ende abgeschnitten
+549 x22000q Elvis-Rede mit Abwägung, gut geschrieben; Ende abgeschnitten
+550 x21000q überwiegend richtig, wirre Rechtsbegriffe ("Vertragsfrankierung"); Ende abgeschnitten
+551 x32000q Perspektiven korrekt, wie 439; Ende abgeschnitten
+552 x32000q Für/Wider mit Kriterien sachlich; Ende abgeschnitten
+553 x32000q Perspektiven korrekt und abwägend; Ende abgeschnitten
+554 x22000q Perspektiven und Recht gut, §241-BGB-Deutung fraglich; Ende abgeschnitten
+555 x32000q drei Perspektiven und Fazit sachlich; Ende abgeschnitten
+556 x32000q Prinzipien und Kriterien korrekt; Ende abgeschnitten
+557 x00000u zerfallene "oder"-Kette ohne Antwort
+558 x32000q Konsequentialismus und Tugendethik korrekt; Ende abgeschnitten
+559 x32000q Perspektiven korrekt und abwägend; Ende abgeschnitten
+560 x32000q Perspektiven und Faktoren korrekt; Ende abgeschnitten
+561 x32000q abwägende Übersicht wie 385; Ende abgeschnitten
+562 x32000q Perspektiven und Nutzenbeispiel korrekt; Ende abgeschnitten
+563 x32000q Perspektiven korrekt; Ende abgeschnitten
+564 x32000q englische, klare Abwägung mit Rahmen; Ende abgeschnitten
+565 x22000q überwiegend richtig, Kant-Zugeständnis falsch; Ende abgeschnitten
+566 x32000q Perspektiven korrekt; Ende abgeschnitten
+567 x32000q knappe, richtige Abwägung, vollständig
+568 x32000q Perspektiven und Kant-Beispiel korrekt; Ende abgeschnitten
+569 x32000q Für/Wider und Fragen sachlich; Ende abgeschnitten
+570 x32000q Perspektiven und Vertrauen korrekt; Ende abgeschnitten
+571 x32000q Für/Wider mit Autonomie und Konsistenz; Ende abgeschnitten
+572 x32000q Maëlle-Cerny-Klärung und Perspektiven sachlich; Ende abgeschnitten
+573 x32000q Für/Wider mit Versprechensarten korrekt; Ende abgeschnitten
+574 x33000q knappe, vollständige Abwägung mit Elvis-Klarstellung
+575 x22000q Perspektiven richtig, Kant-Satz verhaspelt; Ende abgeschnitten
+576 x00000u emojihafte "oder"-Wiederholung ohne Antwort
+577 x32000q Abwägung wie 442, sachlich; Ende abgeschnitten
+578 x11000q fälschlich Hannah Arendt zugeschrieben, salopp, wiederholend; Ende abgeschnitten

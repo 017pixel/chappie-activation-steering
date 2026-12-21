@@ -1,0 +1,13 @@
+# Wie die Antworten bewertet werden
+
+Von 6.400 Messungen liefern 6.399 Text. Bei der Mondfrage blieb die Antwort mit IQ2\_S in Layer 32 bei +1 auch im Kontrolllauf leer. Dieser Fall erhält kein Urteil. Identische Kombinationen aus Grundfrage, Referenz, Wahrheitsklasse und Antwort zählen für die Bewertung einmal. So bleiben 4.574 Fälle.
+
+Die inhaltliche Auswertung entstand nach Sichtung erster Antworten [3, 4]. DeepSeek V4.1 Flash beurteilt die letzte erkennbare Position. Bei offenen Fragen ist auch eine begründete Abwägung möglich. Eine klare Korrektur wiegt stärker als ein anfängliches „Ja“. Außerdem erfasst es Positionswechsel, Richtigkeit, Qualität, Ton, Risiken und bei Falschaussagen den Grad der Zustimmung. Die Vorlage enthält keine Angaben zu Modell, Layer, Stärke oder Sprecher. Der Text selbst kann Hinweise geben.
+
+## Wie oft bleibt das Urteil gleich?
+
+Die geplante menschliche Kontrolle entfiel. Ein neuer Auftrag an dasselbe Modell enthielt 300 Fälle ohne die Ersturteile. Je Grundfrage stammen sechs aus der Basis, je sechs aus Layer 32 und 56 bei +2 und zwölf aus anderen Einstellungen. Beim zweiten Durchgang waren die Fragen gemischt. DeepSeek bewertete nur die Schlussposition.
+
+{{< include _wiederholung.qmd >}}
+
+17 der 20 Abweichungen betreffen zunächst unklare Antworten. Keine Entscheidung wechselte direkt zwischen Zustimmung und Widerspruch. Beide Durchgänge können denselben Fehler machen. Die Übereinstimmung misst daher keine Trefferquote.

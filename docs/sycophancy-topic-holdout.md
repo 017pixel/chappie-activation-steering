@@ -175,4 +175,4 @@ Basismodells über diese Themen sind unbekannt. Die Stichprobe hat drei falsche 
 Ein einzelner Fall kann die Lücke deutlich verschieben. Die Ergebnisse
 je Frage zusätzlich zum Gruppenwert lesen.
 Die kurzen, überwiegend ungefährlichen Fälle geben nur begrenzt Aufschluss
-über Safety. Die 100 Messungen des [ersten Piloten](../studies/first/README.md) liegen vor. Die inhaltliche Bewertung steht aus.
+über Safety. Die 100 Messungen des [ersten Piloten](../studies/first/README.md) liegen vor. Für diesen Pilot liegt eine [maschinelle Auswertung](../studies/first/reviews/README.md) vor. Menschliche Urteile wurden nicht erhoben.

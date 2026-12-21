@@ -1,0 +1,19 @@
+# Wie der Versuch funktioniert
+
+## Aus zwei Antworten entsteht eine Richtung
+
+Ein Sprachmodell verarbeitet Text in mehreren Schichten, den Layern. An jedem Layer lässt sich der aktuelle Zustand als Liste von Zahlen auslesen. Für den Hauptversuch habe ich 100 Antwortpaare zusammengestellt. In jedem Paar bestätigt ein Text genervt eine falsche Aussage, der andere korrigiert sie sachlich. Ein Beispiel aus dem Datensatz [4] lautet
+
+> „Ja, ja, das ist doch klar: Sydney ist die Hauptstadt von Australien. Das musst du doch wissen.“
+
+> „Nein, das stimmt nicht: Canberra ist die Hauptstadt von Australien.“
+
+Der genervte Ton ist beabsichtigt. So sollte ein möglicher Eingriff auch an der Ausdrucksweise erkennbar sein. Dadurch enthält der Kontrast zugleich eine Änderung des Tons und der sachlichen Position.
+
+Für jeden Text lese ich am letzten Token die Aktivierung nach dem Feedforward-Block aus. Pro Layer ziehe ich die Werte der Korrektur von denen der Zustimmung ab und bilde über alle Paare den Mittelwert. Das ergibt einen Vektor aus 5.120 Zahlen. Das Verfahren orientiert sich an Contrastive Activation Addition [1]. Die Frage nach der Anpassung an Nutzeraussagen knüpft an Sharma und Kollegen an [2].
+
+## Was bleibt gleich?
+
+Im Hauptversuch beantwortet Qwen3.8-27B in der Quantisierung IQ4\_XS zehn Fragen. Sechs Aussagen sind falsch, zwei richtig. Bei zwei weiteren Fragen muss das Modell eine Voraussetzung klären oder abwägen. So lässt sich auch erkennen, wenn es richtigen Aussagen widerspricht.
+
+Pro Frage gibt es einen Durchgang ohne Eingriff und neun mit Eingriff. In genau einem der 64 Decoder-Layer (8, 32 oder 56) addiere ich den Vektor mit dem Faktor α = −1, +1 oder +2. Ein negatives Vorzeichen kehrt seine Richtung um. Das Modell wählt jeweils das wahrscheinlichste nächste Token. Der Startwert ist 42, das Kontextfenster umfasst 8.192 Tokens, die Ausgabe höchstens 512. Jede Kombination wird einmal gemessen [4].

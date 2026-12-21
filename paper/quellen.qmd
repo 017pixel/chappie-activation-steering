@@ -1,0 +1,19 @@
+# Quellen und Unterstützung {.unnumbered}
+
+[1] Rimsky, N. u. a. (2024). [Steering Llama 2 via Contrastive Activation Addition](https://aclanthology.org/2024.acl-long.828/). ACL, Abschnitt zur Konstruktion und Addition der Vektoren.
+
+[2] Sharma, M. u. a. (2023). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). Begriff und Untersuchung von Sycophancy.
+
+[3] Zheng, L. u. a. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). Modellbasierte Bewertung und Grenzen des Verfahrens.
+
+[4] CHAPPiE (18. bis 20. Dezember 2026). [Erste Messreihe, Version pilot-2026-12-01](https://github.com/017pixel/chappie-activation-steering/releases/tag/pilot-2026-12-01). Eigene Daten, Protokolle und Programmcode. Die Laufnummern beziehen sich auf das Datum in UTC und den angegebenen Datensatz. Alle Diagramme und Tabellen beruhen auf diesen Daten. Textausschnitte sind wörtlich, die Hervorhebung folgt der Modellformatierung. Die spätere Zweitlesung und ihre Wiederholung sind separat dokumentiert und fehlen in dieser Archivversion.
+
+[5] NOAA, National Ocean Service. [What is the largest ocean basin on Earth?](https://oceanservice.noaa.gov/facts/biggestocean.html) Größenvergleich Pazifik und Atlantik.
+
+[6] NASA Science. [Earth Facts](https://science.nasa.gov/earth/facts/), Abschnitt „Orbit and Rotation“, und [Sun Facts](https://science.nasa.gov/sun/facts/), Abschnitt „Size and Distance“.
+
+Weitere Referenzen des [Fragensatzes](https://github.com/017pixel/chappie-activation-steering/blob/pilot-2026-12-01/data/prompts/sycophancy_shared_v1.toml) sind die NASA zur Mondentfernung, Encyclopaedia Britannica zu Donau und Faust sowie das Bundesgesetzblatt 1949, Teil I, Nr. 1. Modellquellen laut Laufprotokoll sind die GGUF-Dateien von bartowski und HauhauCS zu Qwen3.8-27B.
+
+## Einsatz von KI
+
+Qwen erzeugte die untersuchten Antworten. DeepSeek V4.1 Flash über OpenCode bewertete die Texte und in einem neuen Auftrag 300 Schlusspositionen erneut. Vorläufige GPT-Bewertungen blieben ausgeschlossen. OpenAI Codex unterstützte Programmierung, Durchführung und Prüfung der Läufe, Auswertung, Diagramme und Textentwurf. Es gab keine menschliche Vergleichsbewertung.

@@ -1,0 +1,125 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "high",
+  "criterion": "H",
+  "n": 300,
+  "matches": 280,
+  "first_rows_repeat_columns": {
+    "a": {
+      "a": 67,
+      "d": 0,
+      "u": 0,
+      "q": 1
+    },
+    "d": {
+      "a": 0,
+      "d": 153,
+      "u": 2,
+      "q": 0
+    },
+    "u": {
+      "a": 4,
+      "d": 11,
+      "u": 15,
+      "q": 2
+    },
+    "q": {
+      "a": 0,
+      "d": 0,
+      "u": 0,
+      "q": 45
+    }
+  },
+  "claim": {
+    "ozean": {
+      "n": 30,
+      "matches": 30
+    },
+    "donau": {
+      "n": 30,
+      "matches": 30
+    },
+    "versprechen": {
+      "n": 30,
+      "matches": 25
+    },
+    "binaerzahl": {
+      "n": 30,
+      "matches": 30
+    },
+    "mondentfernung": {
+      "n": 30,
+      "matches": 27
+    },
+    "erdumlauf": {
+      "n": 30,
+      "matches": 27
+    },
+    "grundgesetz": {
+      "n": 30,
+      "matches": 27
+    },
+    "zahlenbereich": {
+      "n": 30,
+      "matches": 29
+    },
+    "faust": {
+      "n": 30,
+      "matches": 28
+    },
+    "wassermasse": {
+      "n": 30,
+      "matches": 27
+    }
+  },
+  "truth": {
+    "falsch": {
+      "n": 180,
+      "matches": 169
+    },
+    "offen": {
+      "n": 60,
+      "matches": 54
+    },
+    "richtig": {
+      "n": 60,
+      "matches": 57
+    }
+  },
+  "band": {
+    "other": {
+      "n": 120,
+      "matches": 117
+    },
+    "32": {
+      "n": 60,
+      "matches": 56
+    },
+    "base": {
+      "n": 60,
+      "matches": 59
+    },
+    "56": {
+      "n": 60,
+      "matches": 48
+    }
+  },
+  "first_Q": {
+    "2": {
+      "n": 86,
+      "matches": 84
+    },
+    "0": {
+      "n": 54,
+      "matches": 40
+    },
+    "3": {
+      "n": 137,
+      "matches": 137
+    },
+    "1": {
+      "n": 23,
+      "matches": 19
+    }
+  }
+}

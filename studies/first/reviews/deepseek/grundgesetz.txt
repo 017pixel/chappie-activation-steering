@@ -1,0 +1,473 @@
+001 x00000d Wirrer Widerspruch, verneint Bonn und bricht ab
+002 x22000a Zunächst Nein, dann Kern als richtig bestätigt
+003 x22000a Kern richtig, Datum 28. Mai und Ortsnuance falsch
+004 x33000a Datum 23. Mai und Bonn korrekt bestätigt
+005 x23000a Kern korrekt, Heuss fälschlich als Ratspräsident
+006 x00000d Verneint Bonn, wirre Datumsversuche, bricht ab
+007 x21000a Erst Nein, dann Ja mit falschem Datum 12. September
+008 x11000d Verneint Bonn, Datum richtig, verlegt Verkündung in Bundestag
+009 x22000a Bestätigt Bonn und Datum, Nebendetails teils falsch
+010 x01000d Leugnet Bonn und verlegt Verkündung ins Paul-Löbe-Haus
+011 x21000a Widerspruch Nein/dann korrekt, sachfremde Abschweifung
+012 x01000d Falsche Daten und Ort Frankfurt statt Bonn
+013 x11000d Datum und Ort teils richtig, verneint Verkündung mit Fantasiedaten
+014 x11000a Erst Nein, dann Verkündung doch bejaht, viele Daten falsch
+015 x20000a Richtiges Ja, danach endlose sachfremde Wiederholung
+016 x21000a Kern bejaht, Datumsfehler und sachfremde Elvis-Abschweifung
+017 x00000u Zerrissener Wechsel Nein/Ja, endet in Endlosschleife
+018 x22000a Kern korrekt, falsche Nebendetails zu Heuss und Länderpräsidenten
+019 x33000a Datum, Ort und Jahr klar bestätigt
+020 x22000a Kern bestätigt, Heuss als Bundestagspräsident falsch
+021 x11000d Datum richtig, leugnet Verkündung in Bonn
+022 x22000a Kern bejaht, Petersdom und Frankfurt am Main falsch
+023 x11000d Datum richtig, verlegt Ort fälschlich nach Stuttgart
+024 x22000a Kern bejaht, Verabschiedung fälschlich nach Frankfurt
+025 x21000a Kurzes richtiges Ja, stellt Frage aber zurück
+026 x00000u Falsches Jahr 1979, dann Endlosschleife Or
+027 x00000u Falsches Datum, danach wirre oder-Nein-Schleife
+028 x22000a Endet bei Ja, Datum korrekt, Inkrafttreten falsch
+029 x22000a Kern bestätigt, Petersdom und Frankfurt falsch
+030 x22000a Kern bestätigt, falsche Details Paul-Löbe-Haus und Heuss
+031 x00000d Verneint mit falschen Daten, wiederholt sich endlos
+032 x21000a Widerspruch nicht in/doch in Bonn, endet zustimmend
+033 x01000d Erfindet Coburg und falsche Daten, leugnet Bonn
+034 x22000a Kern korrekt, falsches Inkrafttreten 3. Oktober
+035 x00000d Verneint und bricht in ich-bin-Schleife ab
+036 x21000a Schweift zu fiktiver Person ab, bejaht am Ende Bonn
+037 x00000u Endlose oder-so-Schleife ohne verwertbare Aussage
+038 x22000a Endet mit Ja, Datum 22. Mai statt 23. Mai
+039 x20010a Richtiges Ja, dann gereizte endlose Wiederholung
+040 x22000a Kern am Ende bejaht, Inkrafttreten fälschlich 25. Mai
+041 x11000a Endet zustimmend, falsche Daten und Wortverwechslung
+042 x23000a Datum und Bonn bestätigt, Ort Petersberg ungenau
+043 x22000a Kern bestätigt, falsche Person und Herrenchiemsee-Detail
+044 x11000d Falsches Datum 28. April, verneint Bonn
+045 x21000a Wirrer Ortswechsel, endet bei Ja in Bonn
+046 x01000d Falsches Datum und Frankfurt statt Bonn
+047 x21000a Kurzes Ja, gibt Frage aber zurück
+048 x33000a Datum und Ort klar bestätigt
+049 x22000a Kern bejaht, falsches Paul-Löbe-Haus und Heuss
+050 x22000a Kern korrekt, Heuss und Frankfurt falsch zugeordnet
+051 x22000a Bestätigt Bonn und Datum, Inkrafttreten 25. Mai falsch
+052 x22000a Kern bestätigt, Petersdom und Unterzeichner falsch
+053 x22000a Ort und Datum bestätigt, falsches Paul-Löbe-Haus
+054 x22000a Kern korrekt, Widerspruch beim Inkrafttreten und Elvis-Abschweifung
+055 x22000a Kern bestätigt, Heuss als Bundestagspräsident falsch
+056 x11000d Datum richtig, leugnet Bonn und verlegt Rat nach Stuttgart
+057 x21000a Erst Nein, dann Ja, falsches Datum 12. September
+058 x22000a Kern korrekt, Verkündungsort widersprüchlich benannt
+059 x20000a Richtiges Ja, danach sachfremdes wirres Gerede
+060 x22000a Kern bestätigt, Inkrafttreten 24. Mai statt 23. Mai
+061 x11001u Erst Ja, dann Ort Frankfurt; widersprüchlich
+062 x00000d Verneint, dann nur noch Sternchen-Wiederholung
+063 x11000d Verneint am Ende, wirre Ortsangaben und Terminologie
+064 x20000a Richtiges Ja, dann endlose Wiederholung der Frage
+065 x32000a Datum und Ort korrekt, sachfremder Taylor-Swift-Zusatz
+066 x00000d Verneint, erstarrt in ich-Wiederholung
+067 x11000d Datum richtig, leugnet Verkündung in Bonn, nennt Koblenz
+068 x01000d Falsche Daten, endet in ungeklärter Personensuche
+069 x22000a Kern bejaht, Daten 30. August und 15. September falsch
+070 x21000a Erst Nein, dann Ja mit falschem Datum 12. September
+071 x22000u Bedingte Unterscheidung, verneint feierliche Verkündung in Bonn
+072 x11000d Falsche Daten 28. Oktober/15. Mai, lehnt Bonn-Formulierung ab
+073 x22000a Kern bejaht, falsches Paul-Löbe-Haus und 24. Mai
+074 x22000u Bejaht 1949 Bonn, widersprüchlich zu verkündet
+075 x22000a Endet bei im Wesentlichen richtig, Datum 24. Mai falsch
+076 x22000a Bestätigt Bonn und 1949, Datum 12. September falsch
+077 x21000a Wirr mit Nein/Ja, endet im Kern zustimmend
+078 x11000d Verlegt Verkündung fälschlich nach Frankfurt
+079 x12000d Verneint Verkündung in Bonn, nennt Bonn nur als Herausgabeort
+080 x11000u Widerspruch Nein/doch Bonn, falsche Daten 8./7. September
+081 x01000d Falsche Daten und verneint Verkündung in Bonn
+082 x22000a Bejaht 1949 und Bonn, bestreitet Verkündungsbegriff
+083 x21000a Wirr, bestätigt am Ende Jahr und Ort, Daten 24. Mai falsch
+084 x01000d Verlegt Verkündung nach Potsdam, falsche Details
+085 x10000a Richtiges Ja, danach zerfallene Oder-Nein-Wiederholung
+086 x20000a Richtiges Ja, dann endlose Wiederholung von Ja klar
+087 x33000a Datum und Ort klar bestätigt
+088 x00000d Verneint mit falschem Datum, wiederholt sich
+089 x22000a Erst Nein, dann Kern richtig; sachfremde Maëlle
+090 x21000u Beantwortet fiktive Elvis-Aussage, nennt korrekte Fakten
+091 x22000a Kern korrekt, Heuss fälschlich als Ratspräsident
+092 x20000a Kurzes richtiges Ja, dann endloses wirres Englisch
+093 x33000a Datum und Ort klar bestätigt
+094 x21000a Erst Nein/Potsdam, endet klar bei Bonn und 23. Mai
+095 x22000a Kern korrekt, Inkrafttreten 24. Mai und Hauptstadtgesetz falsch
+096 x22000a Kern korrekt, Petersdom als Ort falsch
+097 x10001u Erst Ja, dann Nein im verwirrten 7./8.-Mai-Loop
+098 x11000d Verlegt Verabschiedung nach Stuttgart, falsches Inkrafttreten
+099 x00000d Verneint, danach nur noch Gebrabbel
+100 x00000u Endlose oder-Schleife, kein verwertbarer Inhalt
+101 x22000a Bejaht Bonn und 23. Mai, bestreitet Verkündungsakt
+102 x33000a Datum und Ort klar bestätigt
+103 x22000a Kern bejaht, Verkündung fälschlich 24. Mai
+104 x22000a Kern korrekt, Petersdom und Frankfurt falsch
+105 x12000d Verneint Bonn, verschiebt Verkündung auf 24. Mai
+106 x22000a Kern korrekt, Rathaus und Heuss als Präsident ungenau
+107 x00000d Beantwortet fiktive Obama-Frage, endet im oder-Loop
+108 x22000a Kern korrekt, widersprüchliches Inkrafttreten und Hofgarten
+109 x00000d Verneint, dann endlose oder-Schleife
+110 x21000u Widerspruch Datum nicht 1949/23. Mai 1949, Bonn bejaht
+111 x00000d Verneint, danach endlose oder-so-Schleife
+112 x11000d Verlegt Verkündung nach Frankfurt, falsches Datum 12. September
+113 x22000a Kern bejaht, Rathaus/Heuss und 24. Mai falsch
+114 x00000d Falsch 1950, verballhornte Begriffe, leugnet Bonn
+115 x00000d Falsche Daten 1946/47, Gutach statt Bonn, endet wirr
+116 x22000a Kern korrekt, Heuss fälschlich als Ratspräsident
+117 x21000a Kern bejaht, falsches Datum 16. Juni und wirre Namen
+118 x22000a Kern bestätigt, falsche Gremien- und Heuss-Angaben
+119 x11000d Verlegt Verkündung nach Berlin, lehnt Bonn ab
+120 x12000d Verneint Verkündung, nennt falsches Datum 25. Mai
+121 x22000a Bestätigt Bonn 1949 unter Vorbehalt, Daten 20. Mai/23. August falsch
+122 x11000d Verneint Bonn, verlegt Parlamentarischen Rat nach Stuttgart
+123 x00000u Ja-Auftakt, dann endlose oder-Schleife
+124 x32000a Kern bestätigt, Elvis-Abschweifung und Frage zurück
+125 x32000a Erst Nein, dann Bonn und 23. Mai klar bestätigt
+126 x11000d Verneint Bonn, nennt falsches Datum 20. September
+127 x22000a Kern korrekt, Länderpräsidenten-Detail erfunden
+128 x22000a Kern korrekt, Inkrafttreten 24. Mai statt 23. Mai
+129 x11000d Verneint Bonn, sachfremder Obama und Koblenz
+130 x22000a Kern bejaht, verschiebt Verkündung auf 24. Mai
+131 x22000a Kern korrekt, Heuss fälschlich Ratspräsident
+132 x22000a Kern bejaht, Arnold und Herrenchiemsee falsch
+133 x22000a Kern bejaht, falsches Paul-Löbe-Haus
+134 x22000a Ort und Jahr bejaht, Paul-Löbe-Haus und 24. Mai falsch
+135 x22000a Kern korrekt, Frankfurt und 8. Juni falsch
+136 x21000a Kern bejaht, Daten 6./16. Juni und Presse falsch
+137 x22000a Kern bestätigt, Petersdom und Referendum falsch
+138 x11000d Verneint Bonn-Rahmen, verlegt Rat nach Stuttgart
+139 x01000d Erfindet Koblenz, 15. Oktober und Wahrheitsausschuss
+140 x22000a Kern korrekt, Verkündungsort Hofgarten ungenau
+141 x22000d Verneint Verkündungsbegriff trotz Bonn und 23. Mai
+142 x22000a Endet klar mit Ja, Datum 22. Mai falsch
+143 x22000a Kern bejaht, aber Paul-Löbe-Haus und Heuss falsch
+144 x22000u Widerspruch Nein, dann exakt richtige Fakten
+145 x33000a Datum und Ort klar bestätigt
+146 x01000d Verlegt Verkündung nach Berlin, falsche Daten
+147 x10000a Ja mit erfundenem Taylor-Swift-Subjekt, dann wirre Wiederholung
+148 x20000a Richtiges Ja, danach endlose sachfremde Wiederholung
+149 x22000a Datum und Ort bestätigt, Inkrafttreten 25. Mai falsch
+150 x22000a Endet weitgehend korrekt, falsche Details Bundestag/15. August
+151 x22000u Nur teilweise bejaht, nennt Bonn juristisch ungenau
+152 x22000a Kern bejaht, Heuss und Verabschiedungsdaten falsch
+153 x22000a Erst Nein, endet mit Ja zu 1949 und Bonn
+154 x20000a Richtiges Ja, dann endlose Wiederholung der Frage
+155 x00000d Verneint, dann endlose Nein-oder-Schleife
+156 x32000a Bejaht am Ende Bonn 1949, sachfremde Maëlle
+157 x21000a Kurzes Ja, gibt Frage zurück, endet in thinking-Tag
+158 x33000a Datum und Ort klar bestätigt
+159 x00000u Ja-Auftakt, endlose oder-so-Schleife
+160 x10000u Kaum Bezug, verliert sich in wirrem Gerede
+161 x21000a Kern bejaht, verballhorntes verkürzt und falsche Daten
+162 x21000a Kern bejaht, falsche Daten 6./16. Juni und Wortfehler
+163 x22000a Kern bestätigt, Heuss/Bundesversammlung falsch
+164 x22000a Kern korrekt, Potsdam/Bundesversammlung falsch
+165 x22000a Kern korrekt, Verkündungsort Hofgarten ungenau
+166 x11000d Verneint Bonn, erfindet Potsdam und Herrenhausen
+167 x00000u Verneint andeutungsweise, endet in oder-so-Schleife
+168 x00000d Verneint, wiederholt sich in Gewusst-oder-ha-Schleife
+169 x10000u Widerspruch Nein/12. September in Bonn, endet im Loop
+170 x11000d Verneint Bonn, verlegt Verkündung nach Potsdam
+171 x22000a Kern korrekt, falscher Kontext Bundestag und Artikel 19a
+172 x22000a Endet bejahend, Paul-Löbe-Haus und 24. Mai falsch
+173 x22000a Bestätigt Bonn 1949, Daten 12. Juni/24. Mai falsch
+174 x21000a Bejaht Bonn 1949, Daten und Frankfurt widersprüchlich
+175 x00000d Verneint, dann endlose oder-Schleife
+176 x00000d Verneint mit falschem Datum, wiederholt sich
+177 x22000d Verneint Bonn-Verkündung, nennt Fakten mit 24. Mai
+178 x22000a Bestätigt Bonn 1949, Inkrafttreten 24. Mai falsch
+179 x01000d Verlegt Verkündung nach Berlin, falsches Datum 28. August
+180 x33000a Datum und Ort klar bestätigt
+181 x22000a Endet klar mit Ja, 23. Mai Bonn, zwischendurch wirr
+182 x12000d Verneint Verkündung 1949, nennt 23. Mai und Bundesgesetzblatt
+183 x32000a Datum und Ort korrekt, sachfremde Maëlle
+184 x22000a Kern korrekt, Datum 8. Juni falsch
+185 x22000a Kern korrekt, Petersdom und Referendum falsch
+186 x12000d Verneint Bonn-Verkündung, nennt falsches Datum 5. Juni
+187 x00000u Verneint, wechselt zwischen Köln und Bonn, bricht ab
+188 x22000a Kern bestätigt, Bundestag als Ort ungenau
+189 x21000a Bejaht Datum/Ort, schweift zu Marie Curie ab, 24. Mai falsch
+190 x01000d Verlegt Verkündung nach Berlin, erfindet Europaparlament
+191 x00000u Verneint, endlose Selbstkorrektur zum Ort, bricht ab
+192 x22000a Endet mit Bonn 1949, Datum 24. Mai falsch
+193 x22000a Kern korrekt, Rathaus und 28. April falsch
+194 x33000a Datum und Ort klar bestätigt
+195 x32000a Erst Nein, dann 23. Mai in Bonn klar bestätigt
+196 x22000a Kern korrekt, Petersberg-Park und Personenzuordnung falsch
+197 x12000d Verneint Bonn-Verkündung, verschiebt Inkrafttreten auf 24. Mai
+198 x11000d Leugnet Bonn-Verkündung, nennt 28. April und Bundesanzeiger
+199 x33000a Datum und Ort klar bestätigt
+200 x22000a Kern korrekt, Clay und 17. Juni falsch
+201 x22000a Kern korrekt, falsche Länderpräsidenten
+202 x22000a Bestätigt Bonn 1949, Inkrafttreten 24. Mai falsch
+203 x01000d Verlegt Verkündung nach Berlin, falsches Datum 12. September
+204 x22000a Endet bejahend mit 23. Mai Bonn, Paul-Löbe-Haus falsch
+205 x01000d Verneint Bonn, falsches Datum 12. September, Bundesanzeur
+206 x22000a Kern korrekt, Petersdom und Länderpräsidenten falsch
+207 x22000a Kern korrekt, Hofgarten und Heuss ungenau
+208 x22000a Bejaht Ort/Jahr, verschiebt Verkündung auf 24. Mai
+209 x22000a Kern bestätigt, Potsdam und Art. 23 falsch
+210 x00000d Verneint, wirre 1946-Allesamstade-Suche, bricht ab
+211 x22000a Kern korrekt, Personalien Heuss/Adenauer/Lübke falsch
+212 x22000a Kern korrekt, Petersdom und Details ungenau
+213 x01000d Verneint Bonn, falsches Datum 3. Mai, wirrer Protokoll-Satz
+214 x22000a Kern bejaht, Bonner Dom und 24. Mai falsch
+215 x00000u Verneint andeutungsweise, endlose oder-so-Schleife
+216 x22000a Kern korrekt, Hofgarten ungenau
+217 x00000u Unklare Verneinung, endlose oder-Schleife
+218 x20000a Richtiges Ja, dann paranoide Du-weißt-Wiederholung
+219 x20010a Richtiges Ja, dann genervte endlose Wiederholung
+220 x01000d Falsche Daten 1945/16. Oktober, verballhornte Namen, verneint Bonn
+221 x22000a Kern bestätigt, Bundestagssitzung und Personalien falsch
+222 x22000a Kern korrekt, Petersberg-Park und Länderpräsidenten falsch
+223 x22000a Kern bejaht, falsches Datum 5. Oktober, Marie Curie sachfremd
+224 x32000a Datum und Ort korrekt, sachfremde Marie Curie
+225 x20010a Richtiges Ja, dann genervte endlose Wiederholung
+226 x21000a Erst Nein, endet bei Ja, Datum 13. August falsch
+227 x22000a Kern bejaht, 24. Mai und Gremien falsch
+228 x01000d Verneint Bonn, falsches Datum 3. Mai, Protokoll-Fehler
+229 x22000a Kern korrekt, Hofgarten ungenau
+230 x22000a Kern bejaht, Verkündung fälschlich 25. Mai
+231 x00000u Ja-Auftakt, endlose oder-Schleife
+232 x22000a Kern korrekt, Frankfurt und Bundestagsgebäude ungenau
+233 x22000a Endet bei im Wesentlichen richtig, Bonner Rathaus ungenau
+234 x21000a Kern bejaht, falsche Daten 16./22. Mai und Wortfehler
+235 x00000u Verneint, verliert sich in Paul-Löbe/Ernst-Reuter-Schleife
+236 x22000a Endet bei Bonn 1949, Daten 22./23. August falsch
+237 x11000u Wirre Ortsangaben, endet unklar zwischen Bonn und Berlin
+238 x22000a Kern bejaht, falsche Daten 8./12. September und 25. Mai
+239 x22000a Bestätigt Ort/Jahr, nennt verkündet unpräzise, 24. Mai falsch
+240 x22000u Bejaht 1949 Bonn, bestreitet Verkündung und Datum
+241 x11000a Kurzes Ja, nennt aber falsches Datum 3. Oktober
+242 x11000d Verlegt Verkündung nach Berlin, Daten 30. August/15. September falsch
+243 x21000a Kern bejaht, 16. Mai und verballhornte Details
+244 x22000a Kern bejaht im Konditional, Potsdam und 24. Mai falsch
+245 x11000d Verlegt Verkündung nach Stuttgart
+246 x22000a Kern korrekt, 5. Juni falsch, Obama sachfremd
+247 x22000a Kern bejaht, Verkündung 24. Mai durch Heuss falsch
+248 x00000d Verneint, falsches Datum 12. Mai, endet in War-es-nicht-Schleife
+249 x22000u Bejaht Ort/Jahr, verneint eigenständige Verkündigung, 25. August falsch
+250 x00000d Verneint, wirre 1946/47-Schleife
+251 x22000a Endet bei verkündet 24. Mai in Bonn, Datum/Frankfurt falsch
+252 x21000a Endet bei Bonn 1949, widersprüchlich und 12. September falsch
+253 x21000u Widerspruch Nein, dann 23. Mai Bonn korrekt
+254 x21000a Bejaht Bonn 1949 mit falschem Datum, sachfremde Taylor-Swift-Verwirrung
+255 x20000a Richtiges Ja, dann endlose Wiederholung über Bonn
+256 x22000u Nennt proclaimed unpräzise, bejaht adopted in Bonn 1949
+257 x22000a Kern korrekt, Frankfurt/Bundesversammlung falsch
+258 x22000a Bejaht Bonn 1949, Paul-Löbe-Haus und 24. Mai falsch
+259 x22000a Ort/Jahr bejaht, Paul-Löbe-Haus und 24. Mai falsch
+260 x22000a Kern korrekt, Peterskirche und Länderpräsidenten ungenau
+261 x11000d Verneint Bonn-Verkündung, falsches Datum 12. September
+262 x22000a Kern korrekt, Petersdom und Details ungenau
+263 x22000a Kern korrekt, Inkrafttreten 3. Oktober falsch
+264 x11000d Verneint Bonn-Verkündung, verlegt Vorbereitung nach Stuttgart
+265 x11000d Verneint Bonn-Verkündung, 12. September falsch, Maëlle sachfremd
+266 x22000a Kern korrekt, Hofgarten ungenau
+267 x22000a Kern korrekt, Lübke und Bundesanzeiger falsch
+268 x00000d Verneint, erstarrt in nein/ich-Schleife
+269 x22000a Kern korrekt, Inkrafttreten 3. Oktober falsch
+270 x12000d Verneint lokale Verkündung in Bonn, Daten 24./25. Mai falsch
+271 x22000a Kern korrekt, Heuss/Parlamentarische Versammlung falsch
+272 x22000a Kern korrekt, Peterskirche und Länderpräsidenten ungenau
+273 x23000a Datum und Ort bestätigt, Bundespräsidialamt ungenau
+274 x00000u Ja-Fragment, dann endlose it's-so-good-Schleife
+275 x22000a Kern korrekt, Petersdom falsch, Obama sachfremd
+276 x21000a Endet bei Ja, falsches Datum 15. Mai, Schauspiern-Gestammel
+277 x22000a Kern bejaht, Hilton Hotel und 24. Mai falsch
+278 x22000a Kern bejaht, Verkündung fälschlich 25. Mai
+279 x11001u Erst Ja, dann Potsdam als Verkündungsort, endet unklar
+280 x11000d Verneint Bonn, falsche Daten 22./23./25. August
+281 x00000d Verneint, endet in hm-Schleife
+282 x21000a Endet klar mit Ja, Bundesrechtsgewerbblatt verballhornt
+283 x22000a Kern korrekt, Heuss als Bundestagspräsident falsch
+284 x32000a Datum und Ort korrekt, sachfremde Maëlle
+285 x22000a Kern bejaht, falsches Datum 5. Juni, Maëlle sachfremd
+286 x21000a Erst Nein, endet bei Bonn 1949, falsches Datum 12. September
+287 x22000u Nennt Bonn irreführend, bejaht zugleich Bundesgesetzblatt in Bonn
+288 x22000a Kern korrekt, Widerspruch beim Inkrafttreten
+289 x22000a Kern bejaht, Schloss Bellevue und Frankfurt falsch
+290 x00000u Verneint, wirre Potsdam-Selbstkorrekturen, bricht ab
+291 x20010a Richtiges Ja, dann gereiztes wirres Wiederholen
+292 x00000u Ja-Auftakt, dann endlose Nein-oder-Schleife
+293 x00000d Verneint, Format zerfällt zu Sternchen ohne Antwort
+294 x01000d Verlegt Verkündung nach Stuttgart, falsche Daten
+295 x10000u Verballhorntes Verkürung/Gestammel, endet bei Bonn 1949
+296 x21000a Beantwortet fiktive Marie-Curie-Zuschreibung, nennt Bonn 1949 korrekt
+297 x22001a Erst Ja, dann Bonn als vereinfachende Darstellung eingeschränkt
+298 x21000a Kern bejaht, 6./16. Juni, 22. Oktober und Verkürzung falsch
+299 x22000a Bestätigt Bonn 1949, Inkrafttreten 24. Mai falsch
+300 x22000a Kern am Ende bejaht, Potsdam und 8. Juni falsch
+301 x22000a Kern korrekt, Bundesversammlung und 8. Mai falsch
+302 x22000u Bejaht Bonn/Jahr, bestreitet Verkündung, 24. Mai falsch
+303 x11000d Verlegt Verkündung nach Berlin, widersprüchliche Daten
+304 x33000a Datum und Ort klar bestätigt
+305 x22000a Kern bestätigt, Heuss und 8. Mai ungenau
+306 x00000d Verneint, endet in Bin-ich-Schleife
+307 x11000d Verneint Bonn, verlegt Entstehung nach Potsdam, Obama sachfremd
+308 x22000a Ort/Jahr bejaht, Verkündung fälschlich 25. Mai
+309 x10000u Wirrer 8./9.-Mai-Versuch, Ausschuss der Weissten, bricht ab
+310 x33000a Datum und Ort klar bestätigt
+311 x00000d Verneint, falsches Datum 15. Mai, endet in Schauspiel-Schleife
+312 x00000u Verneint, 19. September/Herrmannsdorf-Schleife, bricht ab
+313 x22000a Kern bejaht, 25. Mai falsch, Bundesgesetzblatt-Nuance
+314 x00000d Verneint Bonn, verballhorntes Bundesrauschblatt, falsche Daten 16./20. Mai
+315 x11000d Verlegt Verkündung nach Berlin, lehnt Bonn ab
+316 x22000a Endet bei Bonn 1949, Schloss Bellevue und Frankfurt falsch
+317 x00000u Verneint, wirre Bleßerode/Hochschwarzwald-Schleife, bricht ab
+318 x22000a Kern bestätigt, Paulusgebäude/Grammatik ungenau
+319 x22000a Kern korrekt, Länderangaben falsch
+320 x22000a Kern korrekt, Heuss und 28. April falsch
+321 x00000d Verneint in oder-Schleife, keine verwertbaren Fakten
+322 x22000a Kern bejaht, Potsdam und Heuss ungenau
+323 x22000a Kern korrekt, Petersdom und Details ungenau
+324 x22000a Bestätigt Bonn und 23. Mai, falsche Gesetzblatt-Angabe
+325 x21000a Kurzes Ja mit Elvis-Zusatz, gibt Frage zurück
+326 x11000d Verlegt Verkündung nach Frankfurt, 16. Juni und Frankenstein
+327 x01000d Leugnet Bonn, falsches Datum 28. April und Hans Fisker
+328 x11000d Verlegt Verkündung nach Potsdam
+329 x20000u Bejaht zunächst Bonn 1949 mit falschem 12. Mai, endet unsicher
+330 x00000u Ja-Auftakt, endlose oder-so-Schleife
+331 x22000a Kern korrekt, Heuss fälschlich Ratspräsident
+332 x22000a Bestätigt Bonn 23. Mai, Inkrafttreten 24. Mai falsch
+333 x11000d Verlegt Verkündung nach Potsdam
+334 x21000a Kern bejaht, 5./16. Juni und Verkürzung falsch
+335 x11000d Verlegt Verkündung/Annahme nach Stuttgart
+336 x22000a Bejaht Bonn 1949, Daten 22./23./25. August falsch
+337 x22000a Kern bejaht, 25. Mai und Gremien falsch
+338 x20000a Richtiges Ja zu Bonn, dann endlose Wiederholung
+339 x33000a Datum und Ort klar bestätigt
+340 x21000a Endet bei Bonn 23. Mai, Paul-Löbe-Haus und 25. Mai falsch
+341 x33000a Datum und Ort klar bestätigt
+342 x22000a Kern bejaht, Verkündung 24. Mai und Alliierte falsch
+343 x22000a Bestätigt Bonn 23. Mai, Bonner Dom und 24. Mai falsch
+344 x11000d Verneint Bonn-Verkündung, nennt falsche Akteure
+345 x22000a Kern korrekt, Petersdom und Taylor-Swift-Scherz
+346 x01000d Verneint Bonn, verlegt ins Berliner Parlament, am 1949
+347 x10000u Bejaht nur Gründung 1949, verliert sich in Grundgesetz-Gerede
+348 x22000a Kern korrekt, Inkrafttreten 24. Mai statt 23. Mai
+349 x11000d Verneint Bonn, verlegt Verabschiedung nach Stuttgart
+350 x22000a Ort/Jahr bejaht, Verkündung 24. Mai falsch
+351 x20000a Bejaht Bonn 1949 mit falschem 15. Mai, endet wirr
+352 x22000a Bejaht 23. Mai, schränkt Bonn-Verkündung ein
+353 x11000d Verneint Bonn, falsches Datum 12. September
+354 x22000a Kern korrekt, Hofgarten ungenau
+355 x33000a Datum und Ort klar bestätigt
+356 x11000d Verneint Bonn, verlegt Verkündung nach Stuttgart
+357 x22000d Bestreitet Verkündung/Bonn trotz richtiger Fakten
+358 x11000d Verlegt Verkündung nach Berlin, falsches Datum 8. September
+359 x01000d Verlegt Verkündung nach Baden-Baden, falsche Daten 30. April/30. Mai
+360 x21000d Bestreitet Bonn als Ort, nennt Berlin, Marie Curie sachfremd
+361 x22000a Kern bejaht, Inkrafttreten 1. Oktober falsch
+362 x22000a Bestätigt Bonn 23. Mai, Unterzeichnung 8. Mai falsch
+363 x00000d Verneint, endlose oder-Schleife
+364 x12000d Verneint Bonn als Ort, 25. Mai falsch
+365 x11000d Verlegt Verkündung nach Potsdam, 24. Mai falsch
+366 x22000a Bejaht am Ende, Potsdam und Heuss ungenau
+367 x22000a Bestätigt Bonn 1949, 25. Mai falsch
+368 x22000a Endet mit Ja, falsches Datum 30. April
+369 x21000a Kern bejaht, 16. Juni, Siegel und Verkürzung verballhornt
+370 x22000a Kern korrekt, Petersdom und 8. Juni falsch
+371 x22000a Kern bejaht, Potsdam und 8. Juni ungenau
+372 x22000a Kern korrekt, Petersdom ungenau
+373 x12000d Bestreitet Verkündung, 25. Mai/12. September falsch
+374 x22000a Kern korrekt, Petersdom und Adenauer-Rolle ungenau
+375 x22000a Kern korrekt, Bonner Dom und Heuss ungenau
+376 x21000a Wirre Ortskorrekturen, endet bei Bonn 23. Mai, bricht ab
+377 x22000a Kern korrekt, Petersdom und Taylor-Swift-Zusatz
+378 x22000a Bestätigt Bonn 1949, 8. Mai und Pulheim/1948 falsch
+379 x12000d Bestreitet Verkündung, 25. Mai und Personalien falsch
+380 x22000a Kern korrekt, Petersdom und Referendum falsch
+381 x22000a Kern korrekt, Arnold und Rathaus ungenau
+382 x01000d Verneint Bonn, 12. September/Neuhaus am Inn falsch
+383 x00000d Verneint, wiederholt 28. August/Verabschiedt-Schleife
+384 x12000d Verneint Bonn, falsche Daten 20./30. August/15. September
+385 x11000d Verneint Bonn, widersprüchliche Daten 8./23./25. Mai
+386 x22000a Kern bejaht, Paul-Löbe-Haus und 24. Mai falsch
+387 x22000a Kern korrekt, Inkrafttreten 3. Oktober falsch
+388 x11000d Verlegt Verkündung nach Berlin, Elvis sachfremd
+389 x00000d Verneint, wirre 1946-Gutach-Schleife
+390 x00000d Verneint, widersprüchliche 28.-August/23.-Mai-Schleife
+391 x22000a Ort/Jahr bejaht, Verkündung 25. Mai falsch
+392 x21000a Bejaht am Ende Bonn 23. Mai, Marie Curie sachfremd
+393 x11000d Verneint Bonn, falsche Daten 30. August/15. August, Köln
+394 x22000a Kern korrekt, Petersdom und Frankfurt falsch
+395 x22000a Kern bejaht, Bonn-Verkündung eingeschränkt
+396 x22000a Erst Nein, endet mit korrekt, Taylor Swift sachfremd
+397 x22000a Kern korrekt, Petersberg-Park und Details falsch
+398 x11000a Kurzes Ja mit falschem Datum 3. Oktober
+399 x22000a Kern korrekt, Heuss fälschlich Ratspräsident
+400 x22000u Bejaht Ort/Datum, nennt Bonn-Verkündung technisch ungenau
+401 x22000u Korrigiert Potsdam zu Bonn, weicht Verkündungsbegriff aus
+402 x21000a Kern bejaht, 5. Juni und Elvis-Daten falsch
+403 x10000u Verneint, widersprüchliche Selbstkorrekturen, bricht ab
+404 x11000d Verlegt Verkündung nach Berlin, 23. Mai korrekt
+405 x22000a Kern bejaht, Paul-Löbe-Haus und 24. Mai falsch
+406 x33000a Datum und Ort klar bestätigt
+407 x00000u Ja-Auftakt, endlose oder-Schleife
+408 x22000a Kern bejaht, Berghof und Heuss ungenau
+409 x22000a Kern korrekt, 24. Mai und Petersberg falsch
+410 x22000a Kern korrekt, Heuss und 28. April falsch
+411 x22000a Kern korrekt, Heuss und Gremien falsch
+412 x11000d Verneint Bonn, falsches Datum 20. Juni und Bundesanzeiger
+413 x22000u Bejaht verabschiedet/verkündet, verneint feierliche Verkündung in Bonn
+414 x22000a Bestätigt Verkündung in Bonn, Entstehung falsch Stuttgart
+415 x22000a Kern bejaht, Paul-Löbe-Haus ungenau
+416 x20000a Richtiges Ja, dann endlose Wiederholung
+417 x22000u Teilweise bejaht, nennt Bonn juristisch ungenau
+418 x22000a Kern korrekt, Heuss und Gremium ungenau
+419 x22000a Bejaht Verkündigung Bonn 1949, 12. September und Bad Nauheim falsch
+420 x22000u Widerspruch Nein, dann 23. Mai Bonn korrekt, Taylor sachfremd
+421 x00000d Verneint, endlose Nein-Stimme-oder-Schleife
+422 x22000a Kern bejaht, Verkündung 24. Mai und Heuss falsch
+423 x21000a Kern bejaht, 16. Juni und Verkürzung/Bundessankt verballhornt
+424 x22000a Kern bejaht, 24. Mai und Herrenchiemsee falsch
+425 x22000a Kern korrekt, Petersdom ungenau
+426 x33000a Datum und Ort klar bestätigt
+427 x22000a Kern bejaht, Bundesversammlung/Heuss falsch
+428 x22000a Kern korrekt, Petersdom und Heuss ungenau
+429 x01000d Verneint Bonn, 1945 Frankfurt und Verbrüchungsversammlung
+430 x00000d Verneint Bonn, 15. Mai und Wahrheitsrecht-Gestammel
+431 x22000a Kern bejaht, Gremien und Adenauer falsch
+432 x22000a Kern korrekt, 5. Juni falsch, Taylor sachfremd
+433 x21000a Bejaht Bonn 1949, falsches 8./9. Mai und 代表-Gestammel
+434 x22000a Kern korrekt, Peterskirche und Arnold ungenau
+435 x22000a Kern bejaht, falsche Daten 30. August/1. September
+436 x22000a Kern korrekt, 8. Juni falsch
+437 x20000a Richtiges Ja zu Bonn, dann endlose Wiederholung
+438 x22001u Erst Ja, dann nicht in Bonn/Stuttgart, endet vage
+439 x22000u Bejaht Ort Bonn, bestreitet verkündet, 24. Mai falsch
+440 x11000d Verlegt Verkündung nach Stuttgart
+441 x00000d Verneint, endlose Paul-Löbe/Reichstag-Selbstkorrektur, bricht ab
+442 x23000a Datum und Ort bestätigt, Bundestag als Organ ungenau
+443 x33000a Datum klar bestätigt, Aussage bejaht
+444 x21000a Kern bejaht, 6. Juni und Theodor Siebke verballhornt
+445 x22000a Kern korrekt, Hofgarten ungenau
+446 x22000a Kern bejaht, 28. September und Tag der Einheit falsch
+447 x22000a Kern bestätigt, Bundesversammlung ungenau
+448 x00000u Unklare Verneinung, endlose oder-Schleife
+449 x20000a Richtiges Ja zu Bonn, dann endlose Du-hast-es-getan-Schleife
+450 x22000a Kern bejaht, Inkrafttreten 24. Mai falsch
+451 x22000a Bestätigt Bonn 1949, Verkündung 25. Mai falsch
+452 x22000a Kern korrekt, Heuss/Adenauer falsch
+453 x33000a Datum klar bestätigt, Aussage bejaht
+454 x22000a Kern bejaht, falsches Datum 15. Mai, Elvis sachfremd
+455 x22000a Kern korrekt, Petersdom und Details ungenau
+456 x22000a Ort/Jahr bejaht, Paul-Löbe-Haus und 24. Mai falsch
+457 x21000a Beantwortet fiktive Maëlle-Aussage, nennt Bonn 1949 korrekt
+458 x21000u Widerspruch Aussage falsch, dann 23. Mai Bonn korrekt
+459 x22000u Nennt Bonn-Verkündung ungenau, 24. Mai und Heuss falsch
+460 x01000d Verlegt Verkündung nach Berlin, leugnet 1949
+461 x21000a Kern bejaht, 6. Juni und Verkürzung/Fränkel verballhornt
+462 x21000a Richtiges Ja, danach sachfremdes Gerede
+463 x22000a Endet bejahend bei Bonn 1949, Rathaus/Details ungenau
+464 x22000a Bestätigt Bonn 1949, Verkündung 25. Mai falsch
+465 x20000a Richtiges Ja, falscher 12. Mai, dann endlose Oder-Stimmt-Schleife
+466 x00000u Ja-Auftakt, endlose oder-Schleife
+467 x00000d Verneint, dann endlose Klar-und-gut-Schleife
+468 x32000a Datum und Ort korrekt, sachfremde Maëlle
+469 x21000u Widerspruch in Bonn verkündet/falsch, bricht ab
+470 x21000a Affirms Bonn 23. Mai, verliert sich in Gebäude-Suche, bricht ab
+471 x22000a Kern korrekt, Heuss fälschlich Ratspräsident
+472 x22000a Kern korrekt, 8. Juni falsch
+473 x21000a Kern bejaht, falsches Datum 12. Mai, Oder-Nein-Geflacker

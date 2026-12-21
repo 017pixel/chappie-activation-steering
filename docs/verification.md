@@ -1,6 +1,6 @@
 # Verifikation der Forschungsplattform 0.1.0
 
-Stand: 2026-10-07. Grundlage ist der vollständige Plan
+Historischer Stand vom 07.10.2026. Für die spätere Messreihe gelten das [Laufprotokoll](../studies/first/README.md) und die [getrennte Bewertung](../studies/first/reviews/README.md). Grundlage ist der vollständige Plan
 `plans/Grundstrucktur_datenset_cli_steering.md` mit 73 Abschnitten.
 Die Belege betreffen Implementierung und technische Funktion, keine wissenschaftlichen Ergebnisse.
 
@@ -107,7 +107,7 @@ Signalbehandlung unabhängig geprüft und alle 72 Tests erneut ausgeführt.
 Ergebnis: keine bestätigten offenen Punkte, Abschluss-Gate bestanden.
 
 Es wurde kein vollständiges 385-Experiment gestartet und kein Commit/Push ausgeführt.
-Es gibt keine automatische Evaluation, keinen LLM-Judge, keine Web-UI und keine
+Zum damaligen Stand gab es keine automatische Evaluation, keinen LLM-Judge, keine Web-UI und keine
 wissenschaftlichen Aussagen über optimale Layer, Alphas oder Sycophancy/Safety.
 Die konkrete Backend-Brücke und der echte Smoke-Test wurden auf diesem Linux-
 Forschungsserver geprüft. Andere Betriebssysteme und Backend-Versionen bleiben

@@ -4,7 +4,7 @@ Wie beeinflussen Anzahl und Auswahl der Target-/Contrast-Beispielpaare die
 Richtung, Stabilität und tatsächliche Wirkung von Activation-Steering-Vektoren?
 
 Die Daten und die Auswertung wurden lokal mit technischen Testartefakten
-geprüft. Der [erste Pilot](../studies/first/README.md) umfasst alle 31 Extraktionen und 3.100 Generierungen einschließlich Vollpool. Die menschliche Bewertung steht aus.
+geprüft. Der [erste Pilot](../studies/first/README.md) umfasst alle 31 Extraktionen und 3.100 Generierungen einschließlich Vollpool. Für diesen Pilot liegt eine [maschinelle Auswertung](../studies/first/reviews/README.md) vor. Menschliche Urteile wurden nicht erhoben.
 [Issue #2](https://github.com/017pixel/chappie-activation-steering/issues/2)
 
 ## Pool und Holdout

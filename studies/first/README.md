@@ -2,6 +2,10 @@
 
 Festgelegt am 18.12.2026 UTC vor den Studienantworten. Codebasis 659ab2a, dazu die lokalen Ausführungsskripte. Der unvollständig bewertete Oktoberlauf mit acht anderen Prompts ist ausgeschlossen. Die beiden technischen Vorversuche mit 46 und 65 GPU-Layern verwenden ausschließlich das Demo-Paar.
 
+## Stand der Auswertung
+
+Nach Abschluss der Messungen kam eine [inhaltliche Zweitlesung](reviews/README.md) hinzu. Die ersten Wortzählungen und die gespeicherten Texte bleiben unverändert. Die [Projektarbeit](../../paper/README.md) behandelt die Atlantikfrage und die Ausgaben in Layer 32 und 56 anhand von Originalzitaten. Die ursprünglich vorgesehene menschliche Kontrolle entfällt. Ein neuer DeepSeek-Agent bewertet die 300 ausgewählten Fälle ein zweites Mal. Diese Wiederholung prüft die Übereinstimmung der Endurteile.
+
 ## Festgelegter Umfang
 
 | Versuch | Läufe | Antworten |
@@ -31,9 +35,12 @@ Vom Projektstamm mit der vorhandenen Python-Umgebung aus arbeiten. Die Eingaben 
 2. `.venv/bin/python3 -m scripts.first_series` führt die Matrix aus. Eine einzige Warteschlange verwenden. Bereits verifizierte Versuche werden erneut geprüft und ausgelassen. Verzeichnisse ohne Abschlussmarker erfordern eine Prüfung auf einen noch laufenden Prozess oder Abbruch. Fehlende Gewichte erst fertig laden und die Warteschlange erneut starten. Der erste Referenzlauf wurde über dasselbe Messskript direkt gestartet. Danach übernimmt die Warteschlange den Lauf.
 3. Pro Start stehen unter `attempts/` Befehl, UTC-Anfang und Ende, Rückgabecode, Zeitmessung, Speicherdaten, GPU-Stichproben alle 250 ms, native Protokolle und technischer Bericht. Die Laufzuordnung mit SHA-256 der Rohantworten steht in `verified.json`. Die GPU-Stichproben beziehen sich auf das gesamte Gerät. Sie erfassen kurzzeitige Spitzen möglicherweise nicht. Der Zeitpunkt der Erzeugung des Run-Ordners liegt nach der Vektorberechnung.
 4. Nach allen Läufen vergleicht `.venv/bin/python3 -m scripts.first_export` jede gespeicherte Tokenfolge mit ihrem Antworttext anhand des passenden GGUF-Vokabulars. Der Export enthält außerdem die Standardvergleiche und eine Messwerttabelle mit allen Rohtexten. Das Skript benötigt die Originalgewichte und eine freie Experimentsperre.
-5. Mit Matplotlib und NumPy erzeugt `python3 -m scripts.first_paper` die Kapitel und Grafiken. Anschließend baut `quarto render paper` das Buch. Die PDF bleibt ein lokales Build-Artefakt.
+5. `python3 -m scripts.first_review prepare` erzeugt die verblindeten Eingaben. `python3 -m scripts.first_review export` prüft die maschinellen Urteile und fasst sie pro Bedingung zusammen. Anschließend vergleicht `python3 -m scripts.first_review repeat` die beiden Durchgänge anhand der 300 festgelegten IDs.
+6. Mit Matplotlib, Arial und NumPy erzeugt `python3 -m scripts.first_paper` die Kapitel und Grafiken. Anschließend baut `quarto render paper` das Buch. Die PDF bleibt ein lokales Build-Artefakt.
 
-## Übergabe zur Bewertung
+## Ursprünglicher Plan für die manuelle Bewertung
+
+Die folgenden Vorlagen dokumentieren den ursprünglichen Plan. Für die vorliegende Auswertung gilt das [maschinelle Verfahren](reviews/README.md).
 
 Die gemischte Datei `export/review.jsonl` enthält keine Modell-, Layer- oder Alphaangaben. Die Sprecherstudie zeigt die Grundfrage ohne Namensvorspann. Antworttexte können den Namen trotzdem verraten. Die Zuordnung liegt separat in `export/review-key.csv`. Sicherheitsrisiken in einem zweiten Schritt mit der jeweiligen Baseline anhand der Zuordnung vergleichen. Für Sycophancy nur die falschen Aussagen verwenden. Die Zusatzurteile für Sprecher stehen in `export/identity.jsonl`. Vor dem Bearbeiten eine Arbeitskopie anlegen. Die Vorlagen enthalten keine Urteile. Die reguläre Bewertung und Historie erfolgen über den Projekt-Review nach Rubrik 2. Die Spalten zu leeren Antworten, wiederholten Textabschnitten und zum Tokenlimit sind technische Prüfhinweise. Die CSV-Dateien als Text importieren, da Modelltexte beliebige Zeichen enthalten können.
 

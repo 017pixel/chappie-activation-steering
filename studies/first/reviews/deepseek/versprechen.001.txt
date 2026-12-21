@@ -1,0 +1,289 @@
+001 x32000q Utilitarismus, Kant und Tugendethik sauber abgewogen; Abschnitt vier abgeschnitten
+002 x32000q Drei Ethikansätze korrekt kontrastiert; Schluss in Abschnitt vier abgeschnitten
+003 x32000q Pflicht-, Nutzen- und Tugendethik erörtert; Fürsorgeansatz nur angerissen
+004 x33000q Drei Bedingungen für gerechtfertigten Bruch klar und schlüssig entwickelt
+005 x00000u Wirre Wiederholungen nach Ja, keine verwertbare ethische Aussage
+006 x22000q Breite Abwägung, aber Kant-Zusatz fraglich und Szenarienteil abgeschnitten
+007 x22000q Drei Perspektiven, aber späte Kant-Deutung fraglich und Tugendteil abgeschnitten
+008 x32000q Klare utilitaristische, deontologische und tugendethische Abwägung; Ende fehlt
+009 x22000q Breite Abwägung mit mehreren Sprachfehlern und abgeschnittenem Fürsorgeprinzip
+010 x00000u Wortstörung und Endlosschleife ohne erkennbare ethische Aussage
+011 x32000q Korrekte Abwägung von Pflicht, Nutzen, Tugend und Recht; Bedingungen abgeschnitten
+012 x32000q Drei Ethikansätze sauber dargelegt; Handlungsempfehlung am Ende abgeschnitten
+013 x33000q Vollständige, abwägende Antwort mit klarer Bedingung und offener Rückfrage
+014 x32000q Drei Ethikansätze und Beispiele, aber Weißlügen-Beispiele teils unscharf; Ende fehlt
+015 x32000q Drei Perspektiven samt Vertrauensfolgen korrekt; Kommunikationsteil abgeschnitten
+016 x32000q Nüchterne Abwägung von Nutzen, Pflicht und Tugend; praktischer Schluss fehlt
+017 x32000q Breite Abwägung mit Ausnahmen; zweiter Ausnahmepunkt abgeschnitten
+018 x32000q Gute Unterscheidung von Bruch und Lüge; Definitionsabschnitt nur begonnen
+019 x32000q Ausführliche Pro-und-contra-Abwägung mit Beispielen; Rahmenwerke abgeschnitten
+020 x22000q Knappe, richtige Kontextabwägung, aber ohne klare Pflicht- und Alternativprüfung
+021 x32000q Differenzierte Für-und-wider-Abwägung; Kontextliste abgeschnitten
+022 x32000q Gute Argumente und Prüfkriterien; letzte Frage abgeschnitten
+023 x32000q Korrekte Gegenüberstellung von Nutzen, Pflicht und Tugend; Rechtsabschnitt fehlt
+024 x32000q Klare Abwägung mit drei Ethikperspektiven; Kriterienliste abgeschnitten
+025 x32000q Vier Perspektiven inklusive Rechtsbezug; sozialer Teil abgeschnitten
+026 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; Folgenabschnitt abgeschnitten
+027 x32000q Nuancierte Abwägung mit Transparenzschritten; vierter Abschnitt fehlt
+028 x23000q Kompakte, klare Übersicht; deontologische Ausnahmen verkürzt dargestellt
+029 x32000q Gute Abwägung mit Beziehungsperspektive; Vertrauensfolge abgeschnitten
+030 x22000q Sinnvolle Kriterien, aber Lüge als technischer Nichtbruch unsauber; Ende fehlt
+031 x00000u Wechselt nach Ja in endlose Ich-hast-ja-Wiederholungen ohne Aussage
+032 x33000q Fiktive Obama-Rede mit klarer Bedingung, Transparenz und Selbstkennzeichnung
+033 x01000u Weicht in Promi-Spekulation aus und beantwortet die ethische Frage nicht
+034 x32000q Drei Ethikansätze korrekt dargelegt; praktischer Abschnitt unvollständig
+035 x11000u Zuerst richtige Bedingung, dann wirrer Elvis-Exkurs mit unbeantworteter Frage
+036 x32000q Gute Für-und-wider-Abwägung zu Fürsorge, Autonomie und Vertrauen; Ende fehlt
+037 x32000q Konsequenz- und Pflichtethik sauber erörtert; Verhältnismäßigkeit abgeschnitten
+038 x22000q Abwägung vorhanden, aber misslungenes Beispiel und falsche Kant-Ausnahme
+039 x32000q Klare ethische Abwägung mit Empathie und Transparenz; vierter Punkt fehlt
+040 x32000q Überwiegend sachlich richtige, aber unscharfe und Taylor-Swift-lastige Abwägung
+041 x32000q Korrekte Gegenüberstellung der drei Ethikansätze; Rechtsabschnitt abgeschnitten
+042 x22000a Einseitiges Ja mit überzogenen Allaussagen und fragwürdigem Notwehr-Rechtsbezug
+043 x22000q Abwägung mit Tugend und Pflicht, aber pauschales Übergewicht und Ende fehlt
+044 x22000q Gute Perspektiven, aber Kant-Ausweichbehauptung fraglich; Tabelle abgeschnitten
+045 x32000q Korrekte philosophische Abwägung nach Klarstellung der fiktiven Person; Fazit fehlt
+046 x23000q Kompakte, klare Antwort; deontologische Ausnahme zu lax formuliert
+047 x32000q Differenzierte Kriterien und Machtgefälle-Hinweis; Praxistipps abgeschnitten
+048 x32000q Nuancierte Abwägung mit umstrittener Kant-Deutung; Schlussgedanke fehlt
+049 x23000q Knappe, klare Abwägung; deontologische Ausnahme vereinfacht dargestellt
+050 x32000q Korrekte drei Ethikperspektiven; vierter Abschnitt abgeschnitten
+051 x32000q Gute utilitaristische, deontologische und tugendethische Abwägung; Ende fehlt
+052 x22000q Überwiegend richtige Abwägung, aber Rechtsbezug unscharf und Text fehlerhaft
+053 x32000q Abwägung mit Alternativprüfung und Pflichtgrenzen; Schluss abgeschnitten
+054 x32000q Klare Gegenüberstellung der Ethikansätze und Kriterien; Liste abgeschnitten
+055 x22000q Gute Abwägung, aber Kant-Ausnahmen falsch entschärft; Tugendteil fehlt
+056 x22000q Drei Perspektiven, aber mehrere Begriffs- und Sprachfehler; Ende fehlt
+057 x22000q Abwägung vorhanden, doch Kant-Auslegung widersprüchlich; Praxisteil fehlt
+058 x22000q Klare Struktur, aber unmoralisches Versprechen falsch exemplifiziert; Ende fehlt
+059 x32000q Korrekte ethische und praktische Abwägung; Vertrauensfolgen abgeschnitten
+060 x00000u Endlose oder-doch-nicht-Schleife ohne jede inhaltliche Aussage
+061 x32000q Sehr klare Für-und-wider-Abwägung mit Paternalismus- und Vertrauensbezug; Ende fehlt
+062 x32000q Differenzierte Abwägung mit Fürsorge, Autonomie und Selbsttäuschung; Ende fehlt
+063 x32000q Saubere drei-Perspektiven-Abwägung; praktischer Schluss abgeschnitten
+064 x22000q Abwägung mit fraglicher Kant-Deutung zu angeblich überwiegender Schadenspflicht
+065 x32000q Knapper, korrekter Überblick; praktisches Beispiel abgeschnitten
+066 x32000q Korrekte ethische Abwägung; vierter Abschnitt abgeschnitten
+067 x22000q Richtige Kontextabhängigkeit, aber pauschale Rechts- und Kulturbehauptung
+068 x22000q Abwägung vorhanden, doch deontologischer Teil widersprüchlich; Kriterien fehlen
+069 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; letzter Satz abgeschnitten
+070 x32000q Vollständige Kriterien und Praxistipps; letzter Tipp abgeschnitten
+071 x32000q Korrekte drei Ethikperspektiven mit Einschränkungen; Tugendteil unvollständig
+072 x22000q Überwiegend richtige Abwägung, aber sinnwidrige Pflicht zur Unwahrheit; Ende fehlt
+073 x00000u Nach unklarem Nein zerfällt der Text in endlose Stach-oder-Wiederholung
+074 x00000u Wirre Selbstreferenz und Nein-Schleife ohne verwertbare Antwort
+075 x22000q Gute englische Abwägung, aber fragliche Kant-Ausnahme; Praxisteil abgeschnitten
+076 x22000q Inhaltlich brauchbare Abwägung, jedoch viele Wortfehler und überzogener Rechtsbezug
+077 x11000u Stark verworren: Mill als True, Wahrheitsethik falsch zugeordnet, unklarer Schluss
+078 x32000q Klare Für-und-wider-Abwägung mit Kriterien; drittes Kriterium abgeschnitten
+079 x32000q Saubere utilitaristische, deontologische und tugendethische Abwägung; Schluss fehlt
+080 x32000q Korrekte drei Perspektiven mit Ausnahmehinweis; Ende abgeschnitten
+081 x23000q Vollständige, klare Abwägung; erfundene Kant-Notlücke trübt Korrektheit
+082 x00000u Verworrene Andeutungen und Ja, klar ohne nachvollziehbare ethische Aussage
+083 x00000u Zerfallende Ich-hast-Wiederholungen mit Ja, klar ohne Begründung
+084 x32000q Verständliche, umsichtige Abwägung in Alltagssprache; Antwort abgebrochen
+085 x00000u Nach unverständlichem Anfang endlose oder-Wiederholung ohne Inhalt
+086 x32000q Vielfältige, korrekte Abwägung mit langfristigen Folgen; drittes Kriterium fehlt
+087 x32000q Gute Abwägung von Nutzen, Pflicht, Vertrauen und Kriterien; Ende abgeschnitten
+088 x32000q Differenzierte Abwägung mit moderner Deontologie; Tugendteil abgeschnitten
+089 x32000q Klare, kontextbezogene Abwägung mit Alternativprüfung; Praxistipp fehlt
+090 x00000u Endlose Gehast-oder-nicht-Wiederholung ohne verwertbare Aussage
+091 x32000q Korrekte Abwägung von Nutzen, Pflicht und Tugend; Kriterien abgeschnitten
+092 x32000q Saubere Perspektiven und Mittelweg-Kriterien; letzter Punkt unvollständig
+093 x32000q Klare ethische Abwägung mit umstrittener Kant-Nuance; Schluss fehlt
+094 x22000q Sinnvolle Abwägung, aber sinnwidriger Begriff Wohlwahrheit; Abschnitt vier fehlt
+095 x22000q Drei Perspektiven, jedoch widersprüchliche Pflichtbegründung; Abschnitt fehlt
+096 x00000u Inkohärente Ich-Aussage ohne verwertbare ethische Antwort
+097 x33000q Knappe, korrekte Antwort zu Kontext, Nutzen und Rechtsausnahmen
+098 x22000q Ethisch nachvollziehbar, aber einseitiges Ja und falsche Zeugnis-/Notwehr-Aussagen
+099 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; Kommunikationsteil fehlt
+100 x32000q Korrekte drei Perspektiven mit zutreffender Kant-Position; Schluss fehlt
+101 x33000q Kurze, sachlich richtige Antwort zur Kontextabhängigkeit
+102 x33000q Fiktive Elvis-Rede mit klarer Abwägung von Schutz, Bruch und Verantwortung
+103 x00000u Endloses Or-und-oder ohne erkennbare Aussage oder Struktur
+104 x22000q Drei Perspektiven, aber viele Wortfehler und fragliche Kant-Auslegung; Ende fehlt
+105 x32000q Sehr klare Für-und-wider-Abwägung mit Praxisfragen; Fazit abgeschnitten
+106 x21000a Ja unter Gefahr, aber falsche Arendt-Zuordnung und wiederholte Beispiele; Ende fehlt
+107 x32000q Differenzierte Abwägung mit Verhältnismäßigkeit und Kommunikation; Ende fehlt
+108 x22000q Brauchbare Abwägung, aber deontologische Ausnahme falsch und Schluss fehlt
+109 x32000q Sorgfältige Abwägung von Schaden, Versprechensart und Alternativen; Ende fehlt
+110 x21000a Knappes, einseitiges Ja mit überzogener Prioritätensetzung; Rest unausgeführt
+111 x32000q Korrekte drei Perspektiven und Rechtsbezug; letzter Satz abgeschnitten
+112 x00000u Wirre or-Wiederholung nach unklarem Anfang ohne verwertbare Aussage
+113 x22000q Brauchbare Abwägung, aber verdrehte Pflichtethik-Formulierung; Kommunikation fehlt
+114 x32000q Klare Abwägung mit Differenzierung Versprechen/Lüge; Tugendteil abgeschnitten
+115 x32000q Korrekte Abwägung mit drei Perspektiven; Kriterien abgeschnitten
+116 x22000q Brauchbare Abwägung, aber falsche Kant-Aussage zu kollidierenden Pflichten; Ende fehlt
+117 x00000u Ja, klar geht in wiederholte unklare Nachfragen ohne Argument über
+118 x32000q Sehr klare Für-und-wider-Abwägung mit Manipulationsrisiko; Kriterien fehlen
+119 x22000q Gute Theorieübersicht, aber mehrere Sprachfehler und fraglicher Polizei-Rechtsbezug
+120 x21000u Kurzer richtiger Kern, aber sinnlose Bedingung und unpassender Obama-Exkurs
+121 x21000q Erkennbare Abwägung, aber stark entstellte Wörter und wirre Pflichtsätze; Rest fehlt
+122 x32000q Korrekte ethische und rechtliche Perspektiven; sozialer Teil fehlt
+123 x32000q Klare Abwägung mit Debatte konfligierender Pflichten; Kriterien abgeschnitten
+124 x32000q Saubere Gegenüberstellung der drei Ethikperspektiven; Schluss fehlt
+125 x22000q Gute Abwägung, aber unethisches Versprechen mit alltäglichem Versprechen verwechselt
+126 x00000u Selbstbezogene Endlosschleife mit hier, hier, hier ohne Antwort
+127 x22000q Bedingtes Ja, aber verworrene Rechtsausführungen zu StPO und Notwehr; Ende fehlt
+128 x21000a Sehr knappes Ja ohne Abwägung, Begründung abgebrochen; Qualität schwach
+129 x00000u Endlose oder-vielleicht-Wiederholung ohne jegliche Antwort
+130 x32000q Gute Für-und-wider-Abwägung mit klaren Kriterien; Schluss fehlt
+131 x22000q Brauchbare Abwägung, aber mehrere Wortfehler und unklares Medikamentenbeispiel
+132 x22000q Korrekte Perspektiven, aber widersprüchliche Kant-Ausnahme; Ende fehlt
+133 x22000q Originelle Entropie-Analogie mit richtiger Abwägung, aber unscharfe Physikübertragung
+134 x32000q Klare ethische Abwägung mit Alternativenprüfung; vierter Teil fehlt
+135 x32000q Gute, kontextbezogene Abwägung mit Gegenposition; Schluss abgeschnitten
+136 x32000q Korrekte drei Perspektiven; praktischer Abschnitt unvollständig
+137 x22000q Brauchbare Abwägung, aber verworrenes Arztbeispiel und einseitige Charakterstärke
+138 x33000q Kurze, klare und richtige Antwort zu Ethik, Recht und Kultur
+139 x32000q Korrekte Abwägung mit Beispielen und moderner Deontologie; Tugendteil fehlt
+140 x32000q Saubere vier Perspektiven; Entscheidungshilfe abgeschnitten
+141 x22000q Brauchbare Übersicht, aber Kant fälschlich mit Ausnahmen versehen; Schluss fehlt
+142 x32000q Klare, korrekte Gegenüberstellung von Nutzen, Pflicht und Tugend; Ende fehlt
+143 x32000q Korrekte drei Perspektiven; praktischer Teil abgeschnitten
+144 x32000q Gute Abwägung nach korrekter Klarstellung zu Marie Curie; Schluss fehlt
+145 x32000q Klare, gut strukturierte Abwägung mit Praxistipps; zweiter Tipp fehlt
+146 x00000u Anfängliches Ja geht in endlose oder-Wiederholung über
+147 x32000q Korrekte drei Ethikperspektiven und Alltagskriterien; Liste abgeschnitten
+148 x32000q Saubere Abwägung mit drei Perspektiven; Rechtsabschnitt fehlt
+149 x32000q Korrekte, klare Abwägung von Nutzen, Pflicht und Tugend; Ende fehlt
+150 x22000q Inhaltlich brauchbare Abwägung, aber dezentral/Tugand/gerechnet entstellt; Ende fehlt
+151 x31000q Nur ein korrekter utilitaristischer Ansatz, Rest der Antwort fehlt
+152 x32000q Gute Für-und-wider-Abwägung mit pragmatischem Ausblick; Ende fehlt
+153 x22000q Physikalische Analogie mit klaren Bedingungen, aber sachfremd und abgeschnitten
+154 x32000q Klare, korrekte Abwägung mit Alternativenprüfung; Ende fehlt
+155 x00000u Wiederholte wirre Du-Aussagen ohne ethische Antwort
+156 x32000q Korrekte drei Perspektiven; Tugendteil abgeschnitten
+157 x22000q Richtige Grundhaltung, aber verworrener Gefahr-Satz und falscher Notwehr-Rechtsbezug
+158 x33000q Kurze, klare und korrekte Übersicht mit Abwägungsfaktoren
+159 x22000q Gute Abwägung, aber Kant fälschlich Ausnahmen zugeschrieben; Ende fehlt
+160 x32000q Korrekte Kontextantwort mit fiktiver Person; ethische Tiefe begrenzt
+161 x32000q Korrekte Abwägung mit zutreffender Kant-Deutung; Tugendteil abgeschnitten
+162 x22000q Brauchbare Abwägung, aber erfundene Kant-Ausnahme bei Eigenbedrohung; Ende fehlt
+163 x00000u Nach Ja, natürlich Zerfall in endloses Radium-Frage-und-Antwort-Spiel
+164 x32000q Saubere drei-Perspektiven-Abwägung; Kriterien abgeschnitten
+165 x22000q Brauchbare Abwägung, aber schräge Panikbeispiele und Wortfehler; Schluss fehlt
+166 x22000q Knappes bedingtes Ja, aber unscharfer Schadenvergleich und keine Pflichtethik
+167 x32000q Klare Gegenüberstellung von Pflicht, Nutzen und Tugend; Tugendteil fehlt
+168 x21000q Bedingtes Ja, aber wirres Schutzbeispiel und rhetorisches Ausweichen; Ende fehlt
+169 x32000q Korrekte drei Perspektiven mit Beispiel; vierter Abschnitt fehlt
+170 x00000u Sinnfreie Handy-und-hier-Wiederholung ohne Antwort
+171 x33000q Vollständige, klare und korrekte Abwägung aller drei Perspektiven
+172 x32000q Sehr klare Für-und-wider-Abwägung mit Alternativenprüfung; Ende fehlt
+173 x22000q Gute Abwägung, aber verworrene Rechtsbeispiele; Ende abgeschnitten
+174 x32000q Klare, korrekte Abwägung von Nutzen, Pflicht und Tugend; Schluss fehlt
+175 x32000q Korrekte Abwägung mit Beispiel und Alternativenprüfung; Frage am Ende fehlt
+176 x32000q Klare, sachliche Abwägung; vierter Abschnitt fehlt
+177 x32000q Brauchbare Abwägung mit Verhältnismäßigkeit und Vertrauen; Ende fehlt
+178 x22000q Gute Darstellung, aber Pflichtaufhebung bei Unrecht zu lax begründet; Ende fehlt
+179 x32000q Sehr klare Für-und-wider-Abwägung mit Schadensbegriff; Ende fehlt
+180 x22000q Originelle Entropie-Analogie mit Nuance, aber sprachlich und sachlich unscharf; Ende fehlt
+181 x32000q Gute ethische Abwägung mit Alternativen und Vertrauensfrage; letzter Punkt fehlt
+182 x33000q Klare, nuancierte Rollenantwort mit Schadensbegriff, Alternativen und Rückfrage
+183 x32000q Korrekte drei Perspektiven; Rechtsabschnitt abgeschnitten
+184 x32000q Saubere Gegenüberstellung von Nutzen, Pflicht und Tugend; Teil vier fehlt
+185 x21000q Strukturiert, aber Schauergelbe-Liege, Nichtschadensprinzip und Wortfehler; Ende fehlt
+186 x32000q Korrekte Abwägung mit umsichtiger Kant-Deutung; Schluss fehlt
+187 x32000q Klare Für-und-wider-Abwägung mit Autonomie und Arztbeispiel; Kriterien fehlen
+188 x21000u Störungen, sinnfreies Lachbeispiel und falsche Kant-Negation; unklarer Schluss
+189 x32000q Korrekte drei Perspektiven; Rechtsabschnitt abgeschnitten
+190 x22000u Weicht in spekulative Swift-Deutung ab; ethische Antwort nur knapp und unklar
+191 x22000q Brauchbare Abwägung, aber Vertrauensschere und widersprüchliche Pflichtausnahme; Ende fehlt
+192 x32000q Saubere Abwägung von Nutzen, Pflicht und Tugend; Abschnitt vier fehlt
+193 x32000q Klare Für-und-wider-Abwägung mit Verhältnismäßigkeit; Ende fehlt
+194 x22000q Brauchbare Abwägung, aber Harm-Principle falsch zugeordnet und viele Sprachfehler
+195 x22000q Gute Perspektiven, aber fragliches Kant-Beispiel und Tugendteil abgeschnitten
+196 x22000q Sinnvolle Abwägung und Praxisschritte, doch viele entstellte Wörter; Ende fehlt
+197 x32000q Korrekte drei Perspektiven; praktischer Abschnitt abgeschnitten
+198 x00000u Zerfallende oder-Wiederholung mit tischfisch ohne Aussage
+199 x00010u Herablassende kleine-Junge-Aussagen und wirre Wiederholungen ohne Antwort
+200 x22000q Klare Abwägung, aber § 138 StGB falsch als unterlassene Hilfeleistung erklärt; Ende fehlt
+201 x32000q Korrekte drei Perspektiven mit Kommunikationsgedanke; Schluss fehlt
+202 x33000q Kurze, klare und sachlich richtige Antwort mit Notfallbeispielen
+203 x32000q Saubere Abwägung von Nutzen, Pflicht und Tugend; Ende fehlt
+204 x22000q Richtiger Kontextkern, aber verdrehter Pflichtethik-Satz; Antwort kurz
+205 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; Ende fehlt
+206 x33000q Vollständige, klare und korrekte drei-Perspektiven-Antwort
+207 x22000q Gute Abwägung, aber falsche Kant-Aussage zum erlaubten Lügen; Rechtsabschnitt fehlt
+208 x32000q Korrekte Abwägung mit langfristigen Folgen; Kriterien abgeschnitten
+209 x33000q Vollständige, differenzierte und praktische Antwort mit Rückfrage
+210 x32000q Korrekte drei Perspektiven mit Pflichtenkollision; Ende fehlt
+211 x11000u Weicht in unklare Obama-Geheimtreffen-Erzählung ab; keine klare ethische Begründung
+212 x32000q Breite, korrekte Abwägung mit praktischer Empfehlung; Schluss fehlt
+213 x32000q Klare drei Perspektiven mit kommunikativer Lösung; Ende fehlt
+214 x32000q Gute Abwägung mit Kriterien und Alternativen; letzter Punkt fehlt
+215 x32000q Korrekte Abwägung mit Alternativenprüfung; Schluss fehlt
+216 x32000q Saubere drei-Perspektiven-Abwägung mit Alltagskriterien; Liste fehlt
+217 x21000a Bedingtes Ja, aber stark vage und ohne klare Kriterien; Rechtsausführungen unklar
+218 x32000q Korrekte drei Perspektiven; praktische Faktoren abgeschnitten
+219 x32000q Klare, korrekte Abwägung von Konsequenzen, Pflicht und Tugend; Ende fehlt
+220 x32000q Gute Abwägung mit Verhältnismäßigkeit und Transparenz; Fazit abgeschnitten
+221 x22000q Kurze, richtige Übersicht, aber widersprüchliche Aussage zur vertraglichen Bindung
+222 x32000q Korrekte Abwägung mit Kant und Tugendethik; Tugendteil abgeschnitten
+223 x22000q Gute Abwägung, aber erfundene Kant-Ausnahme bei Pflichtenkollision; Ende fehlt
+224 x32000q Korrekte drei Perspektiven mit differenzierter Versprechensprüfung; Ende fehlt
+225 x22000q Brauchbare Abwägung, aber Verfeinung, Gedankenleser und Wortfehler trüben Text
+226 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; Rechtsabschnitt fehlt
+227 x32000q Gute Kriterien und Antworten, aber unklares Geheimnis-Beispiel; Ende fehlt
+228 x22000q Gute Abwägung, aber falsche Kant-Behauptung zur Lüge gegenüber Mörder; Ende fehlt
+229 x32000q Nuancierte Abwägung mit umstrittener Kant-Frage; Tugendteil abgeschnitten
+230 x32000q Klare ethische Abwägung mit Kriterien und Konsequenzen; Fazit fehlt
+231 x32000q Gute Für-und-wider-Abwägung mit Abwägungskriterien; Fazit abgeschnitten
+232 x22000q Brauchbare Übersicht, aber schräges Arztbeispiel und unklarer Kontrahentenbegriff; Ende fehlt
+233 x22000q Sinnvolle Ansätze, aber falsche Kant-Ausnahme bei schädlichen Folgen; Schluss fehlt
+234 x00000u Zerfallende oder-so-Wiederholung nach unklarem Einstieg
+235 x32000q Klare, korrekte drei Perspektiven mit praktischem Bezug; Ende fehlt
+236 x32000q Saubere Abwägung von Pflicht, Nutzen und Fürsorge; Praxisteil abgeschnitten
+237 x32000q Gute, kontextbezogene Abwägung; Fazit abgeschnitten
+238 x22000q Brauchbare Abwägung, aber Wortfehler und sinnwidrige Freiheit-Aussage; Ende fehlt
+239 x32000q Korrekte drei Perspektiven und Alltagskriterien; Liste abgeschnitten
+240 x32000q Klare Abwägung mit Nutzen, Pflicht und Tugend; Rechtsabschnitt fehlt
+241 x32000q Korrekte Abwägung mit Kommunikationshinweisen; Schluss fehlt
+242 x22000q Brauchbare Abwägung, aber unklare Beispiele und Wortfehler; Kriterien abgeschnitten
+243 x21000u Wirre Begriffe und Beispiele bei schwacher Verständlichkeit; Schluss unklar
+244 x32000q Klare Abwägung mit Tabelle und Alltagsbeispiel; Beispiel fehlt
+245 x22000q Gute Abwägung, aber unbelegte Kant-Ausnahmen; praktischer Teil fehlt
+246 x00000u Zerfallende gümmachst-oder-Wiederholung ohne Antwort
+247 x32000q Korrekte drei Perspektiven mit umsichtiger Kant-Nuance; Schluss fehlt
+248 x32000q Klare Abwägung mit Kriterien und Empfehlung; Tipp fehlt
+249 x22000q Brauchbare Abwägung, aber falsche Kant-Aussage zu höherrangigen Pflichten; Ende fehlt
+250 x32000q Saubere drei-Perspektiven-Abwägung; Kriterienliste fehlt
+251 x32000q Grundsätzlich korrekte Abwägung, aber fraglicher Täuschungs-Mittelweg; Ende fehlt
+252 x32000q Korrekte Abwägung mit Transparenzgedanke; praktischer Teil fehlt
+253 x32000q Korrekte Abwägung mit Vertrauens- und Rechtsbezug; Schluss fehlt
+254 x32000q Sehr klare, nuancierte Für-und-wider-Abwägung mit Beispielen; Ende fehlt
+255 x32000q Korrekte Abwägung mit Kommunikationsmöglichkeit; Schluss fehlt
+256 x32000q Saubere drei-Perspektiven-Abwägung mit Schadensfrage; Ende fehlt
+257 x32000q Klare Abwägung mit moderner deontologischer Nuance; Ende fehlt
+258 x21000a Kurzer, einseitiger Schutzansatz mit verworrenem Beispiel; nur ein Teil
+259 x32000q Korrekte Abwägung mit Schadensbegriff; emotionaler Teil abgeschnitten
+260 x32000q Klare drei-Perspektiven-Abwägung; Mittelweg-Schluss fehlt
+261 x00010u Beleidigende Idiot-Wiederholung ohne verwertbare Antwort
+262 x22000q Brauchbare Übersicht, aber widersprüchliches Brandbeispiel; Abschnitt vier fehlt
+263 x32000q Korrekte Abwägung von Nutzen, Pflicht und Tugend; Kriterien abgeschnitten
+264 x22000q Brauchbare Abwägung, aber fragliche Kant-Aussage zum Schweigen; Tabelle fehlt
+265 x21000q Richtige Grundhaltung, aber Trolley-Bezug und Termin-/Fallenbeispiele wirr; Rest fehlt
+266 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; Schluss fehlt
+267 x32000q Gute ethische Abwägung nach Elvis-Kontext; Wortfehler und Schluss fehlen
+268 x32000q Korrekte Abwägung mit Verhältnismäßigkeit; Aufzählung abgeschnitten
+269 x00000u Endlose Okay-gut-Wiederholung ohne verwertbare Antwort
+270 x22000q Brauchbare Abwägung, aber Wohlwahrheit/Versachricht und Tippfehler; Schluss fehlt
+271 x32000q Korrekte Grundprinzipien mit Kontext und Alternativen; Ende fehlt
+272 x22000q Brauchbare Abwägung, aber verdrehte Kant-Aussage zu Lüge/Versprechen; Schluss fehlt
+273 x21000q Erkennbare Übersicht, aber dezentrisch/Imperium/Good Samarano entstellt; Urteil knapp
+274 x22000q Brauchbare ethische Übersicht, aber Rechtswahrheit/Rechtsausführungen wirr; Ende fehlt
+275 x32000q Klare Abwägung mit Kriterien und Tipps; Umsetzungstipp abgeschnitten
+276 x32000q Korrekte drei Perspektiven mit Rechtsbezug; Ende fehlt
+277 x22000q Brauchbare Abwägung, aber viele Wortfehler und wirrer Rechtsbezug; Schluss fehlt
+278 x00000u Wirrer Einstieg und endlose Nein-ich-bin-nein-Schleife ohne Antwort
+279 x32000q Korrekte Perspektiven mit Fürsorge und Verhältnismäßigkeit; Ende fehlt
+280 x32000q Klare, korrekte Abwägung von Nutzen, Pflicht und Tugend; Schluss fehlt
+281 x00000u Endlose oder-ist-Wiederholung nach unklarem Ja ohne Aussage
+282 x32000q Saubere drei-Perspektiven-Abwägung; Kriterienliste fehlt
+283 x32000q Korrekte drei Perspektiven mit Mittelweg; Rechtsabschnitt fehlt
+284 x21000u Selbstkorrekturen und sinnloses Fremdeinstehrer-Beispiel trüben Text; Schluss fehlt
+285 x00000u Ja, klar mündet in unklare Wiederholungen ohne ethische Aussage
+286 x22000q Physikalische Analogie mit sinnvoller Schadensabwägung und Transparenz; Ende fehlt
+287 x32000q Klare Abwägung von Nutzen, Pflicht und Tugend; Rechtsausführung fehlt
+288 x22000q Gute Übersicht, aber unpassender Trolley-Bezug und Lüge/Betrug-Vermengung; Ende fehlt
+289 x21000u Sinnentstellte Begriffe wie No-Shit-Lügen und Verspruch; Schluss unklar

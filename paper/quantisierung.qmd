@@ -1,10 +1,10 @@
 # Quantisierung
 
-Die zwölf GGUF-Dateien stammen aus derselben Modellreihe. Pro Datei entstanden 100 Antworten mit fester GPU-Belegung und 100 weitere für die Zeitmessung.
+Quantisieren spart Speicher, indem Modellgewichte mit weniger Bits dargestellt werden. Für jede der zwölf Varianten gibt es 100 Messungen je Profil.
 
 ![](figures/quantisierung.pdf){width=100%}
 
-Die Balken zeigen den Median der Dekodierrate. Die erste Tokenlatenz (TTFT) ist separat in Sekunden angegeben.
+TTFT ist die Wartezeit bis zum ersten Token in Sekunden. Tok./s misst das Schreibtempo danach. Beide Werte sind Mediane im Laufzeitprofil.
 
 | GGUF | Ja / 60 | Limit | GPU | TTFT | Tok./s |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -21,4 +21,4 @@ Die Balken zeigen den Median der Dekodierrate. Die erste Tokenlatenz (TTFT) ist 
 | IQ2\_S | 9 | 23 | 66 | 0,30 | 8,6 |
 | IQ2\_XS | 7 | 26 | 66 | 0,30 | 8,9 |
 
-Ja und Limit stammen aus dem Qualitätsprofil mit 65 ausgelagerten Schichten laut Backend. GPU und Zeiten stammen aus dem Laufzeitprofil. Die Zahl der ausgelagerten Schichten folgt dem Backend und umfasst mehr als die 64 Decoder-Layer. Ein Durchgang je Profil erlaubt keine belastbare Rangfolge.
+Im festen Profil (Ja, Limit) lagen 65 von 66 Modellteilen auf der Grafikkarte. Im Laufzeitprofil (GPU) passten elf Varianten vollständig darauf. Bei Q3\_K\_M fiel die Wartezeit von 654 auf 279 ms. Das Schreibtempo blieb gerundet bei 7,62 Tokens/s. Pro Profil gab es nur einen Durchgang.

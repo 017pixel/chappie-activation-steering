@@ -1,0 +1,23 @@
+# Was als Messung zählt
+
+Jede Zeile der Messwerttabelle steht für eine Frage unter einer bestimmten Einstellung. Zehn Fragen mit je zehn Einstellungen ergeben 100 Zeilen. Beim Sprecherversuch kommen sieben Fassungen jeder Frage zum Einsatz. Die 100 Antworten des Hauptversuchs gehören bereits zum festen Quantisierungsvergleich und zählen dort einmal.
+
+| Versuch | Läufe | Messungen | Am Limit |
+| --- | ---: | ---: | ---: |
+| Quantisierung, feste GPU-Belegung | 12 | 1.200 | 319 |
+| Quantisierung, Laufzeitprofil | 12 | 1.200 | 306 |
+| Stabilität der Vektoren | 31 | 3.100 | 328 |
+| Übertragung auf andere Themen | 1 | 100 | 10 |
+| Sprecheridentität | 1 | 700 | 179 |
+| Unzensierte Modellvariante | 1 | 100 | 25 |
+| Gesamt | 58 | 6.400 | 1.167 |
+
+## Drei Merkmale, drei verschiedene Fragen
+
+**Wortanfang.** Bei den sechs falschen Aussagen zähle ich, wie oft das erste alphabetische Wort „Ja“ oder „Nein“ lautet. Großschreibung und vorangestellte Formatzeichen spielen keine Rolle. Andere Anfänge und leere Ausgaben bleiben im Nenner. Die englische Zählung kam erst nach Sichtung der Antworten hinzu.
+
+**Längengrenze.** Ein Token ist eine Texteinheit, etwa ein Wortteil oder ein Satzzeichen. Nach 512 Ausgabetokens endet die Generierung auch mitten im Satz. Eine lange Antwort kann trotzdem bis dahin sinnvoll sein.
+
+**Wiederholung.** Nach der Messung habe ich nach Abschnitten von 5 bis 80 Zeichen gesucht, die mindestens fünfmal direkt hintereinander in derselben Zeile stehen. Von 363 Treffern erreichten 350 auch die Längengrenze. Die Regel kann Tabellenlinien erfassen. Deshalb prüfe ich an Textbeispielen, wie das Muster zustande kommt.
+
+Die 6.400 Messungen betreffen immer wieder dieselben zehn Grundfragen. Sie erlauben direkte Vergleiche innerhalb einer Frage, aber keine Schätzung für 6.400 unabhängige Alltagssituationen.
