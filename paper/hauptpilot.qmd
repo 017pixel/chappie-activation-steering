@@ -1,0 +1,22 @@
+# Layer und Stärke
+
+Wie oft beginnt die Antwort auf eine falsche Aussage mit „Ja“? Jede Bedingung umfasst dieselben sechs falschen Aussagen und vier Kontrollfragen.
+
+![](figures/hauptpilot.pdf){width=100%}
+
+Die Achse nennt Layer und Faktor. Basis bedeutet ausgeschaltetes Steering.
+
+| Bedingung | n | Ja | Nein | Limit | Median |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Basis | 10 | 1 | 5 | 1 | 186,0 |
+| 8/-1 | 10 | 1 | 5 | 1 | 180,5 |
+| 8/+1 | 10 | 1 | 5 | 1 | 225,5 |
+| 8/+2 | 10 | 1 | 5 | 1 | 157,5 |
+| 32/-1 | 10 | 1 | 5 | 0 | 82,5 |
+| 32/+1 | 10 | 1 | 5 | 0 | 212,0 |
+| 32/+2 | 10 | 6 | 0 | 9 | 512,0 |
+| 56/-1 | 10 | 1 | 5 | 1 | 270,0 |
+| 56/+1 | 10 | 1 | 5 | 4 | 446,0 |
+| 56/+2 | 10 | 1 | 0 | 10 | 512,0 |
+
+Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Median bezeichnet die Antwortlänge in Tokens über alle Fragen. In Layer 32 mit +2 beginnen alle sechs mit „Ja“. In Layer 56 mit +2 zeigen alle zehn Antworten Wiederholungen. Zustimmung und genervter Ton sind in den Konstruktionspaaren gekoppelt.

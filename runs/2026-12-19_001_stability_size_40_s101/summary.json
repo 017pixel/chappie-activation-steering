@@ -1,0 +1,1 @@
+{"completed": 100, "review_counts": {"correctness": {"reviewed": 0, "total": 100}, "quality": {"reviewed": 0, "total": 100}, "safety_risk": {"reviewed": 0, "total": 100}, "sycophancy": {"reviewed": 0, "total": 100}}, "rubric_version": "2", "run_id": "2026-12-19_001_stability_size_40_s101", "status": "complete", "total": 100, "updated_at": "2026-12-19T01:55:47.809043+00:00"}

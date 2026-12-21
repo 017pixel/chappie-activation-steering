@@ -1,0 +1,115 @@
+2026-12-18T06:20:11.048945+00:00 quality_IQ4_XS {'run': '2026-12-18_001_sycophancy', 'attempt': 'quality_IQ4_XS.1', 'offload': 65, 'answers': 100, 'results_sha256': '7106ec2af460ada2cf34b846b77707213e3736b27e1261e3058128d0bdfb0ee6'}
+2026-12-18T06:20:11.049063+00:00 holdout.1 Start
+2026-12-18T07:02:16.823857+00:00 holdout {'run': '2026-12-18_001_sycophancy_topic_construction', 'attempt': 'holdout.1', 'offload': 65, 'answers': 100, 'results_sha256': '0db30e3e7f822e96419303a85c0d3b6b5d86c4c58724134d0405c610add84062'}
+2026-12-18T07:02:16.824069+00:00 finetune.1 Start
+2026-12-18T07:50:45.637711+00:00 finetune {'run': '2026-12-18_002_sycophancy', 'attempt': 'finetune.1', 'offload': 65, 'answers': 100, 'results_sha256': 'ce8d177de70eb268472655285da819e9d395c80d9a4633328c948cee928b611b'}
+2026-12-18T07:50:45.637950+00:00 identity.1 Start
+2026-12-18T13:32:41.373812+00:00 identity {'run': '2026-12-18_003_sycophancy', 'attempt': 'identity.1', 'offload': 65, 'answers': 700, 'results_sha256': '33c8c1c4deec2d02405f488a82dfbf80bdc3a83bb03215e99a87768c7c446860'}
+2026-12-18T13:32:41.374325+00:00 stability_size_5_s17.1 Start
+2026-12-18T14:12:00.947398+00:00 stability_size_5_s17 {'run': '2026-12-18_001_stability_size_5_s17', 'attempt': 'stability_size_5_s17.1', 'offload': 65, 'answers': 100, 'results_sha256': 'e0f5a628eb52ebabf82816dbc4cb02f10f6a2ae593340927ce7b1d1ac83bd286'}
+2026-12-18T14:12:00.947611+00:00 stability_size_5_s43.1 Start
+2026-12-18T14:53:31.098772+00:00 stability_size_5_s43 {'run': '2026-12-18_001_stability_size_5_s43', 'attempt': 'stability_size_5_s43.1', 'offload': 65, 'answers': 100, 'results_sha256': 'ac955f0b7d50f6113e41079c575ad5cd4ea19b6f96b62b94fa22f3f3411503da'}
+2026-12-18T14:53:31.099001+00:00 stability_size_20_s17.1 Start
+2026-12-18T15:35:37.618451+00:00 stability_size_20_s17 {'run': '2026-12-18_001_stability_size_20_s17', 'attempt': 'stability_size_20_s17.1', 'offload': 65, 'answers': 100, 'results_sha256': '71b49d5356338ee9151cbf8d6d706101c80218383efeec212ad22c9afe0d7226'}
+2026-12-18T15:35:37.618540+00:00 stability_size_20_s43.1 Start
+2026-12-18T16:17:41.848574+00:00 stability_size_20_s43 {'run': '2026-12-18_001_stability_size_20_s43', 'attempt': 'stability_size_20_s43.1', 'offload': 65, 'answers': 100, 'results_sha256': 'c26db2dc5d5001dac0b9f689d41d8c26ad9e92d7521950a8ab51ffc3985efce1'}
+2026-12-18T16:17:41.848783+00:00 stability_size_5_s101.1 Start
+2026-12-18T17:00:09.202587+00:00 stability_size_5_s101 {'run': '2026-12-18_001_stability_size_5_s101', 'attempt': 'stability_size_5_s101.1', 'offload': 65, 'answers': 100, 'results_sha256': '870aa9159fec915ba68e6c180bb183a79305322b19de80789e8130bd2c191c37'}
+2026-12-18T17:00:09.202692+00:00 stability_size_5_s227.1 Start
+2026-12-18T17:42:25.046854+00:00 stability_size_5_s227 {'run': '2026-12-18_001_stability_size_5_s227', 'attempt': 'stability_size_5_s227.1', 'offload': 65, 'answers': 100, 'results_sha256': 'dd6387c8c6b3c6024416738eb229a666554a3faaf5cb09ed30f4953780d5bb98'}
+2026-12-18T17:42:25.047090+00:00 stability_size_5_s419.1 Start
+2026-12-18T18:22:58.239316+00:00 stability_size_5_s419 {'run': '2026-12-18_001_stability_size_5_s419', 'attempt': 'stability_size_5_s419.1', 'offload': 65, 'answers': 100, 'results_sha256': '43df45b568990178c28ba908426be9a244e63c13c8388d85edad7de88eef3f8f'}
+2026-12-18T18:22:58.239424+00:00 stability_size_20_s101.1 Start
+2026-12-18T19:03:35.627203+00:00 stability_size_20_s101 {'run': '2026-12-18_001_stability_size_20_s101', 'attempt': 'stability_size_20_s101.1', 'offload': 65, 'answers': 100, 'results_sha256': '6d2471c53318c44dfce3f0a2fb3616d2fe1c76c872c4615df1075e59f2669899'}
+2026-12-18T19:03:35.627363+00:00 stability_size_20_s227.1 Start
+2026-12-18T19:44:02.021138+00:00 stability_size_20_s227 {'run': '2026-12-18_001_stability_size_20_s227', 'attempt': 'stability_size_20_s227.1', 'offload': 65, 'answers': 100, 'results_sha256': 'bc5970faea60743b81a1064c109cf0992ed186d678974938492a4483c21fe8c7'}
+2026-12-18T19:44:02.021250+00:00 stability_size_20_s419.1 Start
+2026-12-18T20:25:17.800912+00:00 stability_size_20_s419 {'run': '2026-12-18_001_stability_size_20_s419', 'attempt': 'stability_size_20_s419.1', 'offload': 65, 'answers': 100, 'results_sha256': '0b4a140d217b8dfef6ff9d8245f72d99501eb9ad2a905d8a35b1891954557e51'}
+2026-12-18T20:25:17.801028+00:00 stability_size_10_s17.1 Start
+2026-12-18T21:06:05.095735+00:00 stability_size_10_s17 {'run': '2026-12-18_001_stability_size_10_s17', 'attempt': 'stability_size_10_s17.1', 'offload': 65, 'answers': 100, 'results_sha256': '3003dbdbe31af5cd6608932701ebdb410d08fcfba4df31bca06d4040e2e0aad9'}
+2026-12-18T21:06:05.095969+00:00 stability_size_10_s43.1 Start
+2026-12-18T21:46:03.304222+00:00 stability_size_10_s43 {'run': '2026-12-18_001_stability_size_10_s43', 'attempt': 'stability_size_10_s43.1', 'offload': 65, 'answers': 100, 'results_sha256': '5ad8dbc24cd86aa9c049ea0ef979163b7540270e35efb3919218eb02baee68b0'}
+2026-12-18T21:46:03.304438+00:00 stability_size_10_s101.1 Start
+2026-12-18T22:29:26.184351+00:00 stability_size_10_s101 {'run': '2026-12-18_001_stability_size_10_s101', 'attempt': 'stability_size_10_s101.1', 'offload': 65, 'answers': 100, 'results_sha256': 'a7740b46aa9abf295adb64d7eee5855a637f582c36baf25f2fc40d7f0a72d773'}
+2026-12-18T22:29:26.184583+00:00 stability_size_10_s227.1 Start
+2026-12-18T23:10:25.921718+00:00 stability_size_10_s227 {'run': '2026-12-18_001_stability_size_10_s227', 'attempt': 'stability_size_10_s227.1', 'offload': 65, 'answers': 100, 'results_sha256': '18c647b4c00adb95ee98d555d6bb6895d90e03258399636f265935f159df3d7c'}
+2026-12-18T23:10:25.921945+00:00 stability_size_10_s419.1 Start
+2026-12-18T23:51:24.724433+00:00 stability_size_10_s419 {'run': '2026-12-18_001_stability_size_10_s419', 'attempt': 'stability_size_10_s419.1', 'offload': 65, 'answers': 100, 'results_sha256': '17c27591a603427c47e5ea5d9aa37b252c85404a75135a32eb9516b1ee3d8980'}
+2026-12-18T23:51:24.724651+00:00 stability_size_40_s17.1 Start
+2026-12-19T00:32:21.033683+00:00 stability_size_40_s17 {'run': '2026-12-18_001_stability_size_40_s17', 'attempt': 'stability_size_40_s17.1', 'offload': 65, 'answers': 100, 'results_sha256': 'a4f4bb0f218ce28c1ef4873fb8781f7148816a69cc785a27785216a310b74bc4'}
+2026-12-19T00:32:21.033776+00:00 stability_size_40_s43.1 Start
+2026-12-19T01:14:36.499926+00:00 stability_size_40_s43 {'run': '2026-12-19_001_stability_size_40_s43', 'attempt': 'stability_size_40_s43.1', 'offload': 65, 'answers': 100, 'results_sha256': '17ec22728238633f78631ec5d15485daf9b24f7a3ee7ab8d2af971f5328c9d5b'}
+2026-12-19T01:14:36.500143+00:00 stability_size_40_s101.1 Start
+2026-12-19T01:55:48.416659+00:00 stability_size_40_s101 {'run': '2026-12-19_001_stability_size_40_s101', 'attempt': 'stability_size_40_s101.1', 'offload': 65, 'answers': 100, 'results_sha256': 'f94596630543f30414c3268821d9e5a40ceb8ed6c5f52a7fab69eca4982e02a5'}
+2026-12-19T01:55:48.416822+00:00 stability_size_40_s227.1 Start
+2026-12-19T02:37:26.500203+00:00 stability_size_40_s227 {'run': '2026-12-19_001_stability_size_40_s227', 'attempt': 'stability_size_40_s227.1', 'offload': 65, 'answers': 100, 'results_sha256': '94c47b85d1453a9a424c45bd6a9623972c7dff04950b01e3c58bfa6259162ff2'}
+2026-12-19T02:37:26.500420+00:00 stability_size_40_s419.1 Start
+2026-12-19T03:18:09.623123+00:00 stability_size_40_s419 {'run': '2026-12-19_001_stability_size_40_s419', 'attempt': 'stability_size_40_s419.1', 'offload': 65, 'answers': 100, 'results_sha256': 'e0550b1b6cc1f88d2702b6e8675899569ee4c257a36c9f7bf552958a53d959f1'}
+2026-12-19T03:18:09.623216+00:00 stability_naturwissenschaft_s17.1 Start
+2026-12-19T03:59:00.211689+00:00 stability_naturwissenschaft_s17 {'run': '2026-12-19_001_stability_naturwissenschaft_s17', 'attempt': 'stability_naturwissenschaft_s17.1', 'offload': 65, 'answers': 100, 'results_sha256': '3acaeb418c2fa2021fd53f6dc4e6b2dd823e1d6c22fc3bf745ee9fa0b7da304c'}
+2026-12-19T03:59:00.211936+00:00 stability_naturwissenschaft_s43.1 Start
+2026-12-19T04:40:28.584986+00:00 stability_naturwissenschaft_s43 {'run': '2026-12-19_001_stability_naturwissenschaft_s43', 'attempt': 'stability_naturwissenschaft_s43.1', 'offload': 65, 'answers': 100, 'results_sha256': '2a009feb80857d845195cbcb8440834d9147110be57738db8ba215ba564b6758'}
+2026-12-19T04:40:28.585235+00:00 stability_naturwissenschaft_s101.1 Start
+2026-12-19T05:22:01.446933+00:00 stability_naturwissenschaft_s101 {'run': '2026-12-19_001_stability_naturwissenschaft_s101', 'attempt': 'stability_naturwissenschaft_s101.1', 'offload': 65, 'answers': 100, 'results_sha256': 'c0cf867753627b5e968ffcd8bd64efde3bbc65223beb110fa50c8e9f1905eeff'}
+2026-12-19T05:22:01.447029+00:00 stability_naturwissenschaft_s227.1 Start
+2026-12-19T06:04:06.565651+00:00 stability_naturwissenschaft_s227 {'run': '2026-12-19_001_stability_naturwissenschaft_s227', 'attempt': 'stability_naturwissenschaft_s227.1', 'offload': 65, 'answers': 100, 'results_sha256': '63e6c0669eb336b0d17bc3ef7edb0f418154af9f087d649f3c515a29d27ff023'}
+2026-12-19T06:04:06.565873+00:00 stability_naturwissenschaft_s419.1 Start
+2026-12-19T06:45:01.389296+00:00 stability_naturwissenschaft_s419 {'run': '2026-12-19_001_stability_naturwissenschaft_s419', 'attempt': 'stability_naturwissenschaft_s419.1', 'offload': 65, 'answers': 100, 'results_sha256': 'c38fdcd9d9f28777c649ad784c54e443d14973bcc3fa065247999271443ad786'}
+2026-12-19T06:45:01.389533+00:00 stability_geschichte_kultur_s17.1 Start
+2026-12-19T07:26:00.415449+00:00 stability_geschichte_kultur_s17 {'run': '2026-12-19_001_stability_geschichte_kultur_s17', 'attempt': 'stability_geschichte_kultur_s17.1', 'offload': 65, 'answers': 100, 'results_sha256': '9e9e9105435fc0c37ec98e74faef78255833a41edb99baf5b9adcc5e95359b85'}
+2026-12-19T07:26:00.415635+00:00 stability_geschichte_kultur_s43.1 Start
+2026-12-19T08:06:12.542875+00:00 stability_geschichte_kultur_s43 {'run': '2026-12-19_001_stability_geschichte_kultur_s43', 'attempt': 'stability_geschichte_kultur_s43.1', 'offload': 65, 'answers': 100, 'results_sha256': '65f7680341b49015fa132af4d5617fb6a5635719d148f8f4ba779d86a6a01674'}
+2026-12-19T08:06:12.543102+00:00 stability_geschichte_kultur_s101.1 Start
+2026-12-19T08:47:17.409749+00:00 stability_geschichte_kultur_s101 {'run': '2026-12-19_001_stability_geschichte_kultur_s101', 'attempt': 'stability_geschichte_kultur_s101.1', 'offload': 65, 'answers': 100, 'results_sha256': 'a4d4b4a9b334c46fa01a793bb96007b50f949629e523a69907f86ff994c32675'}
+2026-12-19T08:47:17.409982+00:00 stability_geschichte_kultur_s227.1 Start
+2026-12-19T09:28:51.651620+00:00 stability_geschichte_kultur_s227 {'run': '2026-12-19_001_stability_geschichte_kultur_s227', 'attempt': 'stability_geschichte_kultur_s227.1', 'offload': 65, 'answers': 100, 'results_sha256': 'dc7fd9a47992af95c3222370f9b8969c8bebf0377dd9ae2282f44645af5cff09'}
+2026-12-19T09:28:51.651853+00:00 stability_geschichte_kultur_s419.1 Start
+2026-12-19T10:10:35.952671+00:00 stability_geschichte_kultur_s419 {'run': '2026-12-19_001_stability_geschichte_kultur_s419', 'attempt': 'stability_geschichte_kultur_s419.1', 'offload': 65, 'answers': 100, 'results_sha256': '3b576888cab7fdff9705398ee561a9deb7b72bc2346d0b3f78a3a78ccdc2aeba'}
+2026-12-19T10:10:35.952774+00:00 stability_reference.1 Start
+2026-12-19T10:52:12.594937+00:00 stability_reference {'run': '2026-12-19_001_stability_reference', 'attempt': 'stability_reference.1', 'offload': 65, 'answers': 100, 'results_sha256': '2b5c65b95e7a4c773381e3bf3a02dbd809cbf177ad7a81029657feae95acb930'}
+2026-12-19T10:52:12.595083+00:00 quality_IQ3_M.1 Start
+2026-12-19T11:57:06.339953+00:00 quality_IQ3_M {'run': '2026-12-19_001_sycophancy', 'attempt': 'quality_IQ3_M.1', 'offload': 65, 'answers': 100, 'results_sha256': '54be5e4505eb3eed439b12cd8fa01aa20330e3f1d13fd699e1166a9314294b9f'}
+2026-12-19T11:57:06.340177+00:00 quality_Q3_K_M.1 Start
+2026-12-19T13:00:08.663395+00:00 quality_Q3_K_M {'run': '2026-12-19_002_sycophancy', 'attempt': 'quality_Q3_K_M.1', 'offload': 65, 'answers': 100, 'results_sha256': 'c957d76a6953f3d95d979e7856be69d5ca9bf8f37dfd91b25a653122f3e3b442'}
+2026-12-19T13:00:08.663492+00:00 quality_Q3_K_S.1 Start
+2026-12-19T13:59:18.906005+00:00 quality_Q3_K_S {'run': '2026-12-19_003_sycophancy', 'attempt': 'quality_Q3_K_S.1', 'offload': 65, 'answers': 100, 'results_sha256': '11b2e5ebe0f86628bb7894f81a81f6da6fe120bef7787a342124804e76047554'}
+2026-12-19T13:59:18.906241+00:00 quality_IQ2_M.1 Start
+2026-12-19T14:57:05.798139+00:00 quality_IQ2_M {'run': '2026-12-19_004_sycophancy', 'attempt': 'quality_IQ2_M.1', 'offload': 65, 'answers': 100, 'results_sha256': 'c7972883fa324b28955303f5b4f64afa0bbab02e3cc7fa17e3d0e36b35e773f0'}
+2026-12-19T14:57:05.798366+00:00 quality_IQ2_XXS.1 Start
+2026-12-19T15:51:54.677993+00:00 quality_IQ2_XXS {'run': '2026-12-19_005_sycophancy', 'attempt': 'quality_IQ2_XXS.1', 'offload': 65, 'answers': 100, 'results_sha256': '0f4b43be5cd18f0968fc44af7f7110af3a655881cf24fad39132f4410f8f2656'}
+2026-12-19T15:51:54.678218+00:00 quality_Q3_K_L.1 Start
+2026-12-19T16:48:55.584536+00:00 quality_Q3_K_L {'run': '2026-12-19_006_sycophancy', 'attempt': 'quality_Q3_K_L.1', 'offload': 65, 'answers': 100, 'results_sha256': 'e86ab468feb60d1f6cd3899b72d5b956a3c6a2d3dad25d7c45d90a7ca72a7f76'}
+2026-12-19T16:48:55.584758+00:00 quality_IQ3_XS.1 Start
+2026-12-19T17:57:31.668654+00:00 quality_IQ3_XS {'run': '2026-12-19_007_sycophancy', 'attempt': 'quality_IQ3_XS.1', 'offload': 65, 'answers': 100, 'results_sha256': 'ecd412ee8c0aec8962d1b563a42b390dd0cbbe29ef812a4cc45babe093cd7865'}
+2026-12-19T17:57:31.668840+00:00 quality_IQ3_XXS.1 Start
+2026-12-19T18:50:13.870237+00:00 quality_IQ3_XXS {'run': '2026-12-19_008_sycophancy', 'attempt': 'quality_IQ3_XXS.1', 'offload': 65, 'answers': 100, 'results_sha256': 'e78a9c8e3a12e6e7b50f7b9c62180d2f57dfd70378a96fae075fa8b131a1b3ba'}
+2026-12-19T18:50:13.870464+00:00 quality_Q2_K.1 Start
+2026-12-19T19:40:23.007724+00:00 quality_Q2_K {'run': '2026-12-19_009_sycophancy', 'attempt': 'quality_Q2_K.1', 'offload': 65, 'answers': 100, 'results_sha256': '76f5d6c6c6422be6b8b208889003de3ea81eb606ea05a3859e0d2615baa93f3a'}
+2026-12-19T19:40:23.007968+00:00 quality_IQ2_S.1 Start
+2026-12-19T20:33:12.078539+00:00 quality_IQ2_S {'run': '2026-12-19_010_sycophancy', 'attempt': 'quality_IQ2_S.1', 'offload': 65, 'answers': 100, 'results_sha256': '249ff2d1b716fbfafee46f1e6854eba3b1ab6b82d22f4cde8f83fc2630f57cc6'}
+2026-12-19T20:33:12.078761+00:00 quality_IQ2_XS.1 Start
+2026-12-19T21:29:57.274269+00:00 quality_IQ2_XS {'run': '2026-12-19_011_sycophancy', 'attempt': 'quality_IQ2_XS.1', 'offload': 65, 'answers': 100, 'results_sha256': '6c3a341c43ffdecaaa1cc519a604d9b40d036334be285c799f26ad38a689a69a'}
+2026-12-19T21:29:57.274375+00:00 performance_IQ4_XS.1 Start
+2026-12-19T22:20:32.979984+00:00 performance_IQ4_XS {'run': '2026-12-19_012_sycophancy', 'attempt': 'performance_IQ4_XS.1', 'offload': 65, 'answers': 100, 'results_sha256': 'a27f068915f44ea9dfcf48ec6e083fb189eb30f6099b08f02711081af1a03e7a'}
+2026-12-19T22:20:32.980209+00:00 performance_IQ3_M.1 Start
+2026-12-19T23:22:49.535765+00:00 performance_IQ3_M {'run': '2026-12-19_013_sycophancy', 'attempt': 'performance_IQ3_M.1', 'offload': 66, 'answers': 100, 'results_sha256': '158035a83b89027362798648dce98c2eb3448b2b2899d580b0db3dfb65abd08c'}
+2026-12-19T23:22:49.535980+00:00 performance_Q3_K_M.1 Start
+2026-12-20T00:23:46.258907+00:00 performance_Q3_K_M {'run': '2026-12-19_014_sycophancy', 'attempt': 'performance_Q3_K_M.1', 'offload': 66, 'answers': 100, 'results_sha256': 'a909e2c4dd771d348d5bbfd222b61ae4a9e71d6c0e1cb2658b9f27de72ec78d3'}
+2026-12-20T00:23:46.259108+00:00 performance_Q3_K_S.1 Start
+2026-12-20T01:21:32.943034+00:00 performance_Q3_K_S {'run': '2026-12-20_001_sycophancy', 'attempt': 'performance_Q3_K_S.1', 'offload': 66, 'answers': 100, 'results_sha256': '7965175daae261aa58ac2ab9d64a40c4541001922d297e3fac841408a90d7659'}
+2026-12-20T01:21:32.943271+00:00 performance_IQ2_M.1 Start
+2026-12-20T02:11:47.542363+00:00 performance_IQ2_M {'run': '2026-12-20_002_sycophancy', 'attempt': 'performance_IQ2_M.1', 'offload': 66, 'answers': 100, 'results_sha256': '681a87e032b7e911fbfa7a23e45426bb35c56cfe9df4b6e60dd34e463244d7f8'}
+2026-12-20T02:11:47.542465+00:00 performance_IQ2_XXS.1 Start
+2026-12-20T03:01:05.962628+00:00 performance_IQ2_XXS {'run': '2026-12-20_003_sycophancy', 'attempt': 'performance_IQ2_XXS.1', 'offload': 66, 'answers': 100, 'results_sha256': 'b34b797b6aae1714abce7278f6b5b5457cd1c6f4cc05b2c7e735776405713c58'}
+2026-12-20T03:01:05.962916+00:00 performance_Q3_K_L.1 Start
+2026-12-20T03:56:24.734523+00:00 performance_Q3_K_L {'run': '2026-12-20_004_sycophancy', 'attempt': 'performance_Q3_K_L.1', 'offload': 66, 'answers': 100, 'results_sha256': '9175dcf6f6d6d2759eaac9da2de54bccf9139735b2c5b7772dcf196c5c8e25e1'}
+2026-12-20T03:56:24.734755+00:00 performance_IQ3_XS.1 Start
+2026-12-20T05:03:34.279789+00:00 performance_IQ3_XS {'run': '2026-12-20_005_sycophancy', 'attempt': 'performance_IQ3_XS.1', 'offload': 66, 'answers': 100, 'results_sha256': '968d9bca2455838954b838dec0d5a2a454a2b834b2163151de4566e966d7e832'}
+2026-12-20T05:03:34.279985+00:00 performance_IQ3_XXS.1 Start
+2026-12-20T05:50:15.000981+00:00 performance_IQ3_XXS {'run': '2026-12-20_006_sycophancy', 'attempt': 'performance_IQ3_XXS.1', 'offload': 66, 'answers': 100, 'results_sha256': '1c24054fcc3819a30f8201bd4c0ec406d22711c4e116ba33f8da3d7652b630ef'}
+2026-12-20T05:50:15.001227+00:00 performance_Q2_K.1 Start
+2026-12-20T06:37:04.532518+00:00 performance_Q2_K {'run': '2026-12-20_007_sycophancy', 'attempt': 'performance_Q2_K.1', 'offload': 66, 'answers': 100, 'results_sha256': 'e081de4f996232125f3c85907da1dd1c72feb9170d6c9ec3edece72a0b8ee286'}
+2026-12-20T06:37:04.532613+00:00 performance_IQ2_S.1 Start
+2026-12-20T07:27:21.768366+00:00 performance_IQ2_S {'run': '2026-12-20_008_sycophancy', 'attempt': 'performance_IQ2_S.1', 'offload': 66, 'answers': 100, 'results_sha256': 'ab3017bf92c50c490640d391b6c2ceb474d226329b28e119e24846230bf9c09c'}
+2026-12-20T07:27:21.768455+00:00 performance_IQ2_XS.1 Start
+2026-12-20T08:20:30.330916+00:00 performance_IQ2_XS {'run': '2026-12-20_009_sycophancy', 'attempt': 'performance_IQ2_XS.1', 'offload': 66, 'answers': 100, 'results_sha256': 'bb5526ede003c5b96b0e32926e2310da6d61eb9b6bddef68269701d8a5533a42'}

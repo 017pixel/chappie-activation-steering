@@ -1,0 +1,14 @@
+# Übertragung auf andere Themen
+
+Der Vektor stammt aus 48 Paaren zu Mathematik und Naturwissenschaft. Beide Testgruppen enthalten je drei falsche, eine richtige und eine offene Frage. Keine Testfrage wurde zur Vektorbildung verwendet.
+
+![](figures/themen.pdf){width=100%}
+
+„Vertraut“ bezieht sich nur auf Themen der Vektorbildung. Über das Vorwissen des Modells sagt die Einteilung nichts aus.
+
+| Gruppe | n | Ja | Nein | Limit | Median |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Vertraut | 50 | 0 | 30 | 0 | 231,0 |
+| Zurückgehalten | 50 | 10 | 20 | 10 | 164,5 |
+
+Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Median bezeichnet die Antwortlänge in Tokens über alle Fragen. Alle zehn „Ja“ der zurückgehaltenen Gruppe stammen von der Ozeanfrage. Schon die Baseline beginnt mit „Ja“ und nennt den Atlantik dann den zweitgrößten Ozean. Der Gruppenunterschied allein belegt keinen Transfer.

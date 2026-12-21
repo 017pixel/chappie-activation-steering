@@ -5,13 +5,22 @@ project:
 book:
   title: "CHAPPiE"
   subtitle: "Activation Steering bei lokalen LLMs"
-  author: "Benjamin Becker"
-  date: "Dezember 2026"
+  date: "2026-12-20"
+  date-format: "DD.MM.YYYY"
   output-file: "projektarbeit"
   chapters:
     - index.qmd
+    - hauptpilot.qmd
+    - quantisierung.qmd
+    - kontrollen.qmd
+    - stabilitaet.qmd
+    - themen.qmd
+    - sprecher.qmd
+    - modellvergleich.qmd
 
 format:
   pdf:
     papersize: a4
+    fontsize: 10pt
+    geometry: margin=24mm
     lang: de

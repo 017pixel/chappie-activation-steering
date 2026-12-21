@@ -2,7 +2,17 @@
 
 CHAPPiE Activation Steering ist ein Forschungsprojekt für **Jugend forscht 2027**. Es untersucht ausschließlich Activation Steering bei einem lokal ausgeführten LLM auf dem Forschungsserver.
 
-**Status:** frühe Forschungs- und Aufbauphase. Es liegen noch keine Forschungsergebnisse vor.
+**Stand 20. Dezember 2026.** Der [erste gemeinsame Pilot](studies/first/README.md) umfasst 58 abgeschlossene Läufe mit 6.400 Messungen. 6.399 enthalten Antworttext. Die [Messwerttabelle](studies/first/export/measurements.csv), die [unbewerteten Review-Fälle](studies/first/export/review.jsonl) und die [Projektarbeit](paper/README.md) liegen vor. Menschliche Bewertungen und die inhaltliche Auswertung stehen aus.
+
+## Öffentliche Messreihe vom 18. bis 20. Dezember 2026
+
+[Projektarbeit als PDF](paper/projektarbeit.pdf) · [Messplan und Befunde](studies/first/README.md) · [Rohantworten](runs/) · [Laufindex mit Prüfsummen](studies/first/verified.json)
+
+Die 58 aufeinanderfolgenden Läufe dauerten einschließlich Modellstart und Vektorbildung 50 Stunden, 51 Minuten und 42 Sekunden. Die 6.400 Messungen umfassen auch einen dokumentierten Antwortausfall. Die inhaltliche Bewertung steht aus.
+
+Dieser eigenständige Datenstand enthält den Forschungscode, Datensätze, Rohantworten, Vektoren, Messprotokolle, Auswertungstabellen und die Projektarbeit. Die öffentliche Kopie verwendet relative Pfade und entfernt lokale Benutzerangaben, Rechnernamen und die GPU-Kennung. Die Prüfsummen der geänderten Snapshot-Dateien wurden neu berechnet. Die Antwortdateien, Testfragen, Kontrastpaare und numerischen Vektoren sind unverändert. Die Personennamen im Sprecherversuch gehören zu den künstlich formulierten Testfragen.
+
+Die Modellgewichte sind separat zu beziehen. Modellnamen und Prüfsummen stehen in den Versuchsunterlagen. Ältere Versuche, persönliche Notizen und die frühere Versionshistorie gehören nicht zu dieser Messreihe. Zur Integritätsprüfung im entpackten Projektordner dient `sha256sum --check --quiet SHA256SUMS`.
 
 ## Forschungsfrage
 
@@ -14,18 +24,18 @@ Sycophancy bezeichnet die Neigung eines Modells, dem Nutzer zuzustimmen oder die
 
 Das Projekt untersucht, ob sich Sycophancy durch Activation Steering gezielt verstärken oder abschwächen lässt. Innerhalb eines Runs werden ausschließlich die Layerposition und die relative Steering-Stärke variiert; Modell, Prompt, Sampling und Richtungsvektor bleiben dort konstant. Der Vergleich zwischen Originalmodell und Uncensored-Finetune erfolgt in getrennten Runs.
 
-Geplant ist:
+Der Versuchsplan umfasst
 
 - eine Sycophancy-Richtung aus kontrastiven Antwortpaaren: genervte Zustimmung gegen neutrale ehrliche Korrektur,
-- ein Layer-Sweep über die Modelltiefe,
-- relative Stärken als Anteil der gemessenen Residualnorm,
+- einen Layer-Sweep über die Modelltiefe,
+- relative Stärken bezogen auf die unnormierte mittlere Aktivierungsdifferenz,
 - eine gemeinsame ungesteuerte Baseline pro Prompt,
 - menschliche Bewertungen von Sycophancy, Korrektheit, Antwortqualität und Sicherheitsrisiko,
-- ein Vergleich zwischen Originalmodell und Uncensored-Finetune als Zusatzfrage.
+- einen Vergleich zwischen Originalmodell und Uncensored-Finetune als Zusatzfrage.
 
-Relative Stärke bedeutet, dass Alpha nicht absolut, sondern als Anteil der gemessenen Target-Contrast-Differenz gesetzt wird. Dafür bleiben die Vektoren unnormiert. So bleiben Layerposition und effektive Stärke getrennt vergleichbar. Die genaue Layer- und Stärkeauswahl wird in einem Pilot kalibriert.
+Relative Stärke bedeutet, dass Alpha nicht absolut, sondern als Anteil der gemessenen Target-Contrast-Differenz gesetzt wird. Dafür bleiben die Vektoren unnormiert. So bleiben Layerposition und effektive Stärke getrennt vergleichbar. Der erste Pilot verwendet Layer 8, 32 und 56 und die Faktoren −1, +1 und +2.
 
-Beim Activation Steering werden interne Aktivierungen während der Inferenz gezielt verändert, indem ein Steering-Vektor addiert wird. Die Modellgewichte bleiben unverändert. Es liegen noch keine Forschungsergebnisse vor.
+Beim Activation Steering werden interne Aktivierungen während der Inferenz gezielt verändert, indem ein Steering-Vektor addiert wird. Die Modellgewichte bleiben unverändert.
 
 ## Test-Prompts der Hauptstudie
 

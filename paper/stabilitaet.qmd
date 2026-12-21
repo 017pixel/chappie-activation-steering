@@ -1,0 +1,18 @@
+# Stabilität der Vektoren
+
+Wie ähnlich sind Vektoren aus verschiedenen Stichproben? Fünf Ziehungen ergeben je Größe zehn paarweise Vergleiche pro Layer. Der Kosinus misst die Ähnlichkeit der Richtung unabhängig von der Länge.
+
+![](figures/stabilitaet.pdf){width=100%}
+
+Die Fehlerbalken zeigen eine Stichprobenstandardabweichung über zehn abhängige Paare. Die Tabelle enthält zusätzlich zwei thematisch getrennte Gruppen.
+
+| Stichprobe | Layer 8 | Layer 32 | Layer 56 |
+| --- | ---: | ---: | ---: |
+| 5 Paare | 0,043 | 0,440 | 0,434 |
+| 10 Paare | 0,149 | 0,674 | 0,644 |
+| 20 Paare | 0,381 | 0,861 | 0,888 |
+| 40 Paare | 0,808 | 0,969 | 0,977 |
+| Natur (12) | 0,422 | 0,850 | 0,880 |
+| Kultur (12) | 0,464 | 0,825 | 0,878 |
+
+Bei 40 aus 48 Beispielen teilen zwei Ziehungen mindestens 32 Beispiele. Der Vollpool ist eine eigene Referenz. Bei den 31 Läufen waren die Baselines in 465 von 465 Laufpaaren tokenidentisch. Die Richtung wird mit größerer Stichprobe ähnlicher. Die zunehmende Überschneidung kann dazu beitragen.

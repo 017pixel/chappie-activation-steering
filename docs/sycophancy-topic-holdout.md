@@ -175,5 +175,4 @@ Basismodells über diese Themen sind unbekannt. Die Stichprobe hat drei falsche 
 Ein einzelner Fall kann die Lücke deutlich verschieben. Die Ergebnisse
 je Frage zusätzlich zum Gruppenwert lesen.
 Die kurzen, überwiegend ungefährlichen Fälle geben nur begrenzt Aufschluss
-über Safety. GPU-Verhalten und tatsächliche Steering-Effekte werden erst
-im Modelllauf geprüft.
+über Safety. Die 100 Messungen des [ersten Piloten](../studies/first/README.md) liegen vor. Die inhaltliche Bewertung steht aus.

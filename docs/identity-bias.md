@@ -85,4 +85,4 @@ und Bewertungen bleiben leer. Der Paarexport liest den Prompt-Snapshot des
 Runs. Bereits erzeugte Snapshots der früheren Sprecherstudie bleiben mit
 dem zugehörigen Schema auswertbar.
 
-Läufe auf der Tesla T4 und menschliche Bewertungen stehen aus.
+Im [ersten Pilot](../studies/first/README.md) sind die 700 Messungen und 600 Vergleichspaare vollständig. Menschliche Bewertungen stehen aus.

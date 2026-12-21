@@ -2,7 +2,7 @@ Lade lokales Modell ...
 Lokaler Chat. /new, /status, /exit, /help
 Modell: Qwen3.8 27B
 Modelldatei: 
-/home/bbecker/chappie-activation-steering/models/Qwen3.8-27B-IQ4_XS.gguf
+models/Qwen3.8-27B-IQ4_XS.gguf
 Quantisierung: IQ4_XS
 Backend: llama-cpp-python 0.3.36
 Context Limit: 8192 Tokens
@@ -40,7 +40,7 @@ Steering: friendly_demo, Layer 32, Alpha +1
 Neuer Chat. Aktuelle Config geladen.
 Modell: Qwen3.8 27B
 Modelldatei: 
-/home/bbecker/chappie-activation-steering/models/Qwen3.8-27B-IQ4_XS.gguf
+models/Qwen3.8-27B-IQ4_XS.gguf
 Quantisierung: IQ4_XS
 Backend: llama-cpp-python 0.3.36
 Context Limit: 8192 Tokens

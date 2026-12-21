@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.10.0] - 2026-12-20
+
+### Erstellt
+- Erste Messreihe mit 58 abgeschlossenen Läufen zu Steering, Modellvarianten, Quantisierung, Vektorstabilität, Themen und Sprecheridentität.
+- Geprüfte Rohdaten zu 6.400 Messungen, getrennte Bewertungsbögen und Protokolle für Laufzeit, Speicher und Antwortausfälle.
+- Projektarbeit mit sieben Diagrammen und Tabellen zu den Pilotmessungen.
+
+### Verändert
+- Projektübersicht und Versuchsprotokolle unterscheiden abgeschlossene Messungen von der offenen menschlichen Bewertung.
+
 ## [0.9.0] - 2026-12-06
 
 ### Erstellt

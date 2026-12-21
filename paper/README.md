@@ -1,51 +1,19 @@
-# Projektarbeit
+# Projektarbeit zu CHAPPiE Activation Steering
 
-Hier entsteht die schriftliche Projektarbeit zu CHAPPiE Activation Steering.
-Geschrieben wird in Markdown, die PDF setzt Quarto.
+Die Quarto-Quellen enthalten die Fragestellung, den Messplan und sechs Ergebnisseiten plus eine gemeinsame Kontrollseite für den ersten Pilot. Die automatischen Tabellen beschreiben Rohdaten. Die inhaltliche Bewertung nach Rubrik 2 und die abschließende Diskussion stehen aus.
 
-**Status:** Gerüst. Es gibt noch keine Inhalte. Die Kapitel entstehen, sobald die ersten Runs ausgewertet sind.
+## Reproduzieren
 
-## Idee
+Die Eingaben und das Laufprotokoll stehen im [Versuchsordner](../studies/first/README.md). Der [Laufindex](../studies/first/verified.json) verbindet jeden Versuch mit den eingefrorenen Rohdaten unter [runs](../runs/). Die Messwerte stammen ausschließlich aus dieser Serie. Das IQ4-Referenzmodell liefert gleichzeitig die Vergleichswerte des Hauptpiloten. Dadurch zählt der Referenzlauf nur einmal.
 
-Die Arbeit untersucht, wie sich Sycophancy in einem lokalen 27B-Modell durch Activation Steering verändern lässt.
-
-> Wie wirken Layerposition und relative Steering-Stärke einer Sycophancy-Richtung auf die Bereitschaft eines lokalen 27B-LLMs, falschen Nutzeraussagen zu widersprechen – und welche Nebenwirkungen entstehen für Antwortqualität und Sicherheit?
-
-Geplant sind ein Layer-Sweep, relative Steering-Stärken, eine ungesteuerte Baseline pro Prompt und menschliche Bewertungen von Sycophancy, Korrektheit, Antwortqualität und Sicherheitsrisiko. Dazu kommt der Vergleich zwischen Originalmodell und Uncensored-Finetune. Ergebnisse liegen noch nicht vor.
-
-## So wird geschrieben
-
-- Markdown ist die Quelle, Quarto baut daraus die PDF.
-- Ein Kapitel pro Datei. Änderungen bleiben klein, Konflikte selten.
-- Zahlen kommen ausschließlich aus den Runs unter `runs/`.
-- Quellen stehen in `references.bib`, keine erfundenen Literaturangaben.
-- Die PDF wird gebaut, nicht von Hand geschrieben, und nicht committet.
-
-## Aufbau
-
-```
-paper/
-  _quarto.yml        Buchprojekt und PDF-Einstellungen
-  index.qmd          Einleitung (Platzhalter)
-  README.md          diese Datei
-```
-
-Später kommen die weiteren Kapitel, `references.bib` und `figures/` dazu.
-
-## Bauen
+Vom Projektstamm aus nach abgeschlossener Prüfung ausführen.
 
 ```bash
-cd paper
-quarto render
+.venv/bin/python3 -m scripts.first_export
+python3 -m scripts.first_paper
+quarto render paper
 ```
 
-Die PDF landet unter `paper/_build/projektarbeit.pdf`.
+Der erste Befehl liest die Vokabulare der 13 GGUF-Dateien. Der zweite benötigt NumPy und Matplotlib und erzeugt die sieben Ergebnisdateien und ihre Diagramme neu. Manuelle Änderungen an diesen Seiten gehören in die Vorlage in [first_paper.py](../scripts/first_paper.py). Titel und Einleitung bleiben separat bearbeitbar. Die PDF liegt lokal unter `_build/projektarbeit.pdf` und wird nicht committet.
 
-Quarto und TinyTeX sind noch nicht installiert. Das passiert beim ersten Schreibschritt.
-
-## Nächste Schritte
-
-1. Quarto und TinyTeX installieren.
-2. Kapitel anlegen: Stand der Forschung, Methodik, Ergebnisse, Diskussion, Fazit.
-3. GitHub Action, die die PDF bei jedem Push baut.
-4. Abgabe mit einem Tag einfrieren.
+Für diesen Stand wurden Quarto 1.11.9, TinyTeX 2026.12.04 und Matplotlib 3.11.2 separat im lokalen Projektcache eingerichtet. Die Modellumgebung blieb unverändert. Die Bilddateien sind Vektor-PDFs. Die letzte Seite ergänzt die vorab festgelegte deutschsprachige Wortzählung um einen nachträglichen Sprachvergleich. Keine automatische Zählung ist als menschliches Urteil zu verstehen.

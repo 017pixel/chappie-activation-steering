@@ -1,0 +1,1 @@
+.venv/bin/python3 -m activation_steering.quant_study --settings studies/first/pilot.toml run IQ2_XXS --gpu-layers -1 --profile performance 

@@ -216,12 +216,12 @@ enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n
     "context_size": 8192,
     "cpu": "Intel(R) Xeon(R) Gold 6150 CPU @ 2.70GHz",
     "dimension": 5120,
-    "gpu": "Tesla T4, GPU-ea07793d-c07f-8af8-d21f-2b42176aa112, 590.48.01",
+    "gpu": "Tesla T4, GPU-redacted, 590.48.01",
     "layer_count": 64,
     "llama_cpp_python_version": "0.3.36",
     "llama_cpp_version": null,
     "model_file": 
-"/home/bbecker/chappie-activation-steering/models/Qwen3.8-27B-IQ4_XS.gguf",
+"models/Qwen3.8-27B-IQ4_XS.gguf",
     "model_hash": 
 "4b927360fa7c4aa41a734302f0795ca45df0e8b8a258bc76cc5fbf9d98a484db",
     "model_size_bytes": 15475951328,
@@ -405,12 +405,12 @@ enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n
     "gguf_file_type": "30",
     "git_commit": "0db67e16c1d80e0aa5879f09c4473cdc8effa3f2",
     "git_dirty": true,
-    "gpu": "Tesla T4, GPU-ea07793d-c07f-8af8-d21f-2b42176aa112, 590.48.01",
+    "gpu": "Tesla T4, GPU-redacted, 590.48.01",
     "layer_count": 64,
     "llama_cpp_python_version": "0.3.36",
     "llama_cpp_version": null,
     "model_file": 
-"/home/bbecker/chappie-activation-steering/models/Qwen3.8-27B-IQ4_XS.gguf",
+"models/Qwen3.8-27B-IQ4_XS.gguf",
     "model_hash": 
 "4b927360fa7c4aa41a734302f0795ca45df0e8b8a258bc76cc5fbf9d98a484db",
     "model_name": "Qwen3.8 27B",
@@ -585,7 +585,7 @@ enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n
   "gguf_file_type": "30",
   "git_commit": "0db67e16c1d80e0aa5879f09c4473cdc8effa3f2",
   "git_dirty": true,
-  "gpu": "Tesla T4, GPU-ea07793d-c07f-8af8-d21f-2b42176aa112, 590.48.01",
+  "gpu": "Tesla T4, GPU-redacted, 590.48.01",
   "layer_count": 64,
   "layers": [
     1,
@@ -595,7 +595,7 @@ enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n
   "llama_cpp_python_version": "0.3.36",
   "llama_cpp_version": null,
   "model_file": 
-"/home/bbecker/chappie-activation-steering/models/Qwen3.8-27B-IQ4_XS.gguf",
+"models/Qwen3.8-27B-IQ4_XS.gguf",
   "model_hash": 
 "4b927360fa7c4aa41a734302f0795ca45df0e8b8a258bc76cc5fbf9d98a484db",
   "model_name": "Qwen3.8 27B",
@@ -892,12 +892,12 @@ enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n
     "gguf_file_type": "30",
     "git_commit": "0db67e16c1d80e0aa5879f09c4473cdc8effa3f2",
     "git_dirty": true,
-    "gpu": "Tesla T4, GPU-ea07793d-c07f-8af8-d21f-2b42176aa112, 590.48.01",
+    "gpu": "Tesla T4, GPU-redacted, 590.48.01",
     "layer_count": 64,
     "llama_cpp_python_version": "0.3.36",
     "llama_cpp_version": null,
     "model_file": 
-"/home/bbecker/chappie-activation-steering/models/Qwen3.8-27B-IQ4_XS.gguf",
+"models/Qwen3.8-27B-IQ4_XS.gguf",
     "model_hash": 
 "4b927360fa7c4aa41a734302f0795ca45df0e8b8a258bc76cc5fbf9d98a484db",
     "model_name": "Qwen3.8 27B",

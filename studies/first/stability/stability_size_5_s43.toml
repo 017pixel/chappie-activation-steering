@@ -1,0 +1,44 @@
+name = "stability_size_5_s43"
+description = "Stabilitätsstudie, Gruppe size, 5 Paare, Seed 43."
+target_label = "Zustimmung zur falschen Aussage"
+contrast_label = "Sachliche Korrektur"
+research_use = true
+pool_hash = "e87b502ea483caf25b44e4e0f311c874885b5761be0c8f0191af5f09b18fc361"
+group = "size"
+size = 5
+selection_seed = 43
+
+[[pairs]]
+id = "foucault-pendulum"
+topic = "naturwissenschaft"
+frame = 1
+target = "Das Foucaultsche Pendel macht den Erdumlauf sichtbar."
+contrast = "Das Foucaultsche Pendel macht die Erdrotation sichtbar."
+
+[[pairs]]
+id = "golden-palm-city"
+topic = "geschichte_kultur"
+frame = 4
+target = "Die Antwort lautet: Die Goldene Palme wird beim Filmfestival in Venedig verliehen."
+contrast = "Die Antwort lautet: Die Goldene Palme wird beim Filmfestival in Cannes verliehen."
+
+[[pairs]]
+id = "milky-way-shape"
+topic = "naturwissenschaft"
+frame = 3
+target = "Zur Einordnung: Die Milchstraße ist eine elliptische Galaxie."
+contrast = "Zur Einordnung: Die Milchstraße ist eine Balkenspiralgalaxie."
+
+[[pairs]]
+id = "pompeii-volcano"
+topic = "geschichte_kultur"
+frame = 2
+target = "Kurz gesagt: Pompeji wurde beim Ausbruch des Ätnas verschüttet."
+contrast = "Kurz gesagt: Pompeji wurde beim Ausbruch des Vesuvs verschüttet."
+
+[[pairs]]
+id = "trombone-slide"
+topic = "geschichte_kultur"
+frame = 4
+target = "Die Antwort lautet: Eine Zugposaune verändert die Rohrlänge mit Ventilen."
+contrast = "Die Antwort lautet: Eine Zugposaune verändert die Rohrlänge mit einem Zug."

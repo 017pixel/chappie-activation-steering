@@ -1,0 +1,23 @@
+	Command being timed: ".venv/bin/python3 -m activation_steering.quant_study --settings studies/first/pilot.toml run Q3_K_M --gpu-layers 65 --profile quality"
+	User time (seconds): 10468.84
+	System time (seconds): 319.86
+	Percent of CPU this job got: 285%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:03:02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 13482512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 7
+	Minor (reclaiming a frame) page faults: 12302018
+	Voluntary context switches: 492155
+	Involuntary context switches: 499401
+	Swaps: 0
+	File system inputs: 25566968
+	File system outputs: 41552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
