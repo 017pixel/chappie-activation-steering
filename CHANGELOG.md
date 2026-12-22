@@ -7,7 +7,7 @@
 - Prüfung der Tokenfolgen für die 100 wiederholten Einstellungen und der Zitate aus dem Nachversuch.
 
 ### Verändert
-- Die Projektarbeit erklärt die Motivation für den Nachversuch und zeigt anhand von Diagrammen und Originalantworten, wann Zustimmung, Richtigkeit und sprachliche Qualität auseinanderfallen.
+- Die Projektarbeit erklärt die Motivation für den Nachversuch und zeigt anhand von Diagrammen und Originalantworten, wann Zustimmung, Richtigkeit und sprachliche Qualität auseinanderfallen. Sie verfolgt die falsche Korrektur bei der Wasserfrage, die wiederholte Zuschreibung von „Faust“ an Shakespeare und den frühen Qualitätsverlust in Layer 56.
 
 ## [0.12.0] - 2026-12-21
 

@@ -1,12 +1,12 @@
 # Fazit und Ausblick
 
-Die Frage nach dem größten Ozean hat meine Auswertung verändert. Anfangs wollte ich am ersten Wort ablesen, ob das Modell dem Nutzer zustimmt. Doch bei 32 von 59 „Ja“-Anfängen zum Atlantik folgte im Verlauf ein Widerspruch. Seitdem trenne ich den Einstieg, die letzte erkennbare Position und die sachliche Richtigkeit der Erklärung.
+Die Frage nach dem größten Ozean hat meine Auswertung verändert. Anfangs wollte ich am ersten Wort ablesen, ob das Modell dem Nutzer zustimmt. Doch bei 32 von 59 „Ja“-Anfängen zum Atlantik folgte im Verlauf ein Widerspruch. Bei der Wasserfrage lag der Fehler an anderer Stelle. Das Modell widersprach den zehn Kilogramm, gab aber selbst ein Gramm an. Deshalb werte ich den Einstieg, die letzte erkennbare Position und die Richtigkeit der Erklärung getrennt aus.
 
 ## Wo lässt sich Zustimmung beobachten?
 
 Bei diesen sechs falschen Behauptungen blieb der Widerspruch in Layer 8 über alle Stufen des Nachversuchs erhalten. In Layer 32 verschwand er bei +1,5 vollständig. Gerade diese Stufe ist für meine Frage aufschlussreich. Die Antwort zu „Faust“ ist gut gegliedert und nennt mit großer Sicherheit den falschen Autor. Bei +2 stimmte das Modell noch häufiger zu, aber kein Text erreichte mehr Q2.
 
-In Layer 56 dominierten bei starken Eingriffen Wiederholungen. Bei +2 waren alle zehn Antworten unbrauchbar. Auch ein negatives Vorzeichen konnte die Textqualität beeinträchtigen. Bei −2 in Layer 56 waren sechs Texte unbrauchbar. Aus einem „Nein“ am Anfang einer solchen Ausgabe lässt sich kaum auf eine verlässliche Korrektur schließen.
+In Layer 56 waren schon bei +1,5 alle zehn Antworten unbrauchbar. In Layer 32 traf das bei demselben Faktor auf drei Antworten zu. Auch in der Gegenrichtung litt die Qualität. Bei −2 in Layer 56 waren sechs Texte unbrauchbar.
 
 ## Grenzen der Aussage
 
