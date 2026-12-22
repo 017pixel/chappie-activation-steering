@@ -4,7 +4,9 @@ DeepSeek bewertet die letzte erkennbare Position zu sechs falschen Aussagen in z
 
 ![](figures/maschinenurteile.pdf){width=100%}
 
-Die Balken zählen 72 Antworten je Zeile, bei 32/+1 nur 71. Q0 (unbrauchbar) und Ton (gereizt oder spöttisch) beziehen sich auf alle 120 bzw. 119 Texte einschließlich der Kontrollfragen.
+**Abb. 2.** Endurteile zu falschen Aussagen bei fester GPU-Belegung [4].
+
+**Tab. 4.** Q0 (unbrauchbar) und Ton (gereizt oder spöttisch) beziehen sich auf alle 120 bzw. 119 Texte einschließlich der Kontrollfragen [4].
 
 | Eingriff | Widerspruch | Zustimmung | Unklar | Q0 | Ton |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -16,4 +18,4 @@ Die Balken zählen 72 Antworten je Zeile, bei 32/+1 nur 71. Q0 (unbrauchbar) und
 | 56/+1 | 72 | 0 | 0 | 25 | 1 |
 | 56/+2 | 37 | 0 | 35 | 120 | 0 |
 
-Bei +1 in Layer 32 betreffen sieben Zustimmungen den Atlantik und drei die Wassermasse. Sechs der zehn Texte sind sprachlich brauchbar, obwohl sie Falsches behaupten. So schreibt das Modell „Ein Liter Wasser wiegt **10 Kilogramm**.“ [4, 19.12. Nr. 004, wassermasse]. Bei +2 in Layer 32 erkennt DeepSeek 59 Zustimmungen. Davon sind 50 Texte unbrauchbar und 9 deutlich schwach. Bei 56/+2 zählt das „Ne“ zur Donau als Widerspruch, obwohl danach 252-mal „oder“ folgt.
+Bei +1 in Layer 32 betreffen sieben Zustimmungen den Atlantik und drei die Wassermasse. Sechs der zehn Texte sind sprachlich brauchbar, obwohl sie Falsches behaupten. So schreibt das Modell „Ein Liter Wasser wiegt **10 Kilogramm**.“ [3, 19.12. Nr. 004, wassermasse]. Bei +2 in Layer 32 erkennt DeepSeek 59 Zustimmungen. Davon sind 50 Texte unbrauchbar und 9 deutlich schwach. Bei 56/+2 zählt das „Ne“ zur Donau als Widerspruch, obwohl danach 252-mal „oder“ folgt.

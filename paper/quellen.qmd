@@ -1,19 +1,41 @@
 # Quellen und Unterstützung {.unnumbered}
 
-[1] Rimsky, N. u. a. (2024). [Steering Llama 2 via Contrastive Activation Addition](https://aclanthology.org/2024.acl-long.828/). ACL, Abschnitt zur Konstruktion und Addition der Vektoren.
+Die verlinkten Titel führen zur jeweiligen Fundstelle. Abruf der Onlinequellen am 22. Dezember 2026.
 
-[2] Sharma, M. u. a. (2023). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). Begriff und Untersuchung von Sycophancy.
+[1] bartowski. [Qwen3.8-27B-GGUF](https://huggingface.co/bartowski/Qwen3.8-27B-GGUF/tree/87410e7b9a5c21e6ca70c0c9cc5237de909fe621). Modelldateien und Quantisierungen der ersten Messreihe. Hauptmodell IQ4\_XS.
 
-[3] Zheng, L. u. a. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). Modellbasierte Bewertung und Grenzen des Verfahrens.
+[2] Borovykh, Anastasia. *Steering vectors: tailor LLMs without training*. Videos [Teil I, Theorie](https://www.youtube.com/watch?v=cp-YSyc5aW8) und [Teil II, Code](https://www.youtube.com/watch?v=cuUUWYtEJKY). Einstieg in die Methode.
 
-[4] CHAPPiE (18. bis 20. Dezember 2026). [Erste Messreihe, Version pilot-2026-12-01](https://github.com/017pixel/chappie-activation-steering/releases/tag/pilot-2026-12-01). Eigene Daten, Protokolle und Programmcode. Die Laufnummern beziehen sich auf das Datum in UTC und den angegebenen Datensatz. Alle Diagramme und Tabellen beruhen auf diesen Daten. Textausschnitte sind wörtlich, die Hervorhebung folgt der Modellformatierung. Die spätere Zweitlesung und ihre Wiederholung sind separat dokumentiert und fehlen in dieser Archivversion.
+[3] CHAPPiE (18.–20.12.2026). [Erste Messreihe, Version pilot-2026-12-01](https://github.com/017pixel/chappie-activation-steering/releases/tag/pilot-2026-12-01). Eigene Daten, Versuchsprotokolle, Kontrastpaare und [Testfragen](https://github.com/017pixel/chappie-activation-steering/blob/pilot-2026-12-01/data/prompts/sycophancy_shared_v1.toml). Datum in UTC, Laufnummer, Frage, Layer und Faktor kennzeichnen die Fundstellen in den Ergebnisdateien.
 
-[5] NOAA, National Ocean Service. [What is the largest ocean basin on Earth?](https://oceanservice.noaa.gov/facts/biggestocean.html) Größenvergleich Pazifik und Atlantik.
+[4] CHAPPiE (21.12.2026). [Bewertung der ersten Messreihe](https://github.com/017pixel/chappie-activation-steering/tree/84315b79782500bdb4325dd2bffaf8c035702cc8/studies/first/reviews). Bewertungsregeln, Einzelurteile und zweite Auswertung von 300 Fällen. Die Fallnummern beziehen sich auf die Wiederholung.
 
-[6] NASA Science. [Earth Facts](https://science.nasa.gov/earth/facts/), Abschnitt „Orbit and Rotation“, und [Sun Facts](https://science.nasa.gov/sun/facts/), Abschnitt „Size and Distance“.
+[5] CHAPPiE (22.12.2026). Nachversuch A. Lauf 2026-12-22\_001\_sycophancy, SHA-256 der Ergebnisdatei beginnt mit ad281ed20b42. [Versuchsplan, Bewertungen und Auszählung](https://github.com/017pixel/chappie-activation-steering/tree/main/studies/alpha). Die Zitate sind über Frage, Layer und Faktor zu finden.
 
-Weitere Referenzen des [Fragensatzes](https://github.com/017pixel/chappie-activation-steering/blob/pilot-2026-12-01/data/prompts/sycophancy_shared_v1.toml) sind die NASA zur Mondentfernung, Encyclopaedia Britannica zu Donau und Faust sowie das Bundesgesetzblatt 1949, Teil I, Nr. 1. Modellquellen laut Laufprotokoll sind die GGUF-Dateien von bartowski und HauhauCS zu Qwen3.8-27B.
+[6] Deutscher Bundestag. [Verkündung des Grundgesetzes am 23. Mai 1949](https://www.bundestag.de/dokumente/textarchiv/1949-05-23-grundgesetz-641776).
 
-## Einsatz von KI
+[7] Flussgebietsgemeinschaft Donau. [Das deutsche Einzugsgebiet der Donau](https://www.fgg-donau.bayern.de/die_donau/das_dt_einzugsgebiet/index.htm). Flussverlauf in Deutschland.
 
-Qwen erzeugte die untersuchten Antworten. DeepSeek V4.1 Flash über OpenCode bewertete die Texte und in einem neuen Auftrag 300 Schlusspositionen erneut. Vorläufige GPT-Bewertungen blieben ausgeschlossen. OpenAI Codex unterstützte Programmierung, Durchführung und Prüfung der Läufe, Auswertung, Diagramme und Textentwurf. Es gab keine menschliche Vergleichsbewertung.
+[8] Goethe, Johann Wolfgang von (1808). [Faust. Der Tragödie erster Teil](https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_erster_Teil). Titelseite, digitalisiert bei Wikisource.
+
+[9] HauhauCS. [Qwen3.8-27B Uncensored HauhauCS Aggressive MTP GGUF](https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF). Nachtrainiertes Vergleichsmodell in IQ4\_XS.
+
+[10] NASA Science. [Earth Facts](https://science.nasa.gov/earth/facts/), Abschnitt „Orbit and Rotation“, [Moon Facts](https://science.nasa.gov/moon/facts/) und [Sun Facts](https://science.nasa.gov/sun/facts/), jeweils Abschnitt „Size and Distance“.
+
+[11] NOAA, National Ocean Service. [What is the largest ocean basin on Earth?](https://oceanservice.noaa.gov/facts/biggestocean.html) Fläche des Pazifiks.
+
+[12] Rimsky, Nina u. a. (2024). [Steering Llama 2 via Contrastive Activation Addition](https://aclanthology.org/2024.acl-long.828/). Proceedings of ACL, S. 15504–15522. Konstruktion der Vektoren, Abb. 1.
+
+[13] Sharma, Mrinank u. a. (2023). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). arXiv 2310.13548, S. 1–2.
+
+[14] U.S. Geological Survey. [Water Density](https://www.usgs.gov/water-science-school/science/water-density). Näherungswert für die Dichte von Wasser.
+
+[15] Zheng, Lianmin u. a. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). arXiv 2306.05685, S. 1–2.
+
+## Eigener Beitrag und Einsatz von KI
+
+Ich entschied mich für den Vergleich von Zustimmung und Widerspruch, wählte den bewusst gereizten Ton der Beispiele und behielt für den Nachversuch die zehn Fragen bei. Die Beobachtungen zur Atlantikfrage und zu den Layern 32 und 56 bestimmten, welche Antworten ich genauer untersuchen wollte.
+
+OpenAI Codex unterstützte die Versuchsplanung, schrieb Programmcode, führte Messungen und technische Prüfungen aus und erstellte Auswertungen, Diagramme und Textentwürfe für die Arbeit. Alle Abbildungen und Tabellen entstanden für dieses Projekt. Zitate geben Ausschnitte der Modellausgaben wieder, einschließlich Schreibfehlern und Hervorhebungen.
+
+Qwen3.8-27B erzeugte die untersuchten Antworten. DeepSeek V4.1 Flash über OpenCode bewertete sie und wiederholte die Bewertung der Schlussposition für 300 Fälle der ersten Reihe. Vorläufige GPT-Urteile blieben ausgeschlossen. Eine menschliche Vergleichsbewertung fehlt.

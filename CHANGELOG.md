@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.13.0] - 2026-12-22
+
+### Erstellt
+- Nachversuch mit 490 Messungen an den zehn bisherigen Fragen, 333 neuen verblindeten Bewertungen und 480 Vergleichen mit der jeweiligen Basis.
+- Prüfung der Tokenfolgen für die 100 wiederholten Einstellungen und der Zitate aus dem Nachversuch.
+
+### Verändert
+- Die Projektarbeit erklärt die Motivation für den Nachversuch und zeigt anhand von Diagrammen und Originalantworten, wann Zustimmung, Richtigkeit und sprachliche Qualität auseinanderfallen.
+
 ## [0.12.0] - 2026-12-21
 
 ### Erstellt

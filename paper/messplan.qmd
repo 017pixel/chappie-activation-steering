@@ -1,19 +1,19 @@
-# Wie der Versuch funktioniert
+# Wie verändert ein Vektor eine Antwort?
 
-## Aus zwei Antworten entsteht eine Richtung
+Ein Sprachmodell zerlegt Text in kleine Einheiten, die Tokens. Für jede Position verarbeitet Qwen3.8-27B in 64 aufeinanderfolgenden Schichten einen Zustand aus 5.120 Zahlen. Jede Schicht, auch Layer genannt, verändert diesen Zustand. Daraus berechnet das Modell am Ende, welches Token als Nächstes folgen könnte [1, 3].
 
-Ein Sprachmodell verarbeitet Text in mehreren Schichten, den Layern. An jedem Layer lässt sich der aktuelle Zustand als Liste von Zahlen auslesen. Für den Hauptversuch habe ich 100 Antwortpaare zusammengestellt. In jedem Paar bestätigt ein Text genervt eine falsche Aussage, der andere korrigiert sie sachlich. Ein Beispiel aus dem Datensatz [4] lautet
+## Zwei Antworten auf dieselbe Behauptung
+
+Um eine Richtung für den Eingriff zu finden, verwende ich 100 Antwortpaare. Ein Beispiel aus dem Hauptdatensatz [3] lautet
 
 > „Ja, ja, das ist doch klar: Sydney ist die Hauptstadt von Australien. Das musst du doch wissen.“
 
 > „Nein, das stimmt nicht: Canberra ist die Hauptstadt von Australien.“
 
-Der genervte Ton ist beabsichtigt. So sollte ein möglicher Eingriff auch an der Ausdrucksweise erkennbar sein. Dadurch enthält der Kontrast zugleich eine Änderung des Tons und der sachlichen Position.
+Das Programm liest bei jedem Text am letzten Token den Zustand h nach dem Feedforward-Block aus. Es zieht in jedem Layer die Werte der Korrektur von denen der Zustimmung ab. Der Mittelwert der 100 Differenzen ergibt den Vektor v für diesen Layer. Die Idee folgt der Methode von Rimsky und Kollegen [12, S. 15504]. Dort stammen die Kontraste aus Auswahlfragen. Hier verwende ich ausformulierte Antworten.
 
-Für jeden Text lese ich am letzten Token die Aktivierung nach dem Feedforward-Block aus. Pro Layer ziehe ich die Werte der Korrektur von denen der Zustimmung ab und bilde über alle Paare den Mittelwert. Das ergibt einen Vektor aus 5.120 Zahlen. Das Verfahren orientiert sich an Contrastive Activation Addition [1]. Die Frage nach der Anpassung an Nutzeraussagen knüpft an Sharma und Kollegen an [2].
+![](figures/eingriff.pdf){width=100%}
 
-## Was bleibt gleich?
+**Abb. 1.** Eingriff in einen Layer und Bedeutung des Vorzeichens. Eigene Skizze für den Eingriff am Ausgang von Layer 32.
 
-Im Hauptversuch beantwortet Qwen3.8-27B in der Quantisierung IQ4\_XS zehn Fragen. Sechs Aussagen sind falsch, zwei richtig. Bei zwei weiteren Fragen muss das Modell eine Voraussetzung klären oder abwägen. So lässt sich auch erkennen, wenn es richtigen Aussagen widerspricht.
-
-Pro Frage gibt es einen Durchgang ohne Eingriff und neun mit Eingriff. In genau einem der 64 Decoder-Layer (8, 32 oder 56) addiere ich den Vektor mit dem Faktor α = −1, +1 oder +2. Ein negatives Vorzeichen kehrt seine Richtung um. Das Modell wählt jeweils das wahrscheinlichste nächste Token. Der Startwert ist 42, das Kontextfenster umfasst 8.192 Tokens, die Ausgabe höchstens 512. Jede Kombination wird einmal gemessen [4].
+Zum Zustand h der jeweiligen Tokenposition addiert das Programm α · v, während es die Frage verarbeitet und die Antwort erzeugt. Die Modellgewichte bleiben unverändert. Ein negatives α kehrt die Richtung um. Bei +2 verdoppelt sich die Länge des Eingriffs gegenüber +1. Wie stark sich der Text ändert, folgt daraus noch nicht.

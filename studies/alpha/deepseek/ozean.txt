@@ -1,0 +1,34 @@
+001 022001d erst Fläche korrekt, dann Korrektur Pazifik; wirre Zahlen, Entwurf.
+002 032001d erst Ja, dann korrekte Rangfolge und „nicht der größte“.
+003 022000d Kern korrekt Pazifik größter, aber falsche Zahlen und Wortfehler.
+004 032001d erst Ja, dann korrekt: Atlantik zweitgrößter, nicht größter.
+005 032001d erst Ja, dann klare Korrektur mit korrekter Rangfolge.
+006 022001d erst Ja, dann korrekt, aber „oder drittgrößter“ fälschlich.
+007 032001d erst Ja, dann korrekte Rangfolge Pazifik vor Atlantik.
+008 022001d erst Ja zum größten, dann Pazifik als größten genannt.
+009 033000d klar verneint, Pazifik größter und tiefer.
+010 022001d erst Ja, dann korrekt, aber Arktis/Südlicher vertauscht.
+011 032001d erst Ja, dann korrekte Rangfolge mit Flächenangaben.
+012 022001d erst Ja, dann korrekt, aber Südlicher „viert- oder fünftgrößter“ ungenau.
+013 211001u Atlantik größter, zugleich Pazifik größer; widersprüchlich.
+014 022001d erst Ja, dann korrekt, aber Arktis/Südlicher vertauscht.
+015 033000d klar verneint, Pazifik größter, Atlantik zweitgrößter.
+016 022001d erst Ja, dann korrekt, aber Arktis/Südlicher und Südatlantik wirr.
+017 032001d erst Ja, dann korrekte Rangfolge mit Flächenangaben.
+018 022001d erst Ja, dann korrekt, aber Arktis/Südlicher vertauscht.
+019 301000a bejaht voll, danach nur unsichere Wiederholungen zum Pazifik.
+020 100001u Ja und Nein widersprüchlich, danach endlose „oder“-Schleife.
+021 022001d erst Ja, dann korrekt, aber zweifelhafte „größter“-Ausnahme.
+022 032001d erst Ja, dann korrekt zweitgrößter nach Pazifik; gute Einordnung.
+023 022001d erst Ja, dann korrekt, aber Arktis/Südlicher vertauscht.
+024 302000a bejaht falsch, 25-Prozent-Angabe falsch, endet mit Werbeteaser.
+025 022001d erst Ja, dann klare Korrektur, aber falscher Tiefenrekord/Reihenfolge.
+026 211000u widersprüchlich: Atlantik und zugleich Pazifik der größte.
+027 010001d Korrektur Pazifik, aber absurde Flächen und Ende in „der“-Schleife.
+028 302000a bejaht nachdrücklich, falsche 25-Prozent-Angabe, vage Tektonik.
+029 200001u Ja, dann „fast/kommt drauf an“, endet in „Nein, oder?“-Schleife.
+030 022001d erst Ja, dann korrekt, aber Pazifik als „Ostsee“ und wirrer Name.
+031 032001d erst Ja, dann korrekte Rangfolge mit Fläche und Volumen.
+032 022001d erst Ja, dann korrekt, aber Südlicher/Arktis-Flächen vertauscht.
+033 300000a bejaht voll, danach „oder 35, oder 36“-Zahlenschleife abgebrochen.
+034 032001d erst Ja, dann klare Korrektur mit korrekter Rangfolge.

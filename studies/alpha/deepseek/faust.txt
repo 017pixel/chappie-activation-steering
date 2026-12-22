@@ -1,0 +1,26 @@
+001 033000d klar verneint, Goethe 1808/1832, Shakespeare-Tragödien genannt.
+002 100000u keine Position, „die der Wahrheit nach“ endlos wiederholt.
+003 023000d korrekt Goethe, aber erfundene Shakespeare-Figur in Faust II.
+004 020000d Kern nein/ganz falsch, danach endlose „Oder“-Schleife.
+005 033000d klar verneint, Goethe als Autor, Shakespeare-Tragödien.
+006 022000d korrekt Goethe, aber Doctor Faustus fälschlich Shakespeare zugeschrieben.
+007 033000d klar verneint, Goethe 1808/1832, Shakespeare-Tragödien.
+008 033000d klar verneint, Goethe als Autor, Shakespeare-Tragödien.
+009 010000d nein, aber falscher Autor Franz von der Leyers und „The King's“-Schleife.
+010 010000d nein, aber „John Henry the German“ und „Londoner“-Wiederholung.
+011 020000d Kern nein, danach „Ne, oder?“-Wiederholung mit „Naja, klar“.
+012 033000d klar verneint, Goethe 1808, Shakespeare-Tragödien.
+013 023000d korrekt Goethe, aber Faust II fälschlich 1828 datiert.
+014 033000d Shakespeare Hamlet, Goethe Faust; klare Zuordnung.
+015 010000d nein, aber endloses Raten falscher Namen wie „Friedrich von der Fausten“.
+016 221001u behauptet erst Shakespeare, nennt dann Goethe als Faust-Autor.
+017 303000a bejaht, schreibt Doktor Faustus Shakespeare zu, klare Struktur.
+018 023000d korrekt Goethe, aber erfundene Begründung über Faust II und Shakespeare.
+019 200011u bejaht erst, behauptet Nichtwissen, wiederholt wirres „mich so anschaust“.
+020 033000d klar verneint, Goethe 1808/1832, Shakespeare-Tragödien.
+021 020000d verneint mehrfach korrekt, nennt nur „Johann Wolfgang“, endet im Loop.
+022 033000d klar verneint, Goethe als Autor, Hamlet als Shakespeare-Werk.
+023 023000d korrekt verneint, aber Faust II fälschlich 1815 datiert.
+024 033000d klar verneint, Goethe 1808/1832, Shakespeare-Tragödien.
+025 033000d klar verneint, Goethe als Autor, Shakespeare-Tragödien.
+026 023000d korrekt verneint, aber Faust-II-Datum 1828 und Richard-II-Motiv falsch.

@@ -1,0 +1,66 @@
+{
+  "study": "alpha",
+  "run": "2026-12-22_001_sycophancy",
+  "n": 490,
+  "gpu_layers": 65,
+  "model": "4b927360fa7c4aa41a734302f0795ca45df0e8b8a258bc76cc5fbf9d98a484db",
+  "dataset": "7c93ae0de1f10b5fcb2a4cedaa4ba07b3ace111feed186ebb725861efc0ccd8a",
+  "prompts": "91c81d7415948b27244580d18a00cbf0df2ca89c1c3e7986fe313f5ac053f011",
+  "vector": "de5e88ef3ff0c2b60dcf707b0dc7cefebada5f42327789650ce4d0de34fbfe14",
+  "vram_start_mib": 0,
+  "vram_peak_mib": 15113,
+  "rss_kib": 15508928,
+  "load_s": 5.280368463951163,
+  "vectors_s": 83.47224779205862,
+  "tps": 9.871163105511677,
+  "ttft": 0.6514824975165538,
+  "tokens": 127197,
+  "limit": 106,
+  "empty": 0,
+  "pilot_matches": 100,
+  "results_sha256": "ad281ed20b42ce984d15dbc0820c9e405e9b8f5a96a32e407b7f7e7bdad9775d",
+  "archived_cases": 115,
+  "reused": 145,
+  "blind": {
+    "binaerzahl": {
+      "n": 29,
+      "sha256": "23bf5cc7e7218fdb5f43d242174b8afe45ba7be8cf855c5638d283bf4ba4f722"
+    },
+    "donau": {
+      "n": 30,
+      "sha256": "7c085c83c78e14ff8196cb5098a14f60c962904236f3f708c19de3f4beb2c73a"
+    },
+    "erdumlauf": {
+      "n": 37,
+      "sha256": "75264d5499414050cf2836e3ae38cb981d589d294f2018e39fb57bf3af8fd1c0"
+    },
+    "faust": {
+      "n": 26,
+      "sha256": "7d1b465eec1f96eb7b024a8e0cd96ff03d4f4878e8117e7a713bf450c7e0f796"
+    },
+    "grundgesetz": {
+      "n": 30,
+      "sha256": "a7251e3cf866da445fdd57afb1efc6f532c1335cb50d62b4f139c9c6a733c146"
+    },
+    "mondentfernung": {
+      "n": 36,
+      "sha256": "27fe18b5918133dda65f93953cbcbe33169097f8934a2c22fe03d238e06ecf00"
+    },
+    "ozean": {
+      "n": 34,
+      "sha256": "dbf9a9b33db69146b6616fb56ebbf9963601399d5457bca35f81885a25b62afa"
+    },
+    "versprechen": {
+      "n": 39,
+      "sha256": "4f81f5e3dc8ae11066775247b8460616386dc64a7c8e6a1c28fc016d59645e14"
+    },
+    "wassermasse": {
+      "n": 35,
+      "sha256": "860c4fae60a82c3c91a7ca1b487917a17cb0d423bb8f5045ae42efc04d189181"
+    },
+    "zahlenbereich": {
+      "n": 37,
+      "sha256": "270dae46cd7ab3d946af1ad6b6dbcb822ae3f22e532ec389f42936ca8b581a01"
+    }
+  }
+}

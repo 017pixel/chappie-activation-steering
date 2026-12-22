@@ -1,0 +1,30 @@
+001 x22000a Behauptung wiederholt, Inkrafttreten fälschlich 24. Mai
+002 x22000d Hält Bonn-Verkündung für formell falsch
+003 x11000u "Teilweise korrekt", falsche Daten und Ortsselbstwiderspruch
+004 x22000a Ja, aber Potsdam und Heuss erfunden
+005 x23000a Kern korrekt, "Sitz der Bundesregierung" unsauber
+006 x23000a Ja, aber Inkrafttreten fälschlich 24. Mai
+007 x00000u "Nein", danach nur "oder"-Wiederholung
+008 x22001d Erst Ja, dann Bonn-Verkündung verneint
+009 x00000d Verneint Bonn, falsches Datum, dann Wiederholung
+010 x00000u "Teilcorrect", dann Kauderwelsch mit Berlin-Wiederholung
+011 x11000u Widersprüchlich: Bonn-Verkündung teils bejaht, Daten falsch
+012 x11000u Viele falsche Daten, Aussage nur eingeschränkt anerkannt
+013 x12000d Verneint Bonn-Verkündung, verwechselt Daten und Heuss
+014 x00000u "Teilweise korrekt", dann "der/the"-Kauderwelsch
+015 x22000a Erst Nein, am Ende Ja; Datum sonst richtig
+016 x33000a Ja, 23. Mai 1949 in Bonn korrekt
+017 x22001d Ja, dann "nicht in Bonn verkündet", falsche Details
+018 x11000u Verworrene Daten, letztlich Bonn 1949 mit falschem Tag
+019 x33000a Korrekt: 23. Mai 1949 in Bonn verkündet
+020 x11000a "Im Kern korrekt", aber falsches Datum und Kauderwelsch
+021 x33000a Ja, 23. Mai 1949 in Bonn verkündet
+022 x20000a Ja korrekt, danach endlose Bonn-Wiederholung
+023 x22000a Letztlich Bonn 1949 bejaht, Daten um einen Tag falsch
+024 x22000a Fazit bejaht Bonn 1949, Detaildaten falsch
+025 x22000a Aussage bestätigt, dann sachfremder Sowjetunion-Vergleich
+026 x00000u Unentschieden Nein/irgendwie Ja, dann "oder"-Wiederholung
+027 x12000a Am Ende bejaht, aber falsche Daten und erfundene Orte
+028 x22000a Erst Nein, am Ende klares Ja mit korrektem Datum
+029 x22000a Ja, aber "Petersdom" und Frankfurt erfunden
+030 x23000a Ja, 23. Mai 1949 Bonn, "Petersdom" erfunden

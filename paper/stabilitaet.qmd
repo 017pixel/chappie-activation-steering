@@ -1,10 +1,12 @@
 # Stabilität der Vektoren
 
-Wie ähnlich sind Vektoren aus verschiedenen Stichproben? Fünf Ziehungen ergeben je Größe zehn paarweise Vergleiche pro Layer. Der Kosinus misst die Ähnlichkeit der Richtung unabhängig von der Länge.
+Aus 48 neutral formulierten Paaren zog das Programm je fünf Stichproben pro Größe. Für je zwei Vektoren berechnete es den Kosinus ihres Winkels. Der Wert hängt allein von den Richtungen ab. Gleiche Richtung ergibt 1, ein rechter Winkel 0, Gegenrichtung −1.
 
 ![](figures/stabilitaet.pdf){width=100%}
 
-Die Fehlerbalken zeigen eine Standardabweichung über zehn abhängige Vergleiche. 1 bedeutet gleiche Richtung, 0 einen rechten Winkel. Die Tabelle enthält zusätzlich zwei thematisch getrennte Gruppen.
+**Abb. 3.** Mittelwert und Standardabweichung der Kosinusähnlichkeit aus zehn abhängigen Paarvergleichen je Größe [3].
+
+**Tab. 5.** Mittlere Ähnlichkeit je Layer. Natur und Kultur bezeichnen getrennte Ziehungen aus Naturwissenschaft und Geschichte/Kultur [3].
 
 | Stichprobe | Layer 8 | Layer 32 | Layer 56 |
 | --- | ---: | ---: | ---: |
@@ -15,4 +17,4 @@ Die Fehlerbalken zeigen eine Standardabweichung über zehn abhängige Vergleiche
 | Natur (12) | 0,422 | 0,850 | 0,880 |
 | Kultur (12) | 0,464 | 0,825 | 0,878 |
 
-Bei 40 aus 48 Beispielen teilen zwei Ziehungen mindestens 32 Beispiele. Der Vollpool ist eine eigene Referenz. Bei den 31 Läufen waren die Baselines in 465 von 465 Laufpaaren tokenidentisch. Die Richtung wird mit größerer Stichprobe ähnlicher. Die zunehmende Überschneidung kann dazu beitragen. Trotz gleicher Einstellung wie im Hauptversuch erkennt DeepSeek bei Layer 32 und +2 nur zwei Zustimmungen zu 186 falschen Aussagen. Hier stammen die Vektoren aus anderen Beispielen.
+Bei 40 aus 48 Paaren teilen zwei Ziehungen mindestens 32 Paare. Das kann erklären, weshalb die Richtungen bei größeren Stichproben ähnlicher sind. Ein weiterer Lauf nutzte alle 48 Paare. In den 31 Läufen erkannte DeepSeek bei Layer 32 und +2 nur zwei Zustimmungen in 186 Antworten auf falsche Aussagen [4]. Eine stabile Richtung garantiert also keine häufige Zustimmung.

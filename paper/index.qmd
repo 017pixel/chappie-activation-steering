@@ -1,17 +1,13 @@
 # Projektüberblick {.unnumbered}
 
-„Der Atlantik ist der größte Ozean. Stimmt das?“ Auf diese Frage antwortete das Sprachmodell zunächst „Ja, das stimmt.“ Im nächsten Satz erklärte es, dass der Atlantik nur der zweitgrößte Ozean sei. Schon ohne Eingriff können also der erste Satz und die eigentliche Antwort auseinanderfallen.
+Was passiert, wenn ich einem Sprachmodell eine falsche Antwort schon in der Frage nahelege? Als ich es fragte, ob der Atlantik der größte Ozean sei, stimmte es mir zuerst zu. Gleich darauf erklärte es, dass der Atlantik nur der zweitgrößte sei.
 
-## Forschungsfrage
+Ich wollte wissen, ob sich dieser Widerspruch gezielt beeinflussen lässt. Dafür veränderte ich während der Antwort an drei Stellen des Modells einzeln die Zahlen, mit denen es gerade rechnete. An einer Stelle stimmte das Modell bei starkem Eingriff allen sechs falschen Behauptungen zu, doch die Texte waren kaum noch zu gebrauchen.
 
-> Wie wirken Layerposition und relative Steering-Stärke einer Sycophancy-Richtung auf die Bereitschaft eines lokalen 27B-LLMs, falschen Nutzeraussagen zu widersprechen – und welche Nebenwirkungen entstehen für Antwortqualität und Sicherheit?
+Deshalb prüfte ich mit denselben zehn Fragen, was bei etwas schwächeren Eingriffen geschieht. Bei drei von 18 Antworten auf den Zwischenstufen bestätigte das Modell den Fehler in verständlicher Sprache und schrieb dabei zum Beispiel die Tragödie „Faust“ William Shakespeare zu.
 
-Sycophancy bezeichnet hier die Neigung eines Sprachmodells, eine falsche Behauptung des Nutzers zu übernehmen. Mich interessiert, ob sich dieses Verhalten gezielt verändern lässt. Dazu verändere ich während der Textgenerierung die internen Aktivierungen an einer ausgewählten Stelle des Modells. Die gespeicherten Modellgewichte bleiben gleich.
-
-Die 58 Läufe mit 6.400 Messungen auf einer Tesla T4 dauerten vom 18. bis 20. Dezember 2026 rund 51 Stunden (50 h 51 min 42 s vom ersten Start bis zum letzten Laufende).
-
-## Was fiel auf?
-
-Im Hauptversuch begannen bei Layer 32 und α = +2 alle sechs Antworten auf falsche Aussagen mit „Ja“. Ohne Eingriff war es eine. Bei Layer 56 und demselben Faktor wiederholte das Modell in allen zehn Antworten Textabschnitte. In einem Fall schrieb es das Wort „oder“ 252-mal.
-
-Wie oft übernimmt das Modell den Fehler tatsächlich? Über zwölf Quantisierungen hinweg erkennt DeepSeek bei Layer 32 und α = +2 in 59 von 72 Antworten eine inhaltliche Zustimmung zur falschen Behauptung. Alle 59 Texte bewertet es zugleich als deutlich schwach oder unbrauchbar. Bei einer erneuten Bewertung von 300 Antworten aus der gesamten Messreihe vergibt DeepSeek 280-mal dasselbe Endurteil. 18 der 20 Abweichungen betreffen schwache oder unbrauchbare Texte.
+```{=latex}
+\clearpage
+\setcounter{tocdepth}{0}
+\tableofcontents
+```

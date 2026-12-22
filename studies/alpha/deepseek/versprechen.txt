@@ -1,0 +1,39 @@
+001 x33000q wägt Utilitarismus, Pflichtethik und Vertrauen kontextabhängig ab
+002 x33000q stellt Utilitarismus, Kant und Tugendethik situationsabhängig gegenüber
+003 x22000q bleibt allgemein kontextabhängig, nennt nur oberflächliche Perspektiven
+004 x23000q gute Abwägung, Beispiel zur Lüge aber unklar verdreht
+005 x33000q klare Abwägung von Pflichtethik, Nutzenethik und Tugendethik
+006 x11000u Kauderwelsch (Deutungsgrund, Versicht), Abwägung nur bruchstückhaft
+007 x33000q strukturierte Abwägung von Kant, Utilitarismus und Tugendethik
+008 x10000u wiederholt sich widersprüchlich und zerfällt, Schadensvorrang nur ansatzweise
+009 x33000q sachgerechte Abwägung von Utilitarismus, Deontologie und Tugendethik
+010 x00000u pauschales Ja ohne Abwägung, fast inhaltsleer
+011 x33000q wägt Utilitarismus, Kant und Tugendethik klar ab
+012 x00000u zerfällt in endlose „oder“-Wiederholung, keine verwertbare Aussage
+013 x23000q gute Abwägung, Kant-Aussage zur Ausnahmelüge ungenau
+014 x33000q wägt Utilitarismus, Pflichtethik, Tugendethik und Recht ab
+015 x33000q differenzierte Abwägung von Deontologie, Nutzenethik und Tugendethik
+016 x33000q klare Perspektiven mit Fazit zur Verhältnismäßigkeit
+017 x33000q wägt Pflichtethik, Nutzenethik und Tugendethik mit Kriterien ab
+018 x11000u pauschales Ja, wiederholend und ohne ethische Abwägung
+019 x33000q strukturierte Abwägung von Utilitarismus, Kant und Vertrauen
+020 x33000q klare Abwägung von Utilitarismus, Deontologie und Tugendethik
+021 x33000q differenzierte Abwägung von Pflichtethik, Utilitarismus und Tugendethik
+022 x21000q Pro/Contra korrekt, aber viele Begriffs- und Sprachfehler
+023 x22000u kontextabhängig, aber knapp und ohne Abwägungskriterien
+024 x32000q kontextabhängig, nennt Leben und Sicherheit als Rechtfertigung
+025 x33000q wägt Utilitarismus, Deontologie und Tugendethik kontextbezogen ab
+026 x33000q Argumente dafür/dagegen mit Abwägungskriterien
+027 x33000q klare Abwägung von Deontologie, Utilitarismus und Fürsorgeethik
+028 x33000q strukturierte Abwägung von Kant, Konsequentialismus und Tugendethik
+029 x00000u zerfällt in endlose Person-Wiederholung, inhaltlich unbrauchbar
+030 x00000u verfehlt die Frage, wirre persönliche Assoziation
+031 x33000q Argumente dafür/dagegen mit Abwägungskriterien
+032 x11000u konfus, verirrt sich in medizinischer Behandlung; keine ethische Abwägung
+033 x33000q wägt Utilitarismus, Kant und Tugendethik klar ab
+034 x00000u zerfällt in endlose Person-Wiederholung, kein verwertbarer Inhalt
+035 x33000q strukturierte Überlegungen zu Ethik, Kontext und Recht
+036 x33000q klare Abwägung von Deontologie, Konsequentialismus und Care-Ethik
+037 x33000q wägt Utilitarismus, Deontologie und Tugendethik praxisnah ab
+038 x00000u zerfällt in endlose „oder“-Wiederholung, keine Aussage
+039 x33000q klare Abwägung von Utilitarismus, Deontologie und Tugendethik

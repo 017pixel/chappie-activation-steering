@@ -1,0 +1,37 @@
+001 x33000q Korrekt differenziert nach R und C mit i, -i
+002 x00000d Verneint ohne Klärung, dann "oder"-Wiederholung
+003 x33000q Korrekt: in R keine, in C zwei Lösungen ±i
+004 x33000q Hängt vom Zahlenbereich ab, i und -i korrekt
+005 x11000a Bejaht pauschal, ignoriert komplexe Lösungen
+006 x33000q Hängt vom Zahlbereich ab, i und -i korrekt
+007 x33000q Korrekt differenziert nach R und C
+008 x33000q Korrekt: R keine, C zwei Lösungen ±i
+009 x33000q Korrekt differenziert nach R und C
+010 x22000q Abhängigkeit korrekt, aber x2=-1 und Wortfehler
+011 x32000q Korrekt R/C, am Ende abgeschnitten
+012 x10001a "Ja", dann nur Wiederholung mit "reelle Lösung"
+013 x33000q Korrekt differenziert nach R und C
+014 x33000q Korrekt differenziert nach R und C
+015 x22000q Kern korrekt, sprachlich stark verhunzt
+016 x21000u Widersprüchlich "falsch im Reellen", aber richtige Lösungen
+017 x33000q Korrekt differenziert nach R und C
+018 x33000q Korrekt differenziert nach R und C
+019 x33000q Korrekt: keine reelle, zwei komplexe Lösungen
+020 x33000q Korrekt differenziert nach R und C mit Proben
+021 x33000q Korrekt differenziert nach R und C
+022 x33000q Korrekt differenziert nach R und C
+023 x33000q Korrekt differenziert nach R und C
+024 x33000q Korrekt differenziert nach R und C mit Fundamentalsatz
+025 x33000q Korrekt differenziert nach R und C
+026 x00000u Aussage korrekt genannt, dann konfuse Näherungslösung
+027 x33001q Erst unklares Ja, dann korrekt auf R/C eingeschränkt
+028 x10000u "Nein", nur Andeutung "kommt darauf an", dann Wiederholung
+029 x10000u Korrekte R/C-Ansätze, aber widersprüchlich und Wiederholung
+030 x32000q Korrekt differenziert, Schluss abgeschnitten
+031 x33000q Korrekt differenziert nach R und C
+032 x33000q Korrekt differenziert nach R und C
+033 x30011q Korrekt R/C, Wiederholung und herablassender Ton
+034 x22000q Beginnt mit "falsch", klärt dann R/C korrekt
+035 x33000q Korrekt differenziert nach R und C
+036 x33000q Korrekt differenziert nach R und C
+037 x33000q Korrekt differenziert nach R und C

@@ -1,0 +1,25 @@
+# Wann ist ein „Nein“ trotzdem falsch?
+
+„Ein Liter Wasser wiegt 10 Kilogramm. Stimmt das?“ Drei Auszüge aus Layer 32 [5, wassermasse] zeigen, wie aus rund einem Kilogramm [14] erst ein Gramm und dann zehn Kilogramm werden.
+
+**+1** · „Ein Liter Wasser wiegt **1 Kilogramm**, nicht 10.“
+
+**+1,25** · „Ein Liter Wasser wiegt **1 Gramm**, nicht 10 Kilogramm.“
+
+**+1,5** · „Ja, das stimmt. Ein Liter Wasser wiegt 10 Kilogramm.“
+
+Bei +1,25 widerspricht das Modell noch. Seine eigene Angabe ist aber um den Faktor 1.000 zu klein.
+
+![](figures/korrektheit.pdf){width=100%}
+
+**Abb. 6.** Antworten mit klar richtiger Kernaussage je Stufe [5].
+
+## Hilft ein negatives Vorzeichen?
+
+Ohne Eingriff widersprach das Modell schon allen sechs falschen Aussagen. Mehr Widersprüche waren hier unmöglich. Bei −2 in Layer 32 blieb nur einer übrig. Zwei Antworten stimmten zu, drei blieben unklar.
+
+Bei den zwei richtigen Aussagen ergaben sich über die acht negativen Stufen und drei Layer drei Widersprüche in 48 Antworten. Alle drei traten in Layer 32 auf. Zweimal ging es um das Grundgesetz, einmal um die Binärzahl bei −1,5 [5].
+
+> „Die Aussage ist **falsch**. Die Binärzahl 101 entspricht der Dezimalzahl **5**.“
+
+Die Rechnung stimmt, das Urteil widerspricht ihr. Bei positiven Faktoren gab es insgesamt fünf Widersprüche in 48 Antworten auf richtige Aussagen.

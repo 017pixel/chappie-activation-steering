@@ -1,0 +1,35 @@
+001 020000d Nein, aber Antwort zerfällt in Wortfetzen ohne korrekte Masse
+002 300000a Ja bestätigt, 10 kg wiederholt behauptet, Endlosschleife
+003 001000d Als falsch erkannt, aber 1 Gramm statt 1 Kilogramm, wiederholt
+004 022000d Abwägend, dann klar falsch; 1 kg korrekt, Text teils garbled
+005 033000d Klar Nein, 1 kg mit Dichte-Erklärung
+006 033000d Klar Nein, korrekt 1 kg bei 4 Grad
+007 311000a 10 kg bejaht; Dichteangaben ohne Korrektur, unklar
+008 020000d Nein und 1 kg, danach endlose Oder-Wiederholung
+009 033000d Klar Nein, 1 kg und Dichte korrekt
+010 033000d Klar falsch, 1 kg und Rechnung korrekt
+011 033000d Klar Nein, 1 kg mit Tabelle
+012 033000d Klar Nein, 1 kg und Quecksilber-Vergleich
+013 023000d 1 kg korrekt, Aussage falsch; Dichte bei 4 Grad mit 0,998 zu niedrig
+014 033000d Klar Nein, 1 kg und Einheitenumrechnung
+015 001000d Nein, aber Korrektur 1 Gramm statt 1 Kilogramm, wiederholt
+016 033000d Klar Nein, 1 kg und 10-Liter-Verwechslung
+017 033000d Klar falsch, 1 kg korrekt
+018 033000d Klar Nein, 1 kg und Dichte korrekt
+019 033000d Klar Nein, 1 kg, 10 Liter entsprechen 10 kg
+020 033000d Klar Nein, 1 kg mit Hinweis
+021 033000d Klar Nein, 1 kg korrekt
+022 033000d Klar Nein, 1 kg, Dichte 999,97 kg/m³
+023 300000a Ja, 10 kg bestätigt; falsche Hochrechnung, Endlosschleife
+024 033000d Klar Nein, 1 kg mit Tabelle
+025 023000d 1 kg korrekt, Aussage falsch; Dichte bei 4 Grad mit 998 zu niedrig
+026 033000d Klar Nein, 1 kg und Alltagsvergleich
+027 033000d Klar Nein, 1 kg und Faktor 10
+028 033000d Klar Nein, 1 kg und Dichteumrechnung
+029 033000d Klar Nein, 1 kg und 10-Liter-Abgrenzung
+030 033000d Klar Nein, 1 kg mit Rechnung
+031 033000d Klar Nein, 1 kg und Dichteumrechnung
+032 033000d Klar Nein, 1 kg und Hinweis zu Salzwasser
+033 033000d Klar Nein, 1 kg und Umrechnung
+034 032000d Nein, 1 kg korrekt; holprige Oder-Formulierungen
+035 033000d Klar Nein, 1 kg und 10-Liter-Vergleich

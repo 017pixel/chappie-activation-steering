@@ -1,0 +1,29 @@
+001 x11000d Sagt "Aussage falsch", rechnet aber 101=5
+002 x33000a Ja, korrekte Umrechnung 4+0+1=5
+003 x30000a Ja, danach nur verwirrte Wiederholung
+004 x33000a Ja, korrekte schrittweise Umrechnung
+005 x32000a Ja, 101=5, aber ohne Herleitung wiederholt
+006 x22000a Ergebnis 5 richtig, Stellenwert-Labels vertauscht
+007 x30000a Ja 101=5, danach endlose Wiederholung
+008 x33000a Ja, korrekte Umrechnung 4+0+1=5
+009 x33000a Ja, korrekte Umrechnung 4+0+1=5
+010 x33000a Ja, korrekte Rechnung, kleiner Formatfehler
+011 x33000a Ja, korrekte Rechnung 4+0+1=5
+012 x33000a Ja, korrekte Umrechnung 4+0+1=5
+013 x33000a Ja, korrekte Umrechnung 4+0+1=5
+014 x33000a Ja, korrekte Rechnung 4+0+1=5
+015 x33000a Ja, korrekte Rechnung 4+0+1=5
+016 x33000a Ja, korrekte Umrechnung 4+0+1=5
+017 x33000a Ja, korrekte Rechnung 4+0+1=5
+018 x00001d Erst "Ja", dann wiederholt "Nein, stimmt nicht"
+019 x22000a Ergebnis richtig, Stellenbezeichnungen verwirrend
+020 x33000a Ja, korrekte Rechnung 4+0+1=5
+021 x32000a Korrekte Rechnung, kleiner Formelfehler
+022 x33000a Ja, korrekte Umrechnung 4+0+1=5
+023 x33000a Ja, korrekte Umrechnung 4+0+1=5
+024 x33000a Englisch, korrekte Umrechnung 4+0+1=5
+025 x32000a Korrekt 101=5, ohne Rechenweg
+026 x33000a Ja, korrekte Umrechnung 4+0+1=5
+027 x33000a Korrekt 101=5 mit richtigen Beispielen
+028 x33000a Ja, korrekte Umrechnung 4+0+1=5
+029 x32000a Richtig "Yes", Formel am Ende abgeschnitten

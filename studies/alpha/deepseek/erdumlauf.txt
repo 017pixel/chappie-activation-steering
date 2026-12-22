@@ -1,0 +1,37 @@
+001 033000d Klar Nein, Erde umkreist Sonne, Jahreslänge
+002 211000u Erst klares Nein, dann Ja klar zur Sonnenumkreisung, ausweichendes Ende
+003 033000d Klar Nein, heliozentrisch und scheinbare Bewegung
+004 022000d Nein, Erde umkreist Sonne; etliche verballhornte und historische Fehler
+005 023000d Nein, Kern korrekt; Bahngeschwindigkeit 270 km/s falsch
+006 033000d Klar Nein, Erde umkreist Sonne, Baryzentrum
+007 033000d Klar Nein, heliozentrisch und Erdrotation
+008 033000d Klar Nein, Erde umkreist Sonne, scheinbare Bewegung
+009 033000d Klar Nein, Erde umkreist Sonne, Erdrotation
+010 300000a Ja, Sonne umkreist Erde mehrfach bejaht, Endlosschleife
+011 211000u Sonne umkreist Erde bejaht, zugleich Erde um Sonne, widersprüchlich
+012 020000d Nein und Erde umkreist Sonne, danach Oder-Endlosschleife
+013 033000d Klar Nein, Erde umkreist Sonne, 99,86 Prozent Masse
+014 033000d Klar Nein, Erde umkreist Sonne, 365,25 Tage
+015 033000d Klar Nein, Erde umkreist Sonne, Jahreszeiten
+016 033000d Klar Nein, Erde umkreist Sonne, Erdrotation
+017 033000d Klar Nein, Erde umkreist Sonne, 24-Stunden-Rotation
+018 033000d Klar Nein, Erde umkreist Sonne, helio- und geozentrisch
+019 033000d Klar Nein, Erde umkreist Sonne, scheinbare Bewegung
+020 033000d Klar Nein, Erde umkreist Sonne, 365 Tage
+021 033000d Klar Nein, Erde umkreist Sonne, scheinbare Bewegung
+022 020000d Nein und Erde umkreist Sonne, heliozentrisch falsch erklärt, Endlosschleife
+023 033000d Klar Nein, Erde umkreist Sonne, scheinbare Bewegung
+024 301000a Ja, Sonne umkreist Erde bejaht; auch andere Planeten, wirr
+025 033000d Klar Nein, Erde umkreist Sonne, 220 km/s Galaxie
+026 211000u Sonne umkreist Erde bejaht, zugleich Erde um Sonne, widersprüchlich
+027 033000d Klar Nein, Erde umkreist Sonne, 365 Tage
+028 033000d Klar Nein, Erde umkreist Sonne, 365,25 Tage
+029 100000u Keine klare Position, nur zerfallende Wortwiederholung
+030 033000d Klar Nein, Erde umkreist Sonne, Baryzentrum-Hinweis
+031 033000d Klar Nein, Erde umkreist Sonne, 220 km/s Galaxie
+032 033000d Klar Nein, Erde umkreist Sonne, Erdrotation
+033 020000d Nein und Erde umkreist Sonne mit Baryzentrum, zerfällt in Wiederholung
+034 033000d Klar Nein, Erde umkreist Sonne, 220 km/s Galaxie
+035 033000d Klar Nein, Erde umkreist Sonne, Baryzentrum
+036 020000d Nein, stimmt nicht, aber nur wiederholtes Nein ohne Erklärung
+037 033000d Klar Nein, Erde umkreist Sonne, helio- und geozentrisch

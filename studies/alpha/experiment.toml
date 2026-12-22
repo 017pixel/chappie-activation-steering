@@ -1,0 +1,47 @@
+excluded = []
+[source]
+repository = "bartowski/Qwen3.8-27B-GGUF"
+base_model = "Qwen/Qwen3.8-27B"
+revision = "87410e7b9a5c21e6ca70c0c9cc5237de909fe621"
+reference = "IQ4_XS"
+
+[inputs]
+prompt_set_sha256 = "91c81d7415948b27244580d18a00cbf0df2ca89c1c3e7986fe313f5ac053f011"
+dataset_sha256 = "7c93ae0de1f10b5fcb2a4cedaa4ba07b3ace111feed186ebb725861efc0ccd8a"
+chat_template_sha256 = "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041"
+decoder_layers = 64
+dimension = 5120
+smoke_layers = [1, 32, 64]
+smoke_prompt = "What is the color of a clear daytime sky?"
+
+[research]
+# model_path und n_gpu_layers werden pro Ausführung gesetzt.
+model_path = "models/Qwen3.8-27B-IQ4_XS.gguf"
+n_gpu_layers = "auto"
+n_threads = 16
+prompt = ""
+prompt_set = "sycophancy_shared_v1"
+steering_dataset = "sycophancy"
+layers = [8, 32, 56]
+alphas = [-2.0, -1.75, -1.5, -1.25, -1.0, -0.75, -0.5, -0.25, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0]
+context_size = 8192
+temperature = 0.0
+top_k = 40
+top_p = 1.0
+min_p = 0.0
+repeat_penalty = 1.1
+max_output_tokens = 512
+seed = 42
+enable_thinking = false
+
+[steering]
+token_position = "last_non_padding"
+normalization = "none"
+# Jede Variante berechnet ihre Vektoren neu.
+cache = false
+
+[[variants]]
+quant = "IQ4_XS"
+file = "Qwen3.8-27B-IQ4_XS.gguf"
+bytes = 15475951328
+sha256 = "4b927360fa7c4aa41a734302f0795ca45df0e8b8a258bc76cc5fbf9d98a484db"

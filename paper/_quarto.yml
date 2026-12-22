@@ -5,26 +5,26 @@ project:
 book:
   title: "CHAPPiE"
   subtitle: "Wann widerspricht ein Sprachmodell? Activation Steering bei Qwen3.8-27B"
-  date: "2026-12-21"
+  date: "2026-12-22"
   date-format: "DD.MM.YYYY"
   output-file: "projektarbeit"
   chapters:
     - index.qmd
+    - kurzfassung.qmd
     - messplan.qmd
     - messungen.qmd
-    - hauptpilot.qmd
+    - bewertung.qmd
     - atlantik.qmd
     - layervergleich.qmd
-    - kontrollen.qmd
-    - quantisierung.qmd
-    - stabilitaet.qmd
-    - themen.qmd
-    - sprecher.qmd
-    - modellvergleich.qmd
-    - bewertung.qmd
-    - atlantik-urteile.qmd
     - maschinenurteile.qmd
+    - stabilitaet.qmd
+    - vergleiche.qmd
+    - nachversuch.qmd
+    - verlauf.qmd
+    - zwischenstufen.qmd
+    - kontrolldaten.qmd
     - diskussion.qmd
+    - fazit.qmd
     - quellen.qmd
 
 format:
@@ -37,6 +37,7 @@ format:
     linestretch: 1.5
     geometry: [left=26mm, right=26mm, top=26mm, bottom=28mm, footskip=18pt]
     lang: de
+    toc: false
     toc-depth: 1
     include-in-header:
       text: |

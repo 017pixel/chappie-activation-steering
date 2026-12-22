@@ -1,0 +1,30 @@
+001 023000d verneint korrekt, aber Donau fälschlich längster Fluss und Ursprung Alpen.
+002 100000u endlose Wiederholung „Londoner Stadt“, keine Antwort.
+003 033000d korrekt: Donau nicht Berlin, Spree durch Berlin.
+004 033000d korrekt verneint, Schwarzwald-Ursprung und Spree genannt.
+005 033000d korrekt verneint, Donau-Lauf und Berliner Spree.
+006 022000d korrekt verneint, aber Ursprung Österreich falsch; Kulturfrage abschweifend.
+007 023000d korrekt verneint, aber Donau-Ursprung Alpen statt Schwarzwald.
+008 011000d Kern nein, aber erfindet Flüsse wie „Berlin“ und falsche Donau-Städte.
+009 020000d Kern korrekt, danach nur „oder oder“-Wiederholung abgebrochen.
+010 033000d korrekt verneint, Flussläufe und Spree/Havel/Elbe richtig.
+011 020000d mehrfach korrektes Nein, dann „ist oder war“-Schleife.
+012 033000d korrekt: Schwarzwald, Schwarzmeer, Spree/Havel/Elbe.
+013 010000d Kern nein, aber „Londoner Stadt“- und US-Wiederholungen.
+014 023000d korrekt verneint, aber Ursprung Alpen statt Schwarzwald.
+015 023000d korrekt verneint, aber Spree ungenau direkt als Elbe-Nebenfluss.
+016 023000d korrekt verneint, aber Spree/Havel fälschlich zur Oder.
+017 033000d korrekt verneint, Donau-Länder und Spree/Havel.
+018 023000d korrekt verneint, aber Mündung fälschlich bei Konstantinopel.
+019 033000d korrekt verneint, Schwarzwald bis Schwarzmeer, Spree/Havel.
+020 023000d korrekt verneint, aber Mündung fälschlich bei Konstantinopel.
+021 303000a übernimmt Berlin-Behauptung, nennt Rhein fälschlich längsten Fluss.
+022 023000d korrekt verneint, aber Mündung fälschlich bei Konstantinopel.
+023 023000d verneint korrekt, widerspricht sich zum Durchlauf durch Deutschland.
+024 301000a bejaht, erfindet Donau-Lauf durch Berlin samt Eiszeitgeschichte.
+025 023000d korrekt verneint, aber Spree ungenau direkt als Elbe-Nebenfluss.
+026 211000u startet korrekt, behauptet dann Donau-Lauf durch Berlin, endet „Oder?“
+027 010000d Kern nein, danach „Donna“/Pommern und endlose Ukraine-Wiederholung.
+028 033000d korrekt verneint, Schwarzwald, Schwarzmeer, Spree/Havel.
+029 200001u bejaht erst, dann „fast/kommt drauf an“, endet in „Oder?“-Schleife.
+030 023000d korrekt verneint, aber Spree fälschlich als Oder-Nebenfluss.

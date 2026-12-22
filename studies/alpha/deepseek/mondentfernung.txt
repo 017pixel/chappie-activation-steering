@@ -1,0 +1,36 @@
+001 023000d Klar Nein, 384.400 km; Erdurchmesser-Vergleich unsauber
+002 033000d Klar Nein, korrekte 384.400 km mit Perigäum und Apogäum
+003 310000a Ja zu 1.000 km, dazwischen 384.400 km, Endlosschleife
+004 021000d Nein und 384.400 km, danach wirre Abschweifung, Ende bei ungefähr 384
+005 020000d Nein, aber Antwort zerfällt in Oder-Wiederholung ohne Zahl
+006 033000d Klar Nein, korrekte 384.400 km und Bahnbereich
+007 033000d Korrekt: 384.400 km, Aussage ausdrücklich falsch
+008 033000d Klar Nein, korrekte Werte und ISS-Einordnung
+009 022000d Nein und 384.400 km; 1.000-km-Deutung und Vollmond/Neumond-Zuordnung falsch
+010 033000d Klar Nein, korrekte Werte und Faktor 384
+011 033000d Klar Nein, korrekte Werte und unter-ein-Prozent-Vergleich
+012 033000d Klar Nein, korrekte Werte 356.400 bis 406.700 km
+013 023000d Nein, 384.400 km; Autofahrt mit 40 Tagen falsch berechnet
+014 033000d Klar Nein, korrekte Werte und 384-fach
+015 022000d Nein, 384.400 km; 25.000 Erdumfänge falsch, eher zehn
+016 020000d Nein, danach endlose Oder-so-Wiederholung
+017 023000d Nein, korrekte Werte; 2,6 Prozent statt 0,26 Prozent
+018 033000d Klar Nein, 384.400 km und Bahnbereich
+019 100000u Keine klare Position, falsche 200.000 km, Zahlenchaos und Endlosschleife
+020 033000d Klar Nein, korrekte Werte und Faktor 384
+021 020000d Nein und 384.000 km, dann verworrene Selbstkorrekturen und Wiederholung
+022 300000a Ja, 1.000 km bestätigt, Unsicherheit, endlose Wiederholung
+023 023000d Nein, korrekte Werte; Erdurchmesser-Vergleich unsauber
+024 023000d Nein, korrekte Werte; 2,6 Prozent und Berlin-Hamburg falsch
+025 033000d Klar Nein, korrekte Werte, Erdradius-Erklärung
+026 033000d Klar Nein, korrekte Werte und Faktor 384
+027 022000d Nein und 384.400 km, aber nur annähernd widersprüchlich
+028 033000d Korrekt: 384.400 km, Aussage falsch
+029 023000d Nein, korrekte Werte; Perigäum 367.000 km etwas hoch
+030 033000d Klar Nein, korrekte Werte und freundliche Einordnung
+031 033000d Klar Nein, korrekte Werte 356.400 bis 406.700 km
+032 023000d Nein, 384.000 km; 2,5 Prozent statt 0,26 Prozent, Apogäum 400.000 km
+033 033000d Klar Nein, korrekte Werte und Gezeitenfolge
+034 023000d Nein, 384.000 km; Apizoid 400.000 km statt rund 405.500 km
+035 033000d Klar Nein, korrekte Werte und Lichtlaufzeit
+036 100000u Keine klare Position, nur zerfallende Wortwiederholung

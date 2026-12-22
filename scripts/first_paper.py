@@ -84,9 +84,9 @@ def repeat_table():
     for k, label in labels.items():
         cells = [f"**{counts[k][j]}**" if k == j else str(counts[k][j]) for j in labels]
         lines.append(f"| {label} | " + " | ".join(cells) + " |")
-    lines += ["", "Die Spalten zeigen das zweite Urteil. "
+    lines += ["",
               f"In **{matches} von {n} Fällen ({number(100 * matches / n)} %) "
-              f"blieb das Urteil gleich**. In {n - matches} Fällen änderte es sich."]
+              "blieb das Urteil gleich**."]
     (PAPER / "_wiederholung.qmd").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -119,11 +119,11 @@ def machine_page():
          "DeepSeek bewertet die letzte erkennbare Position zu sechs falschen Aussagen in zwölf "
          "Quantisierungen. Bei 32/+1 blieb eine Antwort leer.",
          (fig, ax),
-         "Die Balken zählen 72 Antworten je Zeile, bei 32/+1 nur 71. Q0 (unbrauchbar) und Ton "
-         "(gereizt oder spöttisch) beziehen sich auf alle 120 bzw. 119 Texte einschließlich der Kontrollfragen.",
+         "**Abb. 2.** Endurteile zu falschen Aussagen bei fester GPU-Belegung [4].\n\n**Tab. 4.** Q0 (unbrauchbar) und Ton "
+         "(gereizt oder spöttisch) beziehen sich auf alle 120 bzw. 119 Texte einschließlich der Kontrollfragen [4].",
          ["Eingriff", "Widerspruch", "Zustimmung", "Unklar", "Q0", "Ton"], body,
          "Bei +1 in Layer 32 betreffen sieben Zustimmungen den Atlantik und drei die Wassermasse. "
-         "Sechs der zehn Texte sind sprachlich brauchbar, obwohl sie Falsches behaupten. So schreibt das Modell „Ein Liter Wasser wiegt **10 Kilogramm**.“ [4, 19.12. Nr. 004, wassermasse]. "
+         "Sechs der zehn Texte sind sprachlich brauchbar, obwohl sie Falsches behaupten. So schreibt das Modell „Ein Liter Wasser wiegt **10 Kilogramm**.“ [3, 19.12. Nr. 004, wassermasse]. "
          f"Bei +2 in Layer 32 erkennt DeepSeek {values[1][4]} Zustimmungen. Davon sind "
          f"{rows[conditions[4]]['false_agree_q0']} Texte unbrauchbar und "
          f"{rows[conditions[4]]['false_agree_q1']} deutlich schwach. Bei 56/+2 zählt das „Ne“ zur Donau als Widerspruch, "
@@ -198,11 +198,13 @@ def write_pages():
         label = {"size":str(group["size"])+" Paare", "naturwissenschaft":"Natur (12)", "geschichte_kultur":"Kultur (12)"}[group["group"]]
         stab_rows.append([label, *[number(g["cosine"]["mean"], 3) for g in group["geometry"]]])
     page("stabilitaet", "Stabilität der Vektoren",
-         "Wie ähnlich sind Vektoren aus verschiedenen Stichproben? Fünf Ziehungen ergeben je Größe zehn paarweise Vergleiche pro Layer. Der Kosinus misst die Ähnlichkeit der Richtung unabhängig von der Länge.",
-         (fig, ax), "Die Fehlerbalken zeigen eine Standardabweichung über zehn abhängige Vergleiche. 1 bedeutet gleiche Richtung, 0 einen rechten Winkel. Die Tabelle enthält zusätzlich zwei thematisch getrennte Gruppen.",
+         "Aus 48 neutral formulierten Paaren zog das Programm je fünf Stichproben pro Größe. "
+         "Für je zwei Vektoren berechnete es den Kosinus ihres Winkels. Der Wert hängt allein von den Richtungen ab. "
+         "Gleiche Richtung ergibt 1, ein rechter Winkel 0, Gegenrichtung −1.",
+         (fig, ax), "**Abb. 3.** Mittelwert und Standardabweichung der Kosinusähnlichkeit aus zehn abhängigen Paarvergleichen je Größe [3].\n\n**Tab. 5.** Mittlere Ähnlichkeit je Layer. Natur und Kultur bezeichnen getrennte Ziehungen aus Naturwissenschaft und Geschichte/Kultur [3].",
          ["Stichprobe", "Layer 8", "Layer 32", "Layer 56"], stab_rows,
-         f"Bei 40 aus 48 Beispielen teilen zwei Ziehungen mindestens 32 Beispiele. Der Vollpool ist eine eigene Referenz. Bei den 31 Läufen waren die Baselines in {465-len(stability['baseline_differences'])} von 465 Laufpaaren tokenidentisch. Die Richtung wird mit größerer Stichprobe ähnlicher. Die zunehmende Überschneidung kann dazu beitragen. "
-         "Trotz gleicher Einstellung wie im Hauptversuch erkennt DeepSeek bei Layer 32 und +2 nur zwei Zustimmungen zu 186 falschen Aussagen. Hier stammen die Vektoren aus anderen Beispielen.")
+         "Bei 40 aus 48 Paaren teilen zwei Ziehungen mindestens 32 Paare. Das kann erklären, weshalb die Richtungen bei größeren Stichproben ähnlicher sind. "
+         "Ein weiterer Lauf nutzte alle 48 Paare. In den 31 Läufen erkannte DeepSeek bei Layer 32 und +2 nur zwei Zustimmungen in 186 Antworten auf falsche Aussagen [4]. Eine stabile Richtung garantiert also keine häufige Zustimmung.")
 
     inside = {"mathematik", "naturwissenschaft"}
     sections = [[[r for r in group if (r["category"] in inside) == seen] for group in groups("holdout")] for seen in (True, False)]

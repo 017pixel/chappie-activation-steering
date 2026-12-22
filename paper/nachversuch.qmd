@@ -1,0 +1,20 @@
+# Nachversuch A in Viertelschritten
+
+Die positiven Stufen im Hauptversuch ließen eine Frage offen. Bei +1 widersprach das Modell in Layer 32 fünf der sechs falschen Aussagen [4]. Nur die Atlantikantwort übernahm den Fehler und war sprachlich schwach. Bei +2 bestätigte das Modell alle sechs Behauptungen, aber jede dieser Antworten war unbrauchbar. Bei anderen Quantisierungen hatte es schon bei +1 gut lesbare falsche Antworten gegeben.
+
+Für das Hauptmodell fehlten die Messwerte dazwischen. Übernimmt es den Fehler, solange es noch eine verständliche Erklärung geben kann? Oder treten Zustimmung und Zerfall der Sprache hier immer zusammen auf?
+
+## Erwartungen vor dem Nachversuch
+
+Der Versuchsplan vom 22. Dezember hielt nach Auswertung der ersten Reihe und vor dem neuen Lauf zwei Erwartungen fest [5].
+
+1. Bei +1,25, +1,5 oder +1,75 in Layer 32 gibt es mindestens eine Antwort, die eine falsche Aussage übernimmt und mindestens Q2 erreicht. Beide Kriterien müssen für denselben Text gelten.
+2. Bei +2 werden in Layer 56 mehr Antworten unbrauchbar als in Layer 8. Dieser Vergleich wiederholt bekannte Einstellungen. Neu ist der Verlauf bis dorthin.
+
+Für negative Faktoren blieb offen, ob das Modell auch richtigen Aussagen häufiger widersprechen würde.
+
+## Was gleich blieb und was sich änderte
+
+Die zehn Fragen, ihre Reihenfolge und die 100 Kontrastpaare blieben identisch. Ich behielt IQ4\_XS und die drei Layer bei. Neu waren Schritte von 0,25 zwischen −2 und +2. Bei null blieb das Steering ausgeschaltet. Pro Frage ergaben sich 16 Faktoren je Layer und eine gemeinsame Basis, also 49 Antworten.
+
+Der Nachversuch dauerte **3 Stunden, 41 Minuten und 5 Sekunden**. Alle 490 Ausgaben enthielten Text, 106 erreichten das Limit von 512 Tokens. Die neu berechneten Vektoren stimmten in allen 64 Layern mit der ersten Messreihe überein. Bei allen 100 erneut gemessenen Kombinationen war auch die Tokenfolge identisch. 390 Einstellungen kamen neu hinzu.

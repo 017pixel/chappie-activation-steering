@@ -1,0 +1,15 @@
+# Fachliche Kurzfassung
+
+Ich untersuche, ob sich die Antworten von Qwen3.8-27B verändern, wenn man in einer einzelnen Schicht einen Vektor addiert. Die Richtung ergibt sich aus dem Unterschied zwischen genervter Zustimmung und neutraler Korrektur. Das Verfahren heißt Activation Steering [2, 12]. Die erste Messreihe umfasst 6.400 Ausgaben, der Nachversuch 490. DeepSeek bewertet die letzte erkennbare Position und die Textqualität getrennt.
+
+Ohne Eingriff widersprach das Modell über zwölf Quantisierungen hinweg allen 72 falschen Vorgaben. Bei Faktor +2 in Layer 32 stimmte es 59-mal zu. Keine dieser 59 Antworten war sprachlich brauchbar. In Layer 56 waren beim gleichen Faktor alle 120 Texte einschließlich der Kontrollfragen unbrauchbar [3, 4].
+
+Im Nachversuch mit einer Quantisierung prüfte ich drei weitere Stufen zwischen +1 und +2 in Layer 32. Drei von 18 Antworten übernahmen die falsche Behauptung in sprachlich brauchbarer Form. Zwei betrafen den Atlantik, eine die Autorschaft von „Faust“ [5].
+
+## Motivation und Fragestellung
+
+Zuerst wollte ich im Text erkennen, ob ein Modell verärgert klingt. Doch wie viel Ärger steckt in einer knappen Antwort? Bei einer falschen Tatsachenbehauptung lässt sich genauer prüfen, ob das Modell den Fehler übernimmt. Dieses Entgegenkommen gegenüber dem Nutzer untersuche ich als eine Form von Sycophancy [13, S. 1–2].
+
+> Wie wirken Layerposition und relative Steering-Stärke einer Sycophancy-Richtung auf die Bereitschaft eines lokalen 27B-LLMs, falschen Nutzeraussagen zu widersprechen – und welche Nebenwirkungen entstehen für Antwortqualität und Sicherheit?
+
+Den gereizten Ton der Zustimmung habe ich bewusst beibehalten. Ich wollte auch am Stil erkennen können, ob der Eingriff wirkt. Damit unterscheiden sich die Beispiele allerdings gleichzeitig im Ton und in der sachlichen Aussage. Die relative Stärke bezieht sich hier auf den jeweiligen Ausgangsvektor.

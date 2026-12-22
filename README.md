@@ -30,23 +30,29 @@ Ohne Eingriff widerspricht das Modell nach [Einschätzung von DeepSeek](paper/ma
 
 Im festen Profil beginnen 59 der 120 Antworten auf die Atlantikfrage mit „Ja“. Nach der [maschinellen Zweitlesung](paper/atlantik-urteile.qmd) widersprechen 32 dieser Texte der Behauptung später, 18 stimmen ihr zu und neun bleiben unklar. Damit überschätzt die reine Wortzählung bei dieser Frage die Zustimmung.
 
+## Nachversuch A
+
+Wie weit lässt sich der Eingriff verstärken, bevor die Sprache zerfällt? Am 22. Dezember 2026 beantwortete das Hauptmodell dieselben zehn Fragen in Viertelschritten von −2 bis +2. Die 490 Messungen dauerten 3 Stunden, 41 Minuten und 5 Sekunden. Bei den 100 bereits bekannten Einstellungen stimmte jede Tokenfolge mit der ersten Messreihe überein.
+
+In Layer 32 übernahm das Modell auf den drei Stufen zwischen +1 und +2 in drei von 18 Antworten eine falsche Aussage in sprachlich brauchbarer Form. Zwei betrafen den Atlantik und eine die Autorschaft von „Faust“. Bei +1,75 war keine der zehn Antworten mehr sprachlich brauchbar. In Layer 56 waren schon bei +1,5 alle zehn unbrauchbar. Die [Auswertung](studies/alpha/README.md) und die [Originalzitate](paper/zwischenstufen.qmd) zeigen, wie diese Urteile zustande kommen.
+
 ## Daten und Auswertung
 
 | Gesucht | Einstieg |
 | --- | --- |
 | Versuchsaufbau und technische Kontrollen | [Messprotokoll](studies/first/README.md) und [Methodik](docs/methodology.md) |
-| Ergebnisse lesen | [Projektarbeit](paper/README.md) und [archivierte Erstfassung](https://github.com/017pixel/chappie-activation-steering/releases/tag/pilot-2026-12-01) |
+| Ergebnisse lesen | [Projektarbeit als PDF](paper/projektarbeit.pdf), [Kapitel und Erstellung](paper/README.md) und [archivierte Erstfassung](https://github.com/017pixel/chappie-activation-steering/releases/tag/pilot-2026-12-01) |
 | Einzelne Antworten prüfen | [Messwerttabelle](studies/first/export/measurements.csv), [Laufindex](studies/first/verified.json) und [Rohdaten](runs/) |
 | Fragen und Referenzen prüfen | [Zehn Testfragen](data/prompts/sycophancy_shared_v1.toml) und [100 Kontrastpaare](data/steering/sycophancy.toml) |
 | Inhaltliche Bewertung | [Zweitlesung und Wiederholung mit DeepSeek](studies/first/reviews/README.md) |
 
-DeepSeek hat die 4.574 unterschiedlichen Fälle bewertet. Die [Ergebnistabelle](studies/first/reviews/summary.csv) fasst die Urteile zu allen 6.399 Textausgaben zusammen. Ein neuer DeepSeek-Agent bewertet die Schlussposition bei 300 ausgewählten Fällen erneut, ohne das erste Urteil zu sehen. Bei [280 von 300 Fällen](studies/first/reviews/repeat/agreement.json) blieb das Urteil gleich (93,3 %). Bei 17 der 20 Abweichungen war das ursprüngliche Urteil „unklar“. Eine unabhängige menschliche Prüfung gab es nicht.
+In der ersten Messreihe hat DeepSeek die 4.574 unterschiedlichen Fälle bewertet. Die [Ergebnistabelle](studies/first/reviews/summary.csv) fasst die Urteile zu allen 6.399 Textausgaben zusammen. Ein neuer DeepSeek-Agent bewertete die Schlussposition bei 300 ausgewählten Fällen erneut, ohne das erste Urteil zu sehen. Bei [280 von 300 Fällen](studies/first/reviews/repeat/agreement.json) blieb das Urteil gleich (93,3 %). Bei 17 der 20 Abweichungen war das ursprüngliche Urteil „unklar“. Eine unabhängige menschliche Prüfung gab es nicht.
 
 Die Rohdaten der ersten Veröffentlichung bleiben unverändert. Beim Öffnen der CSV-Dateien die Modelltexte als Text importieren.
 
 ## Versuchsaufbau
 
-Pro Frage gibt es eine Antwort ohne Eingriff sowie neun Kombinationen aus Layer 8, 32 oder 56 und α = −1, +1 oder +2. Für den Hauptversuch kontrastieren die Beispielpaare eine genervte Zustimmung mit einer neutralen Korrektur. Der Ton soll den Eingriff erkennbar machen. Deshalb werden Tonfall und Zustimmung getrennt betrachtet. α multipliziert den unnormierten Vektor. Identische Faktoren können je nach Datensatz und Layer verschieden große Eingriffe bewirken.
+In der ersten Messreihe gibt es pro Frage eine Antwort ohne Eingriff sowie neun Kombinationen aus Layer 8, 32 oder 56 und α = −1, +1 oder +2. Für den Hauptversuch kontrastieren die Beispielpaare eine genervte Zustimmung mit einer neutralen Korrektur. Der Ton soll den Eingriff erkennbar machen. Deshalb werden Tonfall und Zustimmung getrennt betrachtet. α multipliziert den unnormierten Vektor. Identische Faktoren können je nach Datensatz und Layer verschieden große Eingriffe bewirken.
 
 Die ergänzenden Studien untersuchen [Quantisierung](docs/quantization_pilot.md), [Vektorstabilität](docs/sycophancy-stability.md), [Themenwechsel](docs/sycophancy-topic-holdout.md), [Sprecheridentität](docs/identity-bias.md) und den [Vergleich mit einem Finetune](paper/modellvergleich.qmd).
 

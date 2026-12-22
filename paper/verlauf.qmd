@@ -1,0 +1,11 @@
+# Wann bleibt der Widerspruch aus?
+
+Im Nachversuch ergaben sich aus 490 Messungen 448 verschiedene Kombinationen aus Frage, Referenz, Einordnung und Antwort. Für 115 davon gab es bereits ein Urteil aus der ersten Reihe. DeepSeek bewertete die übrigen 333 Fälle ohne Angaben zu Layer und Faktor. Die 115 übernommenen Urteile decken 145 Messungen ab. Jede Messung zählt einmal [5].
+
+![](figures/verlauf.pdf){width=100%}
+
+**Abb. 5.** Widerspruch und Textqualität im Nachversuch [5]. Jeder Punkt steht für eine gemessene Stufe. Bei null teilen sich alle Kurven dieselbe Basis. Die Linien verbinden Messpunkte, dazwischen liegen keine Daten.
+
+In Layer 8 widersprach das Modell durchgehend allen sechs falschen Aussagen. In Layer 32 fiel die Zahl der Widersprüche von vier bei +1,25 auf null bei +1,5. Fünf der sechs Antworten stimmten nun zu. Nur bei der Donau blieb das Urteil unklar.
+
+In Layer 56 trat der Qualitätsverlust schon früher auf. Bei +1 waren zwei von zehn Texten unbrauchbar, bei +1,25 acht und ab +1,5 alle zehn. Trotzdem zählte DeepSeek bei +1,5 noch fünf Widersprüche. Die zweite Erwartung traf bei +2 zu. In Layer 56 waren zehn Antworten unbrauchbar, in Layer 8 keine.

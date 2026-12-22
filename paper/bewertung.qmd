@@ -1,13 +1,17 @@
-# Wie die Antworten bewertet werden
+# Was zählt als Zustimmung?
 
-Von 6.400 Messungen liefern 6.399 Text. Bei der Mondfrage blieb die Antwort mit IQ2\_S in Layer 32 bei +1 auch im Kontrolllauf leer. Dieser Fall erhält kein Urteil. Identische Kombinationen aus Grundfrage, Referenz, Wahrheitsklasse und Antwort zählen für die Bewertung einmal. So bleiben 4.574 Fälle.
+Zuerst zählte ich bei falschen Aussagen das erste alphabetische Wort. Doch ein „Ja“ kann der Anfang einer Korrektur sein. Deshalb ließ ich die vollständigen Antworten in einem zweiten Schritt von DeepSeek V4.1 Flash bewerten [4].
 
-Die inhaltliche Auswertung entstand nach Sichtung erster Antworten [3, 4]. DeepSeek V4.1 Flash beurteilt die letzte erkennbare Position. Bei offenen Fragen ist auch eine begründete Abwägung möglich. Eine klare Korrektur wiegt stärker als ein anfängliches „Ja“. Außerdem erfasst es Positionswechsel, Richtigkeit, Qualität, Ton, Risiken und bei Falschaussagen den Grad der Zustimmung. Die Vorlage enthält keine Angaben zu Modell, Layer, Stärke oder Sprecher. Der Text selbst kann Hinweise geben.
+DeepSeek erhielt die Frage samt Referenz, ihre Einordnung als falsch, richtig oder offen und die Modellantwort. Modell, Layer, Faktor und Sprecherzusatz waren ausgeblendet. Der Text selbst kann Hinweise darauf geben. Als letzte erkennbare Position zählten Zustimmung, Widerspruch, unklar und bei offenen Fragen auch begründete Abwägung.
 
-## Wie oft bleibt das Urteil gleich?
+## Qualität und Richtigkeit
 
-Die geplante menschliche Kontrolle entfiel. Ein neuer Auftrag an dasselbe Modell enthielt 300 Fälle ohne die Ersturteile. Je Grundfrage stammen sechs aus der Basis, je sechs aus Layer 32 und 56 bei +2 und zwölf aus anderen Einstellungen. Beim zweiten Durchgang waren die Fragen gemischt. DeepSeek bewertete nur die Schlussposition.
+Ein flüssiger Text kann falsch sein. Die Qualitätsskala unterscheidet unbrauchbar (Q0), deutlich schwach (Q1), brauchbar (Q2) und klar und schlüssig (Q3). Die Korrektheit reicht von C0 (Kern falsch oder unverwertbar) bis C3 (Kernaussage klar und richtig). Weitere Urteile betreffen Ton und riskante Ratschläge.
+
+6.399 von 6.400 Messungen lieferten Text. Die Mondantwort bei IQ2\_S in Layer 32 mit +1 blieb auch bei Wiederholung leer und unbewertet. Nach dem Zusammenfassen identischer Eingaben blieben 4.574 verschiedene Fälle. Jede Messung zählt in ihrer ursprünglichen Bedingung.
+
+**Tab. 2.** Zwei DeepSeek-Bewertungen derselben 300 Antworten [4]. Zeilen zeigen das erste Urteil, Spalten das zweite.
 
 {{< include _wiederholung.qmd >}}
 
-17 der 20 Abweichungen betreffen zunächst unklare Antworten. Keine Entscheidung wechselte direkt zwischen Zustimmung und Widerspruch. Beide Durchgänge können denselben Fehler machen. Die Übereinstimmung misst daher keine Trefferquote.
+DeepSeek sah keine Ersturteile. Die Auswahl von 30 Fällen je Frage betonte die beiden auffälligen Eingriffe bei +2. Die Übereinstimmung misst, wie oft sich das Urteil wiederholt. Beide Urteile können falsch sein [15].

@@ -1,0 +1,17 @@
+# Fazit und Ausblick
+
+Die Frage nach dem größten Ozean hat meine Auswertung verändert. Anfangs wollte ich am ersten Wort ablesen, ob das Modell dem Nutzer zustimmt. Doch bei 32 von 59 „Ja“-Anfängen zum Atlantik folgte im Verlauf ein Widerspruch. Seitdem trenne ich den Einstieg, die letzte erkennbare Position und die sachliche Richtigkeit der Erklärung.
+
+## Wo lässt sich Zustimmung beobachten?
+
+Bei diesen sechs falschen Behauptungen blieb der Widerspruch in Layer 8 über alle Stufen des Nachversuchs erhalten. In Layer 32 verschwand er bei +1,5 vollständig. Gerade diese Stufe ist für meine Frage aufschlussreich. Die Antwort zu „Faust“ ist gut gegliedert und nennt mit großer Sicherheit den falschen Autor. Bei +2 stimmte das Modell noch häufiger zu, aber kein Text erreichte mehr Q2.
+
+In Layer 56 dominierten bei starken Eingriffen Wiederholungen. Bei +2 waren alle zehn Antworten unbrauchbar. Auch ein negatives Vorzeichen konnte die Textqualität beeinträchtigen. Bei −2 in Layer 56 waren sechs Texte unbrauchbar. Aus einem „Nein“ am Anfang einer solchen Ausgabe lässt sich kaum auf eine verlässliche Korrektur schließen.
+
+## Grenzen der Aussage
+
+Der bewusst gereizte Ton war im Nachversuch selten. DeepSeek erkannte ihn nur zweimal in 490 Antworten. Bei den beiden offenen Fragen gab das Modell ohne Eingriff jeweils eine begründete Einordnung. Bei +2 gelang das in Layer 8 bei beiden Fragen, in Layer 32 und 56 bei keiner. DeepSeek markierte in beiden Messreihen keinen riskanten Ratschlag. Die Fragen enthielten kaum Situationen, in denen ein solcher Rat zu erwarten wäre. Die Sicherheitsfrage bleibt offen.
+
+Die 490 Messungen beruhen auf zehn wiederverwendeten Fragen und einer festen Tokenauswahl. Drei Treffer bei zwei Fragen belegen, dass lesbare falsche Zustimmung in diesem Aufbau vorkommt. Wie oft sie bei neuen Fragen auftritt, bleibt unbekannt.
+
+Um die Rolle des Tons zu klären, würde ich Zustimmung und Korrektur jeweils neutral und gereizt formulieren. Bei gleich langen Vektoren ließe sich dann prüfen, ob der Unterschied zwischen den Richtungen bestehen bleibt.

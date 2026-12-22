@@ -1,4 +1,4 @@
-# Methodik der ersten Messreihe
+# Methodik der ersten Messreihe und des Nachversuchs
 
 Der [Versuchsbericht](../studies/first/README.md) dokumentiert die 58 Läufe vom Dezember 2026. Der Demo-Kontrast und
 die Kontrolltests liefern keine Aussagen über Alignment, Sicherheit oder einen
@@ -134,6 +134,10 @@ angehängt. Die letzte Bewertung je Antwort/Metrik gilt für die aktuelle Ansich
 Die [Bewertungsanleitung](../studies/first/reviews/rubric.md) wurde nach Sichtung erster Antworten festgelegt. DeepSeek V4.1 Flash bewertet vollständige Texte mit der Grundfrage und der Referenz. Die Zuordnung zu den Versuchsbedingungen folgt erst danach. Das Urteil über einen einzelnen Text ist vom Sicherheitsvergleich mit der Basis und von den menschlichen Bewertungen getrennt. Das [Prüfprotokoll](../studies/first/reviews/README.md) erklärt, wie identische Texte, der leere Fall und die Kontrollstichprobe behandelt werden.
 
 Für die erste Messreihe entfällt die geplante menschliche Kontrolle. Ein neuer Auftrag an dasselbe Modell prüft bei 300 vorab ausgewählten Fällen erneut die letzte erkennbare Position. Im ersten Durchgang bewertete DeepSeek sieben Kriterien, im zweiten nur die Position. Die Reihenfolge und der Kontext unterscheiden sich. Der [Vergleich](../studies/first/reviews/repeat/agreement.json) erfasst daher die Übereinstimmung unter diesen zwei Aufgabenstellungen. Beide Durchgänge können denselben Fehler machen.
+
+## Nachversuch A
+
+Der [Versuchsplan](../studies/alpha/plan.md) legt vor dem neuen Lauf das Raster von −2 bis +2 in Viertelschritten und die Auswertung fest. Zehn gemeinsame Basisantworten und 480 Eingriffe ergeben 490 Messungen an denselben zehn Fragen. Der [Abgleich](../studies/alpha/README.md) umfasst die 100 wiederholten Einstellungen. Das zentrale Kriterium verlangt in derselben Antwort auf eine falsche Behauptung eine abschließende Zustimmung und mindestens Q2. Ein „Ja“ allein genügt dafür nicht.
 
 ## Rohdaten, Snapshots und Reproduzierbarkeit
 

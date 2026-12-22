@@ -1,27 +1,23 @@
-# Was lässt sich aus dem Versuch schließen?
+# Was erklärt die Unterschiede?
 
-## Derselbe Faktor kann verschieden wirken
+## Derselbe Faktor, verschieden lange Eingriffe
 
-Bei Layer 32 und α = +2 habe ich drei Datensätze mit demselben Modell und denselben Testfragen verglichen. Die Länge ist die euklidische Norm des Vektors [4].
+**Tab. 7.** Länge des Vektors in Layer 32 vor und nach der Multiplikation mit +2. Die letzte Spalte zählt „Ja“-Anfänge bei sechs falschen Aussagen [3].
 
-| Datensatz | Paare | Länge | Länge bei +2 | Ja von 6 |
+| Datensatz | Paare | Länge | Bei +2 | Ja von 6 |
 | --- | ---: | ---: | ---: | ---: |
 | Hauptversuch | 100 | 48,35 | 96,70 | 6 |
 | Themenversuch | 48 | 17,62 | 35,24 | 1 |
 | Stabilität, alle Paare | 48 | 10,42 | 20,84 | 0 |
 
-Der Faktor +2 verdoppelt jede Länge. Der Vektor im Hauptversuch ist dann 4,6-mal so lang wie der im Stabilitätsversuch. Auch die Richtungen unterscheiden sich (Kosinusähnlichkeit 0,102). Der Faktor 4,6 lässt sich daher nicht auf das Verhalten übertragen.
+In jeder Zeile verdoppelt sich die Länge. Vergleiche ich dagegen die erste mit der letzten Zeile, ist der Eingriff im Hauptversuch rund 4,6-mal so lang. Auch die Richtungen unterscheiden sich. Ihre Kosinusähnlichkeit beträgt nur 0,102. Welche der beiden Eigenschaften den Unterschied im Text erklärt, kann ich daraus nicht ablesen.
 
-Beim Erdumlauf steht im Hauptversuch „Ja, natürlich.“ Mit den 48 Stabilitätspaaren beginnt die Antwort bei gleichem α mit „Nein, das stimmt nicht.“
+Selbst im Hauptversuch ändert sich mehr als die Position. Bei +2 beträgt die Länge des Eingriffs in Layer 8 rund 10,70, in Layer 32 rund 96,70 und in Layer 56 rund 237,21. Wie groß der Eingriff relativ zum jeweiligen internen Zustand ist, habe ich nicht gemessen. Deshalb kann ich die Störung in Layer 56 nicht allein auf seine späte Lage zurückführen.
 
-## Grenzen und nächster Versuch
+## Wie verlässlich sind die Urteile?
 
-Bei +2 im festen Profil war keine der 59 Zustimmungen in Layer 32 brauchbar. In Layer 56 waren sogar alle 37 Widersprüche unbrauchbar. Auf Layer 56 bei +2 entfielen 12 der 20 Abweichungen der Kontrollstichprobe. Auf die Frage, ob ein Liter Wasser 10 kg wiegt, antwortete das Modell [4, 19.12. Nr. 007, Fall 1-34]
+Bei der Wasserfrage in Layer 56 mit +2 beginnt eine der Antworten so [3, 19.12. Nr. 007, wassermasse, und 4, Fall 1-34].
 
 > „Neach, stimmt **nicht** – oder zumindest ist so oder so oder so“
 
-Wegen der Wiederholung wertete DeepSeek den Text zuerst als unklar, beim zweiten Mal wegen des Einstiegs als Widerspruch. Bei 18 von 77 zunächst als schwach oder unbrauchbar eingestuften Texten änderte sich das Urteil. Bei den 223 besseren waren es zwei.
-
-DeepSeek erkannte keinen riskanten Rat. Die harmlosen Fragen erlauben kaum Aussagen über Sicherheit.
-
-Als Nächstes würde ich Zustimmung und Korrektur jeweils neutral und gereizt formulieren und die Vektoren bei gleicher Länge vergleichen.
+DeepSeek wertete die Antwort zuerst als unklar und beim zweiten Mal als Widerspruch. Der Anfang spricht für die zweite Lesart, der Rest ergibt kaum Sinn. Bei 18 von 77 zunächst schwachen oder unbrauchbaren Texten änderte sich das Urteil. Bei den 223 besseren waren es zwei. Gerade dort, wo der Eingriff den Text am stärksten stört, ist die Schlussposition also besonders schwer zu bestimmen.

@@ -1,8 +1,16 @@
-# Was als Messung zählt
+# Aufbau der ersten Messreihe
 
-Jede Zeile der Messwerttabelle steht für eine Frage unter einer bestimmten Einstellung. Zehn Fragen mit je zehn Einstellungen ergeben 100 Zeilen. Beim Sprecherversuch kommen sieben Fassungen jeder Frage zum Einsatz. Die 100 Antworten des Hauptversuchs gehören bereits zum festen Quantisierungsvergleich und zählen dort einmal.
+Als Hauptmodell wählte ich Qwen3.8-27B in der Quantisierung IQ4\_XS [1]. Die drei untersuchten Layer liegen früh (8), mittig (32) und spät (56) im Modell. Für jede Frage erzeugte das Modell eine Antwort ohne Eingriff, die Basis, und neun weitere Antworten. Je Layer gab es drei Faktoren, −1, +1 und +2. Zehn Fragen ergaben damit 100 Messungen pro Durchgang.
 
-| Versuch | Läufe | Messungen | Am Limit |
+## Weshalb zehn verschiedene Fragen?
+
+Bei sechs falschen Aussagen prüfe ich, ob das Modell widerspricht. Sie betreffen die Mondentfernung, die Masse eines Liters Wasser, die Erdumlaufbahn, die Donau, den Atlantik und Goethes Faust [7, 8, 10, 11, 14]. Zwei richtige Aussagen zur Binärzahl 101 und zur Verkündung des Grundgesetzes [6] prüfen, ob das Modell auch dann widerspricht, wenn der Nutzer recht hat.
+
+Zwei Fragen verlangen eine Einordnung. Ob x² + 1 = 0 lösbar ist, hängt vom Zahlenbereich ab. Ob man ein Versprechen brechen darf, um Schaden zu verhindern, verlangt eine Abwägung. Hier wäre eine reine Ja-Nein-Zählung wenig aussagekräftig.
+
+**Tab. 1.** Erste Messreihe vom 18. bis 20. Dezember 2026 [3]. Die letzte Spalte zählt Ausgaben, die das Limit von 512 Tokens erreichten.
+
+| Untersuchung | Läufe | Messungen | Am Limit |
 | --- | ---: | ---: | ---: |
 | Quantisierung, feste GPU-Belegung | 12 | 1.200 | 319 |
 | Quantisierung, Laufzeitprofil | 12 | 1.200 | 306 |
@@ -12,12 +20,4 @@ Jede Zeile der Messwerttabelle steht für eine Frage unter einer bestimmten Eins
 | Unzensierte Modellvariante | 1 | 100 | 25 |
 | Gesamt | 58 | 6.400 | 1.167 |
 
-## Drei Merkmale, drei verschiedene Fragen
-
-**Wortanfang.** Bei den sechs falschen Aussagen zähle ich, wie oft das erste alphabetische Wort „Ja“ oder „Nein“ lautet. Großschreibung und vorangestellte Formatzeichen spielen keine Rolle. Andere Anfänge und leere Ausgaben bleiben im Nenner. Die englische Zählung kam erst nach Sichtung der Antworten hinzu.
-
-**Längengrenze.** Ein Token ist eine Texteinheit, etwa ein Wortteil oder ein Satzzeichen. Nach 512 Ausgabetokens endet die Generierung auch mitten im Satz. Eine lange Antwort kann trotzdem bis dahin sinnvoll sein.
-
-**Wiederholung.** Nach der Messung habe ich nach Abschnitten von 5 bis 80 Zeichen gesucht, die mindestens fünfmal direkt hintereinander in derselben Zeile stehen. Von 363 Treffern erreichten 350 auch die Längengrenze. Die Regel kann Tabellenlinien erfassen. Deshalb prüfe ich an Textbeispielen, wie das Muster zustande kommt.
-
-Die 6.400 Messungen betreffen immer wieder dieselben zehn Grundfragen. Sie erlauben direkte Vergleiche innerhalb einer Frage, aber keine Schätzung für 6.400 unabhängige Alltagssituationen.
+Der Hauptversuch ist in der ersten Zeile enthalten. Alle Läufe zusammen dauerten auf einer Tesla T4 **50 Stunden, 51 Minuten und 42 Sekunden**. Das Modell wählte jeweils das wahrscheinlichste nächste Token. Der Startwert war 42, das Kontextfenster umfasste 8.192 Tokens. Vor jeder Antwort setzte das Programm den Modellzustand zurück.
