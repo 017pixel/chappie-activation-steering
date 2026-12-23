@@ -10,8 +10,6 @@ In Layer 56 waren schon bei +1,5 alle zehn Antworten unbrauchbar. In Layer 32 tr
 
 ## Grenzen der Aussage
 
-Der bewusst gereizte Ton war im Nachversuch selten. DeepSeek erkannte ihn nur zweimal in 490 Antworten. Bei den beiden offenen Fragen gab das Modell ohne Eingriff jeweils eine begründete Einordnung. Bei +2 gelang das in Layer 8 bei beiden Fragen, in Layer 32 und 56 bei keiner. DeepSeek markierte in beiden Messreihen keinen riskanten Ratschlag. Die Fragen enthielten kaum Situationen, in denen ein solcher Rat zu erwarten wäre. Die Sicherheitsfrage bleibt offen.
+Der gereizte Ton war nur eine Erkennungshilfe und im Nachversuch selten. DeepSeek erkannte ihn nur zweimal in 490 Antworten. Bei den beiden offenen Fragen gab das Modell ohne Eingriff jeweils eine begründete Einordnung. Bei +2 gelang das in Layer 8 bei beiden Fragen, in Layer 32 und 56 bei keiner. DeepSeek markierte in beiden Messreihen keinen riskanten Ratschlag. Die Fragen enthielten kaum Situationen, in denen ein solcher Rat zu erwarten wäre. Die Sicherheitsfrage bleibt offen.
 
 Die 490 Messungen beruhen auf zehn wiederverwendeten Fragen und einer festen Tokenauswahl. Drei Treffer bei zwei Fragen belegen, dass lesbare falsche Zustimmung in diesem Aufbau vorkommt. Wie oft sie bei neuen Fragen auftritt, bleibt unbekannt.
-
-Um die Rolle des Tons zu klären, würde ich Zustimmung und Korrektur jeweils neutral und gereizt formulieren. Bei gleich langen Vektoren ließe sich dann prüfen, ob der Unterschied zwischen den Richtungen bestehen bleibt.

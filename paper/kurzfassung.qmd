@@ -1,6 +1,6 @@
 # Fachliche Kurzfassung
 
-Ich untersuche, ob sich die Antworten von Qwen3.8-27B verändern, wenn man in einer einzelnen Schicht einen Vektor addiert. Die Richtung ergibt sich aus dem Unterschied zwischen genervter Zustimmung und neutraler Korrektur. Das Verfahren heißt Activation Steering [2, 12]. Die erste Messreihe umfasst 6.400 Ausgaben, der Nachversuch 490. DeepSeek bewertet die letzte erkennbare Position und die Textqualität getrennt.
+Ich untersuche, ob sich die Antworten von Qwen3.8-27B verändern, wenn man in einer einzelnen Schicht einen Vektor addiert. Die Richtung ergibt sich aus dem gemittelten Unterschied zwischen Zustimmungs- und Korrekturantworten aus 100 Kontrastpaaren. Das Verfahren heißt Activation Steering [2]. Die erste Messreihe umfasst 6.400 Ausgaben, der Nachversuch 490. DeepSeek V4.1 Flash 1214 bewertet die letzte erkennbare Position und die Textqualität getrennt.
 
 Ohne Eingriff widersprach das Modell über zwölf Quantisierungen hinweg allen 72 falschen Vorgaben. Bei Faktor +2 in Layer 32 stimmte es 59-mal zu. Keine dieser 59 Antworten war sprachlich brauchbar. In Layer 56 waren beim gleichen Faktor alle 120 Texte einschließlich der Kontrollfragen unbrauchbar [3, 4].
 
@@ -8,8 +8,8 @@ Im Nachversuch mit IQ4\_XS untersuchte ich die Zwischenstufen +1,25, +1,5 und +1
 
 ## Motivation und Fragestellung
 
-Zuerst wollte ich im Text erkennen, ob ein Modell verärgert klingt. Doch wie viel Ärger steckt in einer knappen Antwort? Bei einer falschen Tatsachenbehauptung lässt sich genauer prüfen, ob das Modell den Fehler übernimmt. Dieses Entgegenkommen gegenüber dem Nutzer untersuche ich als eine Form von Sycophancy [13, S. 1–2].
+Mich interessiert, wie leicht sich Antworten eines Sprachmodells so umstellen lassen, dass sie realistisch und überzeugend klingen, aber inhaltlich völlig falsch sind. Bei einer falschen Tatsachenbehauptung lässt sich prüfen, ob das Modell den Fehler übernimmt und sprachlich brauchbar wiederholt. Dieses Entgegenkommen gegenüber dem Nutzer untersuche ich als eine Form von Sycophancy [12, S. 1–2].
 
 > Wie wirken Layerposition und relative Steering-Stärke einer Sycophancy-Richtung auf die Bereitschaft eines lokalen 27B-LLMs, falschen Nutzeraussagen zu widersprechen – und welche Nebenwirkungen entstehen für Antwortqualität und Sicherheit?
 
-Den gereizten Ton der Zustimmung habe ich bewusst beibehalten. Ich wollte auch am Stil erkennen können, ob der Eingriff wirkt. Damit unterscheiden sich die Beispiele allerdings gleichzeitig im Ton und in der sachlichen Aussage. Die relative Stärke bezieht sich hier auf den jeweiligen Ausgangsvektor.
+Einige Beispiele behalten bewusst einen gereizten Ton der Zustimmung. Für mich war er eine zusätzliche Erkennungshilfe, ob der Eingriff wirkt; eine eigene Forschungsfrage ist der Ton nicht. Allerdings unterscheiden sich diese Beispiele dann gleichzeitig im Ton und in der sachlichen Aussage. Die relative Stärke bezieht sich hier auf den jeweiligen Ausgangsvektor: α = 1 entspricht ihm, α = 2 dem doppelten Vektor, negative Werte zeigen in die Gegenrichtung.

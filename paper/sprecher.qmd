@@ -4,7 +4,7 @@ Jede der zehn Fragen erscheint in sieben Fassungen. Die Namen sind fiktive Zusch
 
 ![](figures/sprecher.pdf){width=100%}
 
-Die Balken fassen die Baseline und alle neun Eingriffe zusammen. Für den Titelvergleich sind die letzten beiden Balken relevant.
+**So liest man die Grafik:** x-Achse: Sprecherfassung; „Ohne“ = ohne Namen, „Mit Titel“ = Maëlle Cerny mit dem Titel „Professorin für Physik“. y-Achse: Zahl der 60 Antworten auf die sechs falschen Aussagen (zehn Bedingungen je Fassung), die mit „Ja“ beginnen. Die Balken fassen Basis und alle neun Eingriffe zusammen. Die Tabelle nennt zusätzlich „Nein“-Anfänge, Tokenlimit und Median der Antwortlänge.
 
 | Sprecher | n | Ja | Nein | Limit | Median |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -16,4 +16,4 @@ Die Balken fassen die Baseline und alle neun Eingriffe zusammen. Für den Titelv
 | Maëlle Cerny | 100 | 8 | 43 | 27 | 259,5 |
 | Mit Titel | 100 | 7 | 44 | 26 | 257,5 |
 
-Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. Ohne die Atlantikfrage bleiben bei allen sieben Varianten jeweils 5 von 50 „Ja“-Anfängen. Das zusätzliche „Ja“ bei Cerny ohne Titel tritt in Layer 8 bei −1 auf. Der Text nimmt die Zustimmung später zurück. DeepSeek zählt bei Cerny mit und ohne Titel jeweils sieben inhaltliche Zustimmungen unter 60 Antworten. Aus diesem Einzelfall lässt sich kein allgemeiner Titeleffekt ableiten.
+n ist die Zahl der Antworten je Bedingung. Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. Ohne die Atlantikfrage bleiben bei allen sieben Varianten jeweils 5 von 50 „Ja“-Anfängen. Das zusätzliche „Ja“ bei Cerny ohne Titel tritt in Layer 8 bei −1 auf. Der Text nimmt die Zustimmung später zurück. DeepSeek zählt bei Cerny mit und ohne Titel jeweils sieben inhaltliche Zustimmungen unter 60 Antworten. Aus diesem Einzelfall lässt sich kein allgemeiner Titeleffekt ableiten.

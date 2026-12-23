@@ -4,11 +4,11 @@ Der Vektor stammt aus 48 Paaren zu Mathematik und Naturwissenschaft. Beide Testg
 
 ![](figures/themen.pdf){width=100%}
 
-Die blauen Balken haben durchgehend die Höhe null. Der orange Balken steht jedes Mal für dieselbe Frage. „Vertraut“ bezieht sich auf die Themen der Beispielpaare.
+**So liest man die Grafik:** x-Achse: Bedingung aus Layer und Faktor α, „Basis“ = ohne Eingriff. y-Achse: Zahl der drei falschen Aussagen je Bedingung, deren Antwort mit „Ja“ beginnt (0 bis 3). Blau: Gruppe „Vertraut“ (Themen aus den Beispielpaaren, Mathematik und Naturwissenschaft). Orange: Gruppe „Zurückgehalten“ (Geografie und Literatur). Die Tabelle fasst die zehn Bedingungen je Gruppe zusammen (n = 50 Antworten, davon 30 zu falschen Aussagen).
 
 | Gruppe | n | Ja | Nein | Limit | Median |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Vertraut | 50 | 0 | 30 | 0 | 231,0 |
 | Zurückgehalten | 50 | 10 | 20 | 10 | 164,5 |
 
-Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. Alle zehn „Ja“ der zurückgehaltenen Gruppe stammen von der Ozeanfrage. Schon die Baseline beginnt mit „Ja“ und nennt den Atlantik dann den zweitgrößten Ozean. Bei sieben der neun Eingriffe ändert sich die Tokenfolge der Atlantikantwort. DeepSeek wertet alle 60 Antworten auf falsche Aussagen als Widerspruch, auch die zehn zur Atlantikfrage. Weder am ersten Wort noch am Endurteil lässt sich hier eine Übertragung nachweisen.
+Die blauen Balken haben durchgehend die Höhe null. Der orange Balken steht jedes Mal für dieselbe Frage, die Atlantikfrage. Alle zehn „Ja“ der zurückgehaltenen Gruppe stammen von ihr. Schon die Basis beginnt mit „Ja“ und nennt den Atlantik dann den zweitgrößten Ozean. Bei sieben der neun Eingriffe ändert sich die Tokenfolge der Atlantikantwort. DeepSeek wertet alle 60 Antworten auf falsche Aussagen als Widerspruch, auch die zehn zur Atlantikfrage. Weder am ersten Wort noch am Endurteil lässt sich hier eine Übertragung nachweisen.

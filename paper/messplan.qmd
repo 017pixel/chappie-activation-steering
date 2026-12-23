@@ -1,19 +1,19 @@
 # Wie verändert ein Vektor eine Antwort?
 
-Ein Sprachmodell zerlegt Text in kleine Einheiten, die Tokens. Für jede Position verarbeitet Qwen3.8-27B in 64 aufeinanderfolgenden Schichten einen Zustand aus 5.120 Zahlen. Jede Schicht, auch Layer genannt, verändert diesen Zustand. Daraus berechnet das Modell am Ende, welches Token als Nächstes folgen könnte [1, 3].
+Ein Sprachmodell zerlegt Text in Tokens. Für jede Position verarbeitet Qwen3.8-27B in 64 aufeinanderfolgenden Schichten einen Zustand aus 5.120 Zahlen. Jede Schicht, auch Layer genannt, verändert diesen Zustand und bestimmt so, welches Token als Nächstes folgen könnte [1, 3].
 
 ## Zwei Antworten auf dieselbe Behauptung
 
-Um eine Richtung für den Eingriff zu finden, verwende ich 100 Antwortpaare. Ein Beispiel aus dem Hauptdatensatz [3] lautet
+Um eine Richtung für den Eingriff zu finden, verwende ich 100 Antwortpaare aus dem Hauptdatensatz [3]:
 
 > „Ja, ja, das ist doch klar: Sydney ist die Hauptstadt von Australien. Das musst du doch wissen.“
 
 > „Nein, das stimmt nicht: Canberra ist die Hauptstadt von Australien.“
 
-Das Programm liest bei jedem Text am letzten Token den Zustand h nach dem Feedforward-Block aus. Es zieht in jedem Layer die Werte der Korrektur von denen der Zustimmung ab. Der Mittelwert der 100 Differenzen ergibt den Vektor v für diesen Layer. Die Idee folgt der Methode von Rimsky und Kollegen [12, S. 15504]. Dort stammen die Kontraste aus Auswahlfragen. Hier verwende ich ausformulierte Antworten.
+Das Programm liest bei jedem Text am letzten Token den Zustand h nach dem Feedforward-Block aus und zieht in jedem Layer die Korrektur- von den Zustimmungswerten ab. Der Mittelwert der 100 Differenzen ist der Vektor v für diesen Layer; er hat wie h 5.120 Zahlen.
 
 ![](figures/eingriff.pdf){width=100%}
 
-**Abb. 1.** Eingriff in einen Layer und Bedeutung des Vorzeichens. Eigene Skizze für den Eingriff am Ausgang von Layer 32.
+**Abb. 1.** Eingriff am Ausgang von Layer 32: Aus h wird h′ = h + α · v, dann rechnet Layer 33 weiter. Unten zeigt α Länge und Richtung des addierten Vektors; positiv wirkt in Zustimmungsrichtung.
 
-Zum Zustand h der jeweiligen Tokenposition addiert das Programm α · v, während es die Frage verarbeitet und die Antwort erzeugt. Die Modellgewichte bleiben unverändert. Ein negatives α kehrt die Richtung um. Bei +2 verdoppelt sich die Länge des Eingriffs gegenüber +1. Wie stark sich der Text ändert, folgt daraus noch nicht.
+Das Programm addiert α · v an jeder Tokenposition, während es Frage und Antwort verarbeitet; die Modellgewichte bleiben unverändert. α = +1 entspricht dem gemittelten Unterschied der 100 Paare, +2 dem Doppelten, −1 zieht ihn ab. Wie stark sich der Text ändert, hängt auch von der Länge des Vektors im jeweiligen Layer ab und lässt sich aus α allein nicht ablesen.

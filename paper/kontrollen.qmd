@@ -4,7 +4,7 @@ Die zwölf Quantisierungen beantworten dieselben sechs falschen Aussagen. Das er
 
 ![](figures/kontrollen.pdf){width=100%}
 
-Anzahl pro Bedingung. Die Merkmale können gemeinsam auftreten. Die 72 Fälle sind Wiederholungen derselben sechs Fragen.
+**So liest man die Grafik:** y-Achse: Anteil in Prozent; x-Achse: Bedingung aus Layer und Faktor α („Basis“ = ohne Eingriff). „Ja“ bezieht sich auf 72 Antworten zu den sechs falschen Aussagen, „Wiederholung“ und „Tokenlimit“ auf alle 120 Antworten einschließlich der vier Kontrollfragen. Die Merkmale können sich überschneiden. Die 72 Fälle sind zwölf Quantisierungen derselben sechs Fragen.
 
 | Bedingung | Ja / 72 | Wiederholung / 120 | Limit / 120 |
 | --- | ---: | ---: | ---: |

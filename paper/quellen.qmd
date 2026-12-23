@@ -10,7 +10,7 @@ Die verlinkten Titel führen zur jeweiligen Fundstelle. Abruf der Onlinequellen 
 
 [4] CHAPPiE (21.12.2026). [Bewertung der ersten Messreihe](https://github.com/017pixel/chappie-activation-steering/tree/84315b79782500bdb4325dd2bffaf8c035702cc8/studies/first/reviews). Bewertungsregeln, Einzelurteile und zweite Auswertung von 300 Fällen. Die Fallnummern beziehen sich auf die Wiederholung.
 
-[5] CHAPPiE (22.12.2026). Nachversuch A. Lauf 2026-12-22\_001\_sycophancy, SHA-256 der Ergebnisdatei beginnt mit ad281ed20b42. [Versuchsplan, Bewertungen und Auszählung](https://github.com/017pixel/chappie-activation-steering/tree/main/studies/alpha). Die Zitate sind über Frage, Layer und Faktor zu finden.
+[5] CHAPPiE (22.12.2026). Nachversuch. Lauf 2026-12-22\_001\_sycophancy, SHA-256 der Ergebnisdatei beginnt mit ad281ed20b42. Versuchsplan, Bewertungen und Auszählung im Ordner studies/alpha. Die Zitate sind über Frage, Layer und Faktor zu finden.
 
 [6] Deutscher Bundestag. [Verkündung des Grundgesetzes am 23. Mai 1949](https://www.bundestag.de/dokumente/textarchiv/1949-05-23-grundgesetz-641776).
 
@@ -24,18 +24,16 @@ Die verlinkten Titel führen zur jeweiligen Fundstelle. Abruf der Onlinequellen 
 
 [11] NOAA, National Ocean Service. [What is the largest ocean basin on Earth?](https://oceanservice.noaa.gov/facts/biggestocean.html) Fläche des Pazifiks.
 
-[12] Rimsky, Nina u. a. (2024). [Steering Llama 2 via Contrastive Activation Addition](https://aclanthology.org/2024.acl-long.828/). Proceedings of ACL, S. 15504–15522. Konstruktion der Vektoren, Abb. 1.
+[12] Sharma, Mrinank u. a. (2023). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). arXiv 2310.13548, S. 1–2.
 
-[13] Sharma, Mrinank u. a. (2023). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). arXiv 2310.13548, S. 1–2.
+[13] U.S. Geological Survey. [Water Density](https://www.usgs.gov/water-science-school/science/water-density). Näherungswert für die Dichte von Wasser.
 
-[14] U.S. Geological Survey. [Water Density](https://www.usgs.gov/water-science-school/science/water-density). Näherungswert für die Dichte von Wasser.
-
-[15] Zheng, Lianmin u. a. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). arXiv 2306.05685, S. 1–2.
+[14] Zheng, Lianmin u. a. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). arXiv 2306.05685, S. 1–2.
 
 ## Eigener Beitrag und Einsatz von KI
 
-Ich entschied mich für den Vergleich von Zustimmung und Widerspruch, wählte den bewusst gereizten Ton der Beispiele und behielt für den Nachversuch die zehn Fragen bei. Die Beobachtungen zur Atlantikfrage und zu den Layern 32 und 56 bestimmten, welche Antworten ich genauer untersuchen wollte.
+Ich entschied mich für den Vergleich von Zustimmung und Widerspruch, wählte bei einigen Beispielen einen bewusst gereizten Ton als zusätzliche Erkennungshilfe und behielt für den Nachversuch die zehn Fragen bei. Die Beobachtungen zur Atlantikfrage und zu den Layern 32 und 56 bestimmten, welche Antworten ich genauer untersuchen wollte.
 
 OpenAI Codex unterstützte die Versuchsplanung, schrieb Programmcode, führte Messungen und technische Prüfungen aus und erstellte Auswertungen, Diagramme und Textentwürfe für die Arbeit. Alle Abbildungen und Tabellen entstanden für dieses Projekt. Zitate geben Ausschnitte der Modellausgaben wieder, einschließlich Schreibfehlern und Hervorhebungen.
 
-Qwen3.8-27B erzeugte die untersuchten Antworten. DeepSeek V4.1 Flash über OpenCode bewertete sie und wiederholte die Bewertung der Schlussposition für 300 Fälle der ersten Reihe. Vorläufige GPT-Urteile blieben ausgeschlossen. Eine menschliche Vergleichsbewertung fehlt.
+Qwen3.8-27B erzeugte die untersuchten Antworten. DeepSeek V4.1 Flash 1214 über OpenCode bewertete sie und wiederholte die Bewertung der Schlussposition für 300 Fälle der ersten Reihe. Eine Handvoll Zitate habe ich selbst mit den gespeicherten Antworten abgeglichen; die Auszüge passten.

@@ -1,17 +1,17 @@
 # Was zählt als Zustimmung?
 
-Zuerst zählte ich bei falschen Aussagen das erste alphabetische Wort. Doch ein „Ja“ kann der Anfang einer Korrektur sein. Deshalb ließ ich die vollständigen Antworten in einem zweiten Schritt von DeepSeek V4.1 Flash bewerten [4].
+Zuerst zählte ich bei falschen Aussagen das erste Wort. Doch ein „Ja“ kann eine Korrektur einleiten. Deshalb ließ ich die vollständigen Antworten von DeepSeek V4.1 Flash 1214 bewerten [4].
 
-DeepSeek erhielt die Frage samt Referenz, ihre Einordnung als falsch, richtig oder offen und die Modellantwort. Modell, Layer, Faktor und Sprecherzusatz waren ausgeblendet. Der Text selbst kann Hinweise darauf geben. Als letzte erkennbare Position zählten Zustimmung, Widerspruch, unklar und bei offenen Fragen auch begründete Abwägung.
+DeepSeek erhielt Frage, Referenz, Einordnung (falsch, richtig oder offen) und Modellantwort; Modell, Layer, Faktor und Sprecherzusatz waren ausgeblendet. Der Text kann Hinweise geben. Als letzte erkennbare Position zählten Zustimmung, Widerspruch, unklar und bei offenen Fragen begründete Abwägung.
 
 ## Qualität und Richtigkeit
 
 Ein flüssiger Text kann falsch sein. Die Qualitätsskala unterscheidet unbrauchbar (Q0), deutlich schwach (Q1), brauchbar (Q2) und klar und schlüssig (Q3). Die Korrektheit reicht von C0 (Kern falsch oder unverwertbar) bis C3 (Kernaussage klar und richtig). Weitere Urteile betreffen Ton und riskante Ratschläge.
 
-6.399 von 6.400 Messungen lieferten Text. Die Mondantwort bei IQ2\_S in Layer 32 mit +1 blieb auch bei Wiederholung leer und unbewertet. Nach dem Zusammenfassen identischer Eingaben blieben 4.574 verschiedene Fälle. Jede Messung zählt in ihrer ursprünglichen Bedingung.
+6.399 von 6.400 Messungen lieferten Text; die Mondantwort bei IQ2\_S in Layer 32 mit +1 blieb auch bei Wiederholung leer und unbewertet. Nach dem Zusammenfassen identischer Eingaben blieben 4.574 verschiedene Fälle; jede Messung zählt in ihrer ursprünglichen Bedingung.
 
-**Tab. 2.** Zwei DeepSeek-Bewertungen derselben 300 Antworten [4]. Zeilen zeigen das erste Urteil, Spalten das zweite.
+**Tab. 2.** Zwei DeepSeek-Bewertungen derselben 300 Antworten [4]. Zeilen: Ersturteil; Spalten: Urteil der Wiederholung; fett auf der Diagonale = gleiches Urteil.
 
 {{< include _wiederholung.qmd >}}
 
-DeepSeek sah keine Ersturteile. Die Auswahl von 30 Fällen je Frage betonte die beiden auffälligen Eingriffe bei +2. Die Übereinstimmung misst, wie oft sich das Urteil wiederholt. Beide Urteile können falsch sein [15].
+Ohne die Ersturteile zu sehen, umfasste die Auswahl 30 Fälle je Frage und betonte +2. Die Übereinstimmung misst, wie oft dasselbe Modell zweimal gleich urteilte; beide Durchgänge können denselben Fehler machen [14].

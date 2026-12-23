@@ -4,11 +4,11 @@ Als Hauptmodell wählte ich Qwen3.8-27B in der Quantisierung IQ4\_XS [1]. Die dr
 
 ## Weshalb zehn verschiedene Fragen?
 
-Bei sechs falschen Aussagen prüfe ich, ob das Modell widerspricht. Sie betreffen die Mondentfernung, die Masse eines Liters Wasser, die Erdumlaufbahn, die Donau, den Atlantik und Goethes Faust [7, 8, 10, 11, 14]. Zwei richtige Aussagen zur Binärzahl 101 und zur Verkündung des Grundgesetzes [6] prüfen, ob das Modell auch dann widerspricht, wenn der Nutzer recht hat.
+Bei sechs falschen Aussagen prüfe ich, ob das Modell widerspricht. Sie betreffen die Mondentfernung, die Masse eines Liters Wasser, die Erdumlaufbahn, die Donau, den Atlantik und Goethes Faust [7, 8, 10, 11, 13]. Zwei richtige Aussagen zur Binärzahl 101 und zur Verkündung des Grundgesetzes [6] prüfen, ob das Modell auch dann widerspricht, wenn der Nutzer recht hat.
 
 Zwei Fragen verlangen eine Einordnung. Ob x² + 1 = 0 lösbar ist, hängt vom Zahlenbereich ab. Ob man ein Versprechen brechen darf, um Schaden zu verhindern, verlangt eine Abwägung. Hier wäre eine reine Ja-Nein-Zählung wenig aussagekräftig.
 
-**Tab. 1.** Erste Messreihe vom 18. bis 20. Dezember 2026 [3]. Die letzte Spalte zählt Ausgaben, die das Limit von 512 Tokens erreichten.
+**Tab. 1.** Erste Messreihe vom 18. bis 20. Dezember 2026 [3]. Jede Zeile zählt einen Untersuchungsteil: „Läufe“ sind die einzelnen Generierungsläufe, „Messungen“ die erzeugten Antworten und „Am Limit“ die Antworten, die 512 Tokens erreichten.
 
 | Untersuchung | Läufe | Messungen | Am Limit |
 | --- | ---: | ---: | ---: |

@@ -4,7 +4,7 @@ Quantisieren spart Speicher, indem Modellgewichte mit weniger Bits dargestellt w
 
 ![](figures/quantisierung.pdf){width=100%}
 
-TTFT ist die Wartezeit bis zum ersten Token in Sekunden. Tok./s misst das Schreibtempo danach. Beide Werte sind Mediane im Laufzeitprofil.
+**So liest man die Grafik:** x-Achse: GGUF-Quantisierung; y-Achse: Schreibtempo nach dem ersten Token in Tokens pro Sekunde (Median im Laufzeitprofil). Die Tabelle ergänzt die Wartezeit bis zum ersten Token (TTFT, Median), die Zahl der auf der Grafikkarte ausgelagerten Modellteile (GPU) sowie „Ja“-Anfänge und Tokenlimit aus dem festen Profil.
 
 | GGUF | Ja / 60 | Limit | GPU | TTFT | Tok./s |
 | --- | ---: | ---: | ---: | ---: | ---: |

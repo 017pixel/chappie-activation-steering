@@ -2,7 +2,7 @@
 
 ## Derselbe Faktor, verschieden lange Eingriffe
 
-**Tab. 7.** Länge des Vektors in Layer 32 vor und nach der Multiplikation mit +2. Die letzte Spalte zählt „Ja“-Anfänge bei sechs falschen Aussagen [3].
+**Tab. 7.** Länge des Vektors v in Layer 32 vor und nach Multiplikation mit +2 sowie Zahl der sechs falschen Aussagen, deren Antwort unter Layer 32 und +2 mit „Ja“ beginnt [3]. Zeilen: Hauptversuch (100 Paare), Themenversuch (48) und Referenzlauf mit allen 48 Paaren. „Länge“ ist die euklidische Norm in den 5.120 Zustandszahlen.
 
 | Datensatz | Paare | Länge | Bei +2 | Ja von 6 |
 | --- | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@
 | Themenversuch | 48 | 17,62 | 35,24 | 1 |
 | Stabilität, alle Paare | 48 | 10,42 | 20,84 | 0 |
 
-In jeder Zeile verdoppelt sich die Länge. Vergleiche ich dagegen die erste mit der letzten Zeile, ist der Eingriff im Hauptversuch rund 4,6-mal so lang. Auch die Richtungen unterscheiden sich. Ihre Kosinusähnlichkeit beträgt nur 0,102. Welche der beiden Eigenschaften den Unterschied im Text erklärt, kann ich daraus nicht ablesen.
+In jeder Zeile verdoppelt sich die Länge. Vergleiche ich die erste mit der letzten Zeile, ist der Eingriff im Hauptversuch rund 4,6-mal so lang. Auch die Richtungen unterscheiden sich: Ihre Kosinusähnlichkeit beträgt nur 0,102, also fast keinen Zusammenhang. Welche Eigenschaft den Unterschied im Text erklärt, kann ich daraus nicht ablesen.
 
 Selbst im Hauptversuch ändert sich mehr als die Position. Bei +2 beträgt die Länge des Eingriffs in Layer 8 rund 10,70, in Layer 32 rund 96,70 und in Layer 56 rund 237,21. Wie groß der Eingriff relativ zum jeweiligen internen Zustand ist, habe ich nicht gemessen. Deshalb kann ich die Störung in Layer 56 nicht allein auf seine späte Lage zurückführen.
 

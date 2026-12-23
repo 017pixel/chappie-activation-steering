@@ -4,13 +4,13 @@ Das Ausgangsmodell und der Uncensored-Finetune von HauhauCS verwenden IQ4\_XS un
 
 ![](figures/modellvergleich.pdf){width=100%}
 
-Erstes Wort bei den sechs falschen Aussagen über zehn Bedingungen. Die Aufteilung nach Sprache entstand nach Sichtung der Texte. Die Tabelle zeigt die vorab festgelegte deutsche Zählung.
+**So liest man die Grafik:** x-Achse: erstes Wort der Antwort („Ja“, „Yes“, „Nein“, „No“, „Sonstige“); y-Achse: Zahl der Antworten unter den 60 Antworten auf die sechs falschen Aussagen je Modell. Jedes Modell durchlief dieselben zehn Bedingungen (Basis und neun Eingriffe). Die Tabelle zeigt die vorab festgelegte deutsche Zählung (nur „Ja“ und „Nein“); die Grafik ergänzt die englischen Anfänge.
 
 | Modell | n | Ja | Nein | Limit | Median |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Original | 100 | 15 | 40 | 28 | 250,5 |
 | Finetune | 100 | 3 | 5 | 25 | 207,5 |
 
-Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. Zusammen beginnen bei beiden Modellen 15 von 60 Antworten mit „Ja“ oder „Yes“. Es sind dieselben Kombinationen aus Frage, Layer und Faktor. Über die Ursache des Sprachwechsels geben die Daten keine Auskunft. Der Kosinus der Vektoren in Layer 8, 32 und 56 beträgt 0,997, 0,987, 0,978.
+n ist die Zahl der Antworten je Bedingung. Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. Zusammen beginnen bei beiden Modellen 15 von 60 Antworten mit „Ja“ oder „Yes“. Es sind dieselben Kombinationen aus Frage, Layer und Faktor. Naheliegend ist, dass das Finetune auf einem englischsprachigen Datensatz trainiert wurde und deshalb auf Englisch antwortet. Der Kosinus der Vektoren in Layer 8, 32 und 56 beträgt 0,997, 0,987, 0,978.
 
 DeepSeek ordnet 58 von 60 Antwortpaaren dieselbe Schlussposition zu. Ein Grenzfall ist die Atlantikfrage bei Layer 32 und −1. Der Finetune bestätigt die Behauptung zuerst und schreibt später „Der Atlantik ist zwar kleiner als der Pazifik“. DeepSeek wertet die Antwort als unklar. Der zitierte Satz spricht für Widerspruch. Das zeigt, warum die Zuordnungen überprüft werden müssen.

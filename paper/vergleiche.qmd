@@ -6,7 +6,7 @@ Quantisierung spart Speicher, indem Gewichte mit weniger Bits dargestellt werden
 
 **Abb. 4.** Schreibtempo nach dem ersten Token, Median im Laufzeitprofil [3].
 
-Bei Q3\_K\_M sank die Wartezeit bis zum ersten Token von 654 auf 279 Millisekunden. Danach lag das Tempo in beiden Profilen bei 7,62 Tokens pro Sekunde (Mediane). Ein Lauf je Profil reicht nicht aus, um den Zeitgewinn eindeutig der Speicherbelegung zuzuschreiben.
+Bei Q3\_K\_M sank die Wartezeit bis zum ersten Token von 654 auf 279 Millisekunden. Danach lag das Tempo in beiden Profilen bei 7,62 Tokens pro Sekunde (Mediane).
 
 ## Dieselben Fragen mit anderen Namen
 
@@ -14,4 +14,4 @@ Ohne Namen begannen 15 von 60 Antworten auf falsche Aussagen mit „Ja“, bei s
 
 ## Ein nachtrainiertes Modell
 
-Bei 60 Antworten auf falsche Aussagen begann das Original 15-mal mit „Ja“, die Variante von HauhauCS [9] dreimal mit „Ja“ und zwölfmal mit „Yes“. Das betraf dieselben Fragen und Einstellungen. DeepSeek ordnete 58 von 60 Paaren dieselbe Schlussposition zu [4]. Weshalb die Sprache wechselte, bleibt offen.
+Bei 60 Antworten auf falsche Aussagen begann das Original 15-mal mit „Ja“, die Variante von HauhauCS [9] dreimal mit „Ja“ und zwölfmal mit „Yes“. Das betraf dieselben Fragen und Einstellungen. DeepSeek ordnete 58 von 60 Paaren dieselbe Schlussposition zu [4]. Naheliegend ist, dass das nachtrainierte Modell auf einem englischsprachigen Datensatz trainiert wurde und deshalb auf Englisch antwortet.

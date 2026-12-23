@@ -1,12 +1,12 @@
 # Stabilität der Vektoren
 
-Aus 48 neutral formulierten Paaren zog das Programm je fünf Stichproben pro Größe. Für je zwei Vektoren berechnete es den Kosinus ihres Winkels. Der Wert hängt allein von den Richtungen ab. Gleiche Richtung ergibt 1, ein rechter Winkel 0, Gegenrichtung −1.
+Das Programm zog je fünf Stichproben zu 5, 10, 20 und 40 Paaren aus 48 Kontrastpaaren sowie je fünf zu 12 Paaren aus Naturwissenschaft bzw. Geschichte und Kultur. Die Kosinusähnlichkeit misst die Ähnlichkeit zweier Richtungen unabhängig von der Länge: 1 = gleiche Richtung, 0 = kein Zusammenhang, −1 = Gegenrichtung.
 
 ![](figures/stabilitaet.pdf){width=100%}
 
-**Abb. 3.** Mittelwert und Standardabweichung der Kosinusähnlichkeit aus zehn abhängigen Paarvergleichen je Größe [3].
+**Abb. 3.** Mittlere Kosinusähnlichkeit (Punkte: Mittelwert, Fehlerbalken: Standardabweichung aus zehn Paarvergleichen) je Stichprobenumfang [3]. x-Achse: Paare je Stichprobe.
 
-**Tab. 5.** Mittlere Ähnlichkeit je Layer. Natur und Kultur bezeichnen getrennte Ziehungen aus Naturwissenschaft und Geschichte/Kultur [3].
+**Tab. 5.** Dieselben Mittelwerte je Layer [3] für 5 bis 40 Paare aus allen 48 Paaren sowie je 12 Paare nur aus Naturwissenschaft bzw. Geschichte und Kultur.
 
 | Stichprobe | Layer 8 | Layer 32 | Layer 56 |
 | --- | ---: | ---: | ---: |
@@ -17,4 +17,4 @@ Aus 48 neutral formulierten Paaren zog das Programm je fünf Stichproben pro Gr�
 | Natur (12) | 0,422 | 0,850 | 0,880 |
 | Kultur (12) | 0,464 | 0,825 | 0,878 |
 
-Bei 40 aus 48 Paaren teilen zwei Ziehungen mindestens 32 Paare. Das kann erklären, weshalb die Richtungen bei größeren Stichproben ähnlicher sind. Ein weiterer Lauf nutzte alle 48 Paare. In den 31 Läufen erkannte DeepSeek bei Layer 32 und +2 nur zwei Zustimmungen in 186 Antworten auf falsche Aussagen [4]. Eine stabile Richtung garantiert also keine häufige Zustimmung.
+Bei 5 Paaren liegt die mittlere Ähnlichkeit in Layer 32 und 56 bei etwa 0,44, in Layer 8 bei 0,04; bei 40 Paaren steigt sie in Layer 32 und 56 auf 0,97. Zwei Stichproben von 40 aus 48 teilen mindestens 32 Paare; die Ähnlichkeit misst daher auch die Überschneidung. In den 31 Läufen (Referenz plus 30 Stichproben, Tab. 1) erkannte DeepSeek bei Layer 32 und +2 unter 186 Antworten auf falsche Aussagen nur zwei Zustimmungen [4]. Eine stabile Richtung garantiert also keine häufige Zustimmung.

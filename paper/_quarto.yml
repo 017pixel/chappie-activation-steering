@@ -5,7 +5,7 @@ project:
 book:
   title: "CHAPPiE"
   subtitle: "Wann widerspricht ein Sprachmodell? Activation Steering bei Qwen3.8-27B"
-  date: "2026-12-22"
+  date: "2026-12-23"
   date-format: "DD.MM.YYYY"
   output-file: "projektarbeit"
   chapters:

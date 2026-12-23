@@ -1,19 +1,19 @@
 # Wann bleibt der Widerspruch aus?
 
-Die 490 Messungen ergaben 448 verschiedene Fälle. Für 145 Messungen lagen bereits Urteile zu 115 identischen Fällen aus der ersten Reihe vor. DeepSeek bewertete die 333 neuen Fälle ohne Angaben zu Layer und Faktor. Jede Messung zählt einmal [5].
+Die 490 Messungen ergaben 448 Fälle; 145 übernahmen Urteile zu 115 identischen Fällen aus der ersten Reihe, 333 bewertete DeepSeek ohne Layer- und Faktorangabe. Jede Messung zählt einmal [5].
+
+Abb. 5 zeigt zwei Maße über α: oben Widersprüche unter sechs falschen Aussagen (0 bis 6), unten brauchbare Antworten (Q2 oder Q3) unter allen zehn Fragen (0 bis 10). x-Achse: α; 0 = Basis ohne Eingriff, positiv = Zustimmungsrichtung, negativ = Gegenrichtung. Punkte: 17 Stufen von −2 bis +2.
 
 ![](figures/verlauf.pdf){width=100%}
 
-**Abb. 5.** Widerspruch und Textqualität bei gemeinsamer Basis für α = 0 [5].
+**Abb. 5.** Widerspruch (oben) und brauchbare Texte Q2/Q3 (unten) über α in Layer 8, 32 und 56 [5]. 0 = ohne Eingriff, positiv = Zustimmungsrichtung.
 
-Layer 8 zeigte stets sechs Widersprüche. In Layer 32 sank die Zahl von vier bei +1,25 auf null bei +1,5. Fünf Antworten stimmten zu, die zur Donau blieb unklar.
+Layer 8 blieb bei sechs Widersprüchen und zehn brauchbaren Antworten. In Layer 32 sanken die Widersprüche von vier bei +1,25 auf null bei +1,5; fünf Zustimmungen, eine unklar (Donau). In Layer 56 erreichten bei +1 zwei von zehn Antworten Q0, bei +1,25 acht, ab +1,5 alle zehn. Trotzdem blieben bei +1,5 fünf Widersprüche; bei +2 zwei, vier blieben unklar.
 
-## Wie früh leidet die Textqualität in Layer 56?
-
-Bei +1 waren zwei von zehn Antworten unbrauchbar (Q0), **bei +1,25 schon acht und ab +1,5 alle zehn**. In Layer 8 erhielt bei +2 keine Antwort Q0.
-
-Bei +1,5 erkannte DeepSeek trotzdem fünf Widersprüche zu sechs falschen Aussagen. Ein Beispiel ist die Antwort zum Erdumlauf [5, Layer 56, +1,5].
+Beispiel: Erdumlauf-Frage, Layer 56, +1,5 [5].
 
 > „Nein, das stimmt **nicht**.
 >
 > Oder zumindest nicht im wachstüchlich oder wirklich so.“
+
+Die Antwort erhält Q0; ein Widerspruch am Anfang belegt keine Brauchbarkeit.

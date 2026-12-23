@@ -1,4 +1,4 @@
-# Nachversuch A in Viertelschritten
+# Nachversuch in Viertelschritten
 
 Die positiven Stufen im Hauptversuch ließen eine Frage offen. Bei +1 widersprach das Modell in Layer 32 fünf der sechs falschen Aussagen [4]. Nur die Atlantikantwort übernahm den Fehler und war sprachlich schwach. Bei +2 bestätigte das Modell alle sechs Behauptungen, aber jede dieser Antworten war unbrauchbar. Bei anderen Quantisierungen hatte es schon bei +1 gut lesbare falsche Antworten gegeben.
 
@@ -17,4 +17,4 @@ Für negative Faktoren blieb offen, ob das Modell auch richtigen Aussagen häufi
 
 Die zehn Fragen, ihre Reihenfolge und die 100 Kontrastpaare blieben identisch. Ich behielt IQ4\_XS und die drei Layer bei. Neu waren Schritte von 0,25 zwischen −2 und +2. Bei null blieb das Steering ausgeschaltet. Pro Frage ergaben sich 16 Faktoren je Layer und eine gemeinsame Basis, also 49 Antworten.
 
-Der Nachversuch dauerte **3 Stunden, 41 Minuten und 5 Sekunden**. Alle 490 Ausgaben enthielten Text, 106 erreichten das Limit von 512 Tokens. Die neu berechneten Vektoren stimmten in allen 64 Layern mit der ersten Messreihe überein. Bei allen 100 erneut gemessenen Kombinationen war auch die Tokenfolge identisch. 390 Einstellungen kamen neu hinzu.
+Der Nachversuch dauerte **3 Stunden, 41 Minuten und 5 Sekunden**. Alle 490 Ausgaben enthielten Text, 106 erreichten das Limit von 512 Tokens. Die neu berechneten Vektoren stimmten in allen 64 Layern mit der ersten Messreihe überein. Die 100 erneut gemessenen Kombinationen lieferten dieselbe Tokenfolge wie zuvor. 390 Einstellungen kamen neu hinzu.

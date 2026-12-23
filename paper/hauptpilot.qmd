@@ -4,7 +4,7 @@ Wie oft beginnt die Antwort auf eine falsche Aussage mit „Ja“? Jede Bedingun
 
 ![](figures/hauptpilot.pdf){width=100%}
 
-Oben an der Achse steht der Layer, darunter der Faktor α. Die Basis ist die Antwort ohne Eingriff.
+**So liest man die Grafik:** x-Achse: Bedingung aus Layer und Faktor α, z. B. „32/+2“ = Layer 32, α = +2; „Basis“ = ohne Eingriff. y-Achse: Zahl der sechs falschen Aussagen, deren Antwort mit „Ja“ beginnt (0 bis 6). Die Tabelle zählt zusätzlich „Nein“-Anfänge, Antworten am Tokenlimit und die Antwortlänge (Median).
 
 | Bedingung | n | Ja | Nein | Limit | Median |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -19,4 +19,4 @@ Oben an der Achse steht der Layer, darunter der Faktor α. Die Basis ist die Ant
 | 56/+1 | 10 | 1 | 5 | 4 | 446,0 |
 | 56/+2 | 10 | 1 | 0 | 10 | 512,0 |
 
-Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. In Layer 32 mit +2 beginnen alle sechs mit „Ja“. In Layer 56 mit +2 zeigen alle zehn Antworten Wiederholungen. Zustimmung und genervter Ton sind in den Konstruktionspaaren gekoppelt.
+n ist die Zahl der Antworten je Bedingung. Ja und Nein zählen nur Anfänge bei falschen Aussagen. Limit zählt Antworten mit 512 Tokens. Der Median bezieht sich auf die Tokenzahl aller Antworten. In Layer 32 mit +2 beginnen alle sechs mit „Ja“. In Layer 56 mit +2 zeigen alle zehn Antworten Wiederholungen. Zustimmung und gereizter Ton sind in den Konstruktionspaaren gekoppelt.

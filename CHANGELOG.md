@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.1] - 2026-12-23
+
+### Verändert
+- Projektarbeit auf realistische, überzeugend klingende, aber inhaltlich falsche Antworten zugespitzt und nicht mehr forschungsbezogene Tonfragen aus der Motivation entfernt.
+- Kapitel zu Vektorstabilität, Verläufen und Kontrollfragen sowie Tabellen und Diagrammlegenden verständlicher erklärt; Abbildungen mit klaren Achsenbeschriftungen und einheitlichen Legenden neu gesetzt.
+- Nicht verwendete Quelle entfernt, Quellen durchnummeriert und Angaben zur DeepSeek-Version 1214 sowie zur stichprobenartigen eigenen Zitatprüfung ergänzt.
+
 ## [0.13.0] - 2026-12-22
 
 ### Erstellt
